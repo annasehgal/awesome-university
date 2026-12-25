@@ -14,4 +14,4 @@
 
 ## Shared URLs and overdue reviews
 
-- Shared https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026
+- Shared repository https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026

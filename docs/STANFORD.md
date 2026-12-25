@@ -143,7 +143,7 @@ Choose tasks for an agent, build a harness around a language model and evaluate 
 - **Instructor** Diyi Yang, Michael Ryan, John Yang
 - **Preparation** unknown
 - **Materials** [syllabus](https://cs329z.stanford.edu/index.html#schedule) · [lectures](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [video](https://youtu.be/DGI4vucR71w) · [assignments](https://github.com/cs329z/assignment1-harness) · [projects](https://cs329z.stanford.edu/project.html)
-- **Access** The linked YouTube video displayed an unavailable message to a reader. The course site lists other videos and paper discussions. Their playback is unconfirmed.
+- **Access** The linked YouTube video displayed an unavailable message to a reader. The historical link is retained for correction; a replacement matching this lecture is unconfirmed. The course site lists other videos and paper discussions, but their playback is unconfirmed.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs329z-fall-2026.json) · L1 · 2026-12-24
 
@@ -176,7 +176,7 @@ Build a transformer and optimize its attention computation against measured bott
 - **Instructor** Tatsunori Hashimoto, Percy Liang
 - **Preparation** Python, machine learning, systems and college mathematics. Review the detailed preparation list.
 - **Materials** [syllabus](https://cs336.stanford.edu/spring2025/#schedule) · [lectures](https://cs336.stanford.edu/spring2025/) · [assignments](https://github.com/stanford-cs336/assignment1-basics/tree/main) · [repository](https://github.com/stanford-cs336/assignment1-basics/tree/main)
-- **Access** The assignment link is the first repository listed. Mutable branches can change between terms.
+- **Access** The assignment link is the repository listed by the Spring 2025 course. The same repository is also referenced for a later edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs336-spring-2025.json) · L1 · 2026-12-24
 
@@ -187,7 +187,7 @@ Benchmark transformer layers and study the relationship between compute budgets 
 - **Instructor** Tatsunori Hashimoto, Percy Liang
 - **Preparation** Python, machine learning, systems and college mathematics. Review the detailed preparation list.
 - **Materials** [syllabus](https://cs336.stanford.edu/#schedule) · [lectures](https://cs336.stanford.edu/) · [assignments](https://github.com/stanford-cs336/assignment1-basics/tree/main) · [repository](https://github.com/stanford-cs336/assignment1-basics/tree/main)
-- **Access** The assignment link is the first repository listed. Mutable branches can change between terms.
+- **Access** The assignment link is the repository listed by the Spring 2026 course. The same repository is also referenced for the Spring 2025 edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs336-spring-2026.json) · L1 · 2026-12-24
 
@@ -242,7 +242,7 @@ Compare how agents estimate long-term rewards and improve policies through inter
 - **Instructor** Emma Brunskill
 - **Preparation** Python, probability and statistics. See page for further math requirements.
 - **Materials** [syllabus](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html) · [lectures](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html) · [video](https://mvideox.stanford.edu/Course/1033) · [assignments](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/assignments.html) · [projects](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/project.html)
-- **Access** The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately.
+- **Access** The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately. An official replacement matching the Winter 2018 lectures is unconfirmed.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs234-winter-2018.json) · L2 · 2026-12-24
 

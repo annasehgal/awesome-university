@@ -104,3 +104,34 @@ class ReviewTests(unittest.TestCase):
             ],
         )
         check_url.assert_called_once_with(urls[0])
+
+    def test_shared_repository_is_a_warning_not_a_duplicate_error(self):
+        providers, platforms, subjects, records, _ = load()
+        first = copy.deepcopy(records[0])
+        second = copy.deepcopy(records[0])
+        second["id"] = "shared-repository-review-test"
+        second["series"] = "shared-repository-review-test"
+        second["title"] = "Shared Repository Review Test"
+        second["website"] = "https://example.com/shared-repository-review-test"
+        second["verification"]["sources"] = ["https://example.com/shared-repository-review-test"]
+        shared = "https://github.com/stanford-cs336/assignment1-basics/tree/main"
+        first["materials"]["assignments"] = shared
+        second["materials"]["assignments"] = shared
+        errors, warnings = audit(providers, platforms, subjects, [first, second])
+        self.assertFalse(any("duplicate" in message for message in errors))
+        self.assertTrue(any("Shared repository" in message for message in warnings))
+
+    def test_p0_provider_leads_are_present(self):
+        providers, _, _, _, _ = load()
+        ids = [
+            "cambridge-university",
+            "hugging-face-research",
+            "iit-delhi",
+            "kubernetes-tutorials",
+            "meta-fair",
+            "national-taiwan-university",
+            "openmined",
+            "purdue",
+        ]
+        for provider_id in ids:
+            self.assertTrue(providers[provider_id]["lead"])

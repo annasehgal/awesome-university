@@ -82,7 +82,7 @@ Carnegie Mellon University · course · level unknown · databases, systems
 
 Connect storage layouts and compression to index concurrency and the cost of query plans.
 
-**Access** (unknown) Official indexed schedule reviewed. Direct retrieval failed during review, so file access remains uncertain.
+**Access** (unknown) Official indexed schedule reviewed. Direct retrieval timed out during review, so file access and any individual lesson availability remain uncertain.
 
 [Details and sources](../data/resources/cmu/cmu-15-445-645-fall-2024.json) · L1 · 2026-12-24 · status archived
 
@@ -204,7 +204,7 @@ Stanford University · course · level unknown · agents, evaluation
 
 Choose tasks for an agent, build a harness around a language model and evaluate its behavior.
 
-**Access** (unknown) The linked YouTube video displayed an unavailable message to a reader. The course site lists other videos and paper discussions. Their playback is unconfirmed.
+**Access** (unknown) The linked YouTube video displayed an unavailable message to a reader. The historical link is retained for correction; a replacement matching this lecture is unconfirmed. The course site lists other videos and paper discussions, but their playback is unconfirmed.
 
 [Details and sources](../data/resources/stanford/stanford-cs329z-fall-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -254,7 +254,7 @@ Stanford University · course · level unknown · llms, efficiency
 
 Build a transformer and optimize its attention computation against measured bottlenecks.
 
-**Access** (unknown) The assignment link is the first repository listed. Mutable branches can change between terms.
+**Access** (unknown) The assignment link is the repository listed by the Spring 2025 course. The same repository is also referenced for a later edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2025.json) · L1 · 2026-12-24 · status archived
 
@@ -264,7 +264,7 @@ Stanford University · course · level unknown · llms, efficiency
 
 Benchmark transformer layers and study the relationship between compute budgets and scaling.
 
-**Access** (unknown) The assignment link is the first repository listed. Mutable branches can change between terms.
+**Access** (unknown) The assignment link is the repository listed by the Spring 2026 course. The same repository is also referenced for the Spring 2025 edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -334,7 +334,7 @@ Stanford University · course · level unknown · reinforcement-learning
 
 Compare how agents estimate long-term rewards and improve policies through interaction.
 
-**Access** (unknown) The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately.
+**Access** (unknown) The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately. An official replacement matching the Winter 2018 lectures is unconfirmed.
 
 [Details and sources](../data/resources/stanford/stanford-cs234-winter-2018.json) · L2 · 2026-12-24 · status archived
 
