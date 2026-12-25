@@ -75,7 +75,7 @@ Use Python loops and functions to manipulate images, then process strings and gr
 Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
 
 - **Instructor** unknown
-- **Preparation** Programming experience, probability and linear algebra
+- **Preparation** unknown
 - **Materials** [syllabus](https://stanford-cs221.github.io/autumn2019/) · [projects](https://github.com/stanford-cs221/sample-projects) · [repository](https://github.com/stanford-cs221/autumn2019)
 - **Access** The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.
 - **Rights** unknown
