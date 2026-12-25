@@ -25,7 +25,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Harvard University](https://cs50.harvard.edu/x/2025/) | US | [1](../data/resources/harvard/) |
 | [Hong Kong University of Science and Technology](https://cei.hkust.edu.hk/en-hk/education-innovation/mooc) | HK | Discovery lead |
 | [IIT Bombay](https://www.cdeep.iitb.ac.in/courses_participation.php) | IN | Discovery lead |
-| IIT Delhi | IN | Discovery lead |
+| [IIT Delhi](https://home.iitd.ac.in/) | IN | Discovery lead |
 | [IIT Kanpur](https://www.iitk.ac.in/see/courses.html) | IN | Discovery lead |
 | [IIT Kharagpur](https://www.nptel.ac.in/courses/106105152) | IN | Discovery lead |
 | [IIT Madras](https://nptel.ac.in/courses/112106286) | IN | [1](../data/resources/iit-madras/) |
@@ -37,7 +37,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Kyoto University](https://www.kyoto-u.ac.jp/en/education-campus/faq/2-7) | JP | Discovery lead |
 | [Massachusetts Institute of Technology](https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/) | US | [2](../data/resources/mit/) |
 | [Nanyang Technological University](https://personal.ntu.edu.sg/assourav/teaching.html) | SG | Discovery lead |
-| National Taiwan University | TW | Discovery lead |
+| [National Taiwan University](https://www.ntu.edu.tw/english/) | TW | Discovery lead |
 | [National University of Singapore](https://fass.nus.edu.sg/philo/lifelong-learning/) | SG | Discovery lead |
 | [New York University](https://cds.nyu.edu/open-education/) | US | Discovery lead |
 | [Northwestern University](https://www.northwestern.edu/provost/initiatives/online-and-blended-learning/northwestern-moocs-enrollment.html) | US | Discovery lead |
@@ -45,7 +45,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Peking University](https://www.oir.pku.edu.cn/goc/Partner_Universities.htm) | CN | Discovery lead |
 | [POSTECH](https://postech.ac.kr/eng/academics/online_open_course.do) | KR | Discovery lead |
 | [Princeton University](https://algs4.cs.princeton.edu/home/) | US | [1](../data/resources/princeton/) |
-| Purdue University | US | Discovery lead |
+| [Purdue University](https://www.purdue.edu/online/) | US | Discovery lead |
 | [Seoul National University](https://www.snu.ac.kr/about/sharing-snu/knowledge-sharing) | KR | Discovery lead |
 | [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/study-sjtu/special/programs/3) | CN | Discovery lead |
 | [Sorbonne University](https://lettres.sorbonne-universite.fr/formation/mooc) | FR | Discovery lead |
@@ -62,7 +62,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [University of California, Berkeley](https://data8.org/fa24/) | US | [1](../data/resources/berkeley/) |
 | [University of California, Los Angeles](https://www.uclaextension.edu/uclaxopen) | US | Discovery lead |
 | [University of California, San Diego](https://healthyaging.ucsd.edu/events/public-lectures.html) | US | Discovery lead |
-| University of Cambridge | GB | Discovery lead |
+| [University of Cambridge](https://www.cam.ac.uk/) | GB | Discovery lead |
 | [University of Cape Town](https://uct.ac.za/research-innovation-uct-and-un-sdgs/goal-4-quality-education/4-3-1) | ZA | Discovery lead |
 | [University of Chicago](https://econ4everyone.uchicago.edu/) | US | Discovery lead |
 | [University of Colorado Boulder](https://www.cu.edu/mooc/cu-boulder-moocs) | US | Discovery lead |
@@ -109,7 +109,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [IBM Developer](https://developer.ibm.com/tutorials/) | — | Discovery lead |
 | [IBM SkillsBuild](https://skillsbuild.org/?hl=en-US) | — | Discovery lead |
 | [Intel developer](https://www.intel.com/content/www/us/en/developer/learn/overview.html) | — | Discovery lead |
-| Kubernetes | — | Discovery lead |
+| [Kubernetes](https://kubernetes.io/docs/tutorials/) | — | Discovery lead |
 | [Linux Foundation training](https://training.linuxfoundation.org/courses/introduction-to-linux/) | — | Discovery lead |
 | [MATLAB Academy](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted/) | — | Discovery lead |
 | [Meta AI Learning Hub](https://ai.meta.com/learn/) | — | Discovery lead |
@@ -136,12 +136,12 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Berkeley AI Research](https://bair.berkeley.edu/resources/courses) | — | Discovery lead |
 | [CERN](https://educational-resources.web.cern.ch/online-courses/) | — | Discovery lead |
 | [Google Research](https://www.research.google/conferences-and-events/google-at-eccv-2026/) | — | Discovery lead |
-| Hugging Face research | — | Discovery lead |
-| Meta FAIR | — | Discovery lead |
+| [Hugging Face research](https://huggingface.co/papers) | — | Discovery lead |
+| [Meta FAIR](https://ai.meta.com/research/) | — | Discovery lead |
 | [Microsoft Research](https://www.microsoft.com/en-us/research/group/deep-learning-group/videos/) | — | Discovery lead |
 | [MIT CSAIL](https://css.csail.mit.edu/) | — | Discovery lead |
 | [NASA](https://science.nasa.gov/resource/tutorial-nasas-eyes-on-the-earth/) | US | [1](../data/resources/nasa/) |
-| OpenMined | — | Discovery lead |
+| [OpenMined](https://www.openmined.org/) | — | Discovery lead |
 | [Stanford Institute for Human-Centered AI](https://hai.stanford.edu/education) | US | Discovery lead |
 
 ## Independent and community projects

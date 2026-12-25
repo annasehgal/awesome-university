@@ -87,7 +87,7 @@
     "name": "University of Cambridge",
     "type": "academic",
     "country": "GB",
-    "lead": null
+    "lead": "https://www.cam.ac.uk/"
   },
   "cern": {
     "name": "CERN",
@@ -273,7 +273,7 @@
     "name": "Hugging Face research",
     "type": "research",
     "country": null,
-    "lead": null
+    "lead": "https://huggingface.co/papers"
   },
   "ibm-developer": {
     "name": "IBM Developer",
@@ -303,7 +303,7 @@
     "name": "IIT Delhi",
     "type": "academic",
     "country": "IN",
-    "lead": null
+    "lead": "https://home.iitd.ac.in/"
   },
   "iit-kanpur": {
     "name": "IIT Kanpur",
@@ -363,7 +363,7 @@
     "name": "Kubernetes",
     "type": "industry",
     "country": null,
-    "lead": null
+    "lead": "https://kubernetes.io/docs/tutorials/"
   },
   "kyoto-university": {
     "name": "Kyoto University",
@@ -399,7 +399,7 @@
     "name": "Meta FAIR",
     "type": "research",
     "country": null,
-    "lead": null
+    "lead": "https://ai.meta.com/research/"
   },
   "microsoft": {
     "name": "Microsoft Learn",
@@ -453,7 +453,7 @@
     "name": "National Taiwan University",
     "type": "academic",
     "country": "TW",
-    "lead": null
+    "lead": "https://www.ntu.edu.tw/english/"
   },
   "national-university-of-singapore": {
     "name": "National University of Singapore",
@@ -495,7 +495,7 @@
     "name": "OpenMined",
     "type": "research",
     "country": null,
-    "lead": null
+    "lead": "https://www.openmined.org/"
   },
   "openstax": {
     "name": "OpenStax, Rice University",
@@ -543,7 +543,7 @@
     "name": "Purdue University",
     "type": "academic",
     "country": "US",
-    "lead": null
+    "lead": "https://www.purdue.edu/online/"
   },
   "qualcomm-developer": {
     "name": "Qualcomm developer",

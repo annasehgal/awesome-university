@@ -30,7 +30,7 @@
     "repository": null
   },
   "access": "unknown",
-  "limitations": "Official indexed schedule reviewed. Direct retrieval failed during review, so file access remains uncertain.",
+  "limitations": "Official indexed schedule reviewed. Direct retrieval timed out during review, so file access and any individual lesson availability remain uncertain.",
   "certificate": null,
   "credit": null,
   "status": "archived",
