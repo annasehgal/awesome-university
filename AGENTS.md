@@ -1,5 +1,7 @@
 # Maintaining Awesome University
 
+For discovery, additions and evidence corrections, use the [catalog-curation skill](.github/skills/catalog-curation/SKILL.md).
+
 Read [CONTRIBUTING.md](CONTRIBUTING.md), [the review rubric](docs/VERIFICATION.md) and [SECURITY.md](SECURITY.md). Scope each task to named records or a specific behavior. Preserve other contributors’ changes.
 
 - Edit records in `data/resources/<provider>/<id>.json`. Reuse provider, platform, series and subject IDs. Keep editions distinct. Never infer access, rights or credit from a successful request.

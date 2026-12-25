@@ -13,7 +13,30 @@ from urllib.parse import urldefrag, urlsplit
 
 import requests
 
-from catalog import load, overdue, urls
+from catalog import load, normalize, overdue, urls
+
+
+GUIDES = (Path("docs/COURSES_AND_BOOKS.md"), Path("docs/OPEN_COURSES.md"))
+
+
+def discovery_links(guides, records):
+    """Read the first cell of each guide row, keeping leads out of review counts."""
+    seen = {normalize(r["website"]) for r in records}
+    for guide in guides:
+        for number, line in enumerate(guide.read_text(encoding="utf8").splitlines(), 1):
+            line = line.strip()
+            if not line.startswith("|") or line.startswith(("| Resource |", "| ---")):
+                continue
+            cell = line.split("|", 2)[1].strip()
+            match = re.fullmatch(r"\[[^\]]+\]\((https://[^\s<>()|]+)\)", cell)
+            if not match:
+                raise ValueError(f"{guide}:{number}: expected one linked HTTPS title")
+            url = match.group(1)
+            key = normalize(url)
+            if key in seen:
+                raise ValueError(f"{guide}:{number}: duplicate discovery URL {url}")
+            seen.add(key)
+            yield url, guide.stem
 
 
 def classify(code, body):
@@ -79,6 +102,8 @@ def url_owners(providers, platforms, records):
         for name, p in group.items():
             if p[field]:
                 owners[urldefrag(p[field]).url].add(name)
+    for url, guide in discovery_links(GUIDES, records):
+        owners[urldefrag(url).url].add(guide)
     return owners
 
 

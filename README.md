@@ -5,12 +5,14 @@ Explore university courses, professional training, research tutorials and commun
 | Start here | What you’ll find |
 | --- | --- |
 | [Browse by subject](docs/CATALOG.md) | Descriptions, access conditions and dated source records |
+| [Courses and textbooks](docs/COURSES_AND_BOOKS.md) | MIT, Yale, Harvard and OpenStax selections with a suggested first exercise |
+| [International study materials](docs/OPEN_COURSES.md) | Short courses, lectures and practice books from seven universities |
 | [Try a study route](docs/STUDY_ROUTES.md) | Suggested starting points and exercises in economics, history, calculus and AI |
 | [Browse providers](docs/PROVIDERS.md) | Organizations grouped by provider type, including discovery leads |
 | [Review the evidence](docs/VERIFICATION_REPORT.md) | Review depth, shared links and upcoming review dates |
 | [Check link health](docs/LINK_REPORT.md) | Last scan and links needing review. New additions may still be pending. |
 
-**Choosing a course?** Check its access note first. A public syllabus can lead to exercises that require enrollment, paid tools or a textbook. Open “Details and sources” for prerequisites and the evidence behind each listing.
+**Choosing a course?** Check its access note first. A public syllabus can lead to exercises that require enrollment, paid tools or a textbook. The two discovery guides link directly to provider pages and await human review. In the catalog, open “Details and sources” for prerequisites and evidence.
 
 [Suggest a resource or correction](CONTRIBUTING.md) · [Verification policy](docs/VERIFICATION.md) · [Implementation and research](docs/IMPLEMENTATION.md) · [Citation](CITATION.cff)
 

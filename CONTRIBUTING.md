@@ -1,5 +1,7 @@
 # Contributing
 
+For a specific resource awaiting human review, use the [curation guide](.github/skills/catalog-curation/SKILL.md). Discovery rows participate in link checks. Move an entry into the catalog once a person has checked the primary source against the rubric.
+
 Suggest a resource through the resource issue template, or send a focused pull request. For a correction, include the record ID, field, primary source and date checked. Follow the [community code](CODE_OF_CONDUCT.md).
 
 1. Search the registry and course titles, including alternate codes. Use the existing provider and series IDs when adding an edition.
