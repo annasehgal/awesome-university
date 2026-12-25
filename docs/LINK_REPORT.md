@@ -1,20 +1,27 @@
 # Link review
 
-Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response says nothing about course quality or availability. Redirects are left for manual review. No verification dates changed.
+Run on 2026-12-25 across 253 distinct URLs. Includes discovery leads. A response says nothing about course quality or availability. Redirects are left for manual review. No verification dates changed.
+
+Source revision: `bd731537431a0c8acb841b640daf472dc956c571fdc04df535184e7699ecb1ac`.
 
 [Read the manual link reviews](LINK_REVIEW_NOTES.md).
 
 ## Summary
 
 - Network or tls error — 4
-- Possible js or challenge — 7
-- Redirect — 3
-- Responded — 207
+- Possible js or challenge — 8
+- Possible login — 1
+- Redirect — 4
+- Responded — 225
 - Restricted or blocked — 11
+
+## Evidence older than 180 days
+
+- None
 
 ## Metadata flags
 
-- Shared https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026
+- Shared repository https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026
 
 ## Review queue
 
@@ -22,17 +29,20 @@ Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response
 | --- | --- | --- | --- |
 | network or TLS error | ConnectTimeout | cmu, cmu-15-445-645-fall-2024 | <https://15445.courses.cs.cmu.edu/fall2024/schedule.html> |
 | network or TLS error | ReadTimeout | amd-developer | <https://www.amd.com/en/developer/resources/technical-articles/2025/join-amd-ai-academy-.html> |
-| network or TLS error | SSLError | iit-kharagpur | <https://www.nptel.ac.in/courses/106105152> |
+| network or TLS error | SSLError | iit-kharagpur, iit-kharagpur-introduction-to-machine-learning-jul-sep-2026 | <https://www.nptel.ac.in/courses/106105152> |
 | network or TLS error | gaierror | stanford-cs234-winter-2018 | <https://mvideox.stanford.edu/Course/1033> |
 | possible JS or challenge | 200 | cip | <https://codeinplace.stanford.edu/> |
-| possible JS or challenge | 200 | university-of-british-columbia | <https://diy.open.ubc.ca/> |
+| possible JS or challenge | 200 | university-of-british-columbia, university-of-british-columbia-diy-media | <https://diy.open.ubc.ca/> |
 | possible JS or challenge | 200 | cloudflare-learning-center | <https://learn.cloudflare.com/courses/explore-cloudflare-dns> |
 | possible JS or challenge | 200 | mongodb-university | <https://learn.mongodb.com/> |
 | possible JS or challenge | 200 | stanford-cs109-autumn-2026 | <https://psetapp.stanford.edu/fall26/pset1/splash> |
 | possible JS or challenge | 200 | aws | <https://skillbuilder.aws/> |
 | possible JS or challenge | 200 | aws-aws-cloud-practitioner-essentials-june-2025 | <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7> |
+| possible JS or challenge | 200 | qualcomm-developer | <https://www.qualcomm.com/developer/learning> |
+| possible login | 200 | purdue | <https://www.purdue.edu/online/> |
 | redirect | 301 | meta-ai-learning-hub | <https://ai.meta.com/learn/> |
 | redirect | 301 | stanford-cs193t-autumn-2026 | <https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/course/syllabus> |
+| redirect | 301 | openmined | <https://www.openmined.org/> |
 | redirect | 303 | stanford-cs329z-fall-2026 | <https://youtu.be/DGI4vucR71w> |
 | restricted or blocked | 403 | nyu | <https://cds.nyu.edu/open-education/> |
 | restricted or blocked | 403 | online | <https://online.stanford.edu/free-courses> |
@@ -50,6 +60,7 @@ Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response
 
 | Result | HTTP or error | Record or lead | URL |
 | --- | --- | --- | --- |
+| responded | 200 | meta-fair | <https://ai.meta.com/research/> |
 | responded | 200 | princeton, princeton-algorithms-4th-edition | <https://algs4.cs.princeton.edu/home/> |
 | responded | 200 | faculty | <https://allcott.people.stanford.edu/teaching> |
 | responded | 200 | stanford-environmental-economics-models-data-and-policy-design | <https://allcott.people.stanford.edu/teaching/EE> |
@@ -123,15 +134,27 @@ Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | national-university-of-singapore | <https://fass.nus.edu.sg/philo/lifelong-learning/> |
 | responded | 200 | fudan | <https://fisf.fudan.edu.cn/en_show-141-475.html> |
 | responded | 200 | helsinki, helsinki-full-stack-open | <https://fullstackopen.com/en/about/> |
+| responded | 200 | amd-developer-ai-developer-hub | <https://github.com/ROCm/gpuaidev> |
+| responded | 200 | amd-developer-ai-developer-hub | <https://github.com/ROCm/gpuaidev/blob/main/README.md> |
 | responded | 200 | stanford-cs329z-fall-2026 | <https://github.com/cs329z/assignment1-harness> |
+| responded | 200 | intel-developer-systemverilog-workshop | <https://github.com/intel/FPGA-Devcloud> |
+| responded | 200 | intel-developer-systemverilog-workshop | <https://github.com/intel/FPGA-Devcloud/tree/master/main/QuickStartGuides/Workshop_System_Verilog> |
 | responded | 200 | ossu | <https://github.com/ossu/computer-science> |
+| responded | 200 | stanford-cs224w-course-notes | <https://github.com/snap-stanford/cs224w-notes> |
+| responded | 200 | stanford-cs221-autumn-2019 | <https://github.com/stanford-cs221/autumn2019> |
+| responded | 200 | stanford-cs221-autumn-2026 | <https://github.com/stanford-cs221/lectures> |
+| responded | 200 | stanford-cs221-autumn-2019 | <https://github.com/stanford-cs221/sample-projects> |
 | responded | 200 | stanford-cs336-spring-2025, stanford-cs336-spring-2026 | <https://github.com/stanford-cs336/assignment1-basics/tree/main> |
 | responded | 200 | stanford-cs336-spring-2024 | <https://github.com/stanford-cs336/spring2024-assignment1-basics> |
+| responded | 200 | stanford-cs224n-winter-2017 | <https://github.com/stanfordnlp/cs224n-winter17-notes> |
 | responded | 200 | hai, stanford-hai | <https://hai.stanford.edu/education> |
 | responded | 200 | uc-san-diego | <https://healthyaging.ucsd.edu/events/public-lectures.html> |
 | responded | 200 | openai-academy | <https://help.openai.com/en/articles/20001270-openai-academy-courses> |
+| responded | 200 | iit-delhi | <https://home.iitd.ac.in/> |
 | responded | 200 | hugging-face, hugging-face-llm-course | <https://huggingface.co/learn/llm-course/chapter1/1> |
+| responded | 200 | hugging-face-research | <https://huggingface.co/papers> |
 | responded | 200 | university-of-wisconsin-madison | <https://humanities.wisc.edu/about/> |
+| responded | 200 | kubernetes-tutorials | <https://kubernetes.io/docs/tutorials/> |
 | responded | 200 | arm-learning-paths | <https://learn.arm.com/learning-paths/> |
 | responded | 200 | microsoft, microsoft-describe-cloud-computing | <https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/> |
 | responded | 200 | unity-learn | <https://learn.unity.com/learn/> |
@@ -170,6 +193,10 @@ Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | github-skills | <https://skills.github.com/> |
 | responded | 200 | ibm-skillsbuild | <https://skillsbuild.org/?hl=en-US> |
 | responded | 200 | stanford-cs110-fall-2019 | <https://slides.com/tofergregg/lecture-01-introduction> |
+| responded | 200 | stanford-cs224w-course-notes | <https://snap-stanford.github.io/cs224w-notes/> |
+| responded | 200 | stanford-cs221-autumn-2026 | <https://stanford-cs221.github.io/> |
+| responded | 200 | stanford-cs221-autumn-2019 | <https://stanford-cs221.github.io/autumn2019/> |
+| responded | 200 | stanford-cs221-autumn-2026 | <https://stanford-cs221.github.io/autumn2026/> |
 | responded | 200 | upenn | <https://tinyml.seas.upenn.edu/> |
 | responded | 200 | salesforce-trailhead | <https://trailhead.salesforce.com/?lang=en> |
 | responded | 200 | linux-foundation-training | <https://training.linuxfoundation.org/courses/introduction-to-linux/> |
@@ -216,6 +243,7 @@ Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | athabasca-university | <https://www.athabascau.ca/about-au/glance.html> |
 | responded | 200 | university-of-auckland | <https://www.auckland.ac.nz/en/about-us/about-the-university/the-university/sustainability-and-environment/sustainable-development-goals/sdg-impact/sdg4-impact/lifelong-learning-free-educational-resources.html> |
 | responded | 200 | brown-university | <https://www.brown.edu/academics/non-degree> |
+| responded | 200 | cambridge-university | <https://www.cam.ac.uk/> |
 | responded | 200 | iit-bombay | <https://www.cdeep.iitb.ac.in/courses_participation.php> |
 | responded | 200 | umass-amherst | <https://www.cics.umass.edu/deans-lecture-series> |
 | responded | 200 | cisco-networking-academy | <https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html> |
@@ -235,11 +263,11 @@ Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | kyoto-university | <https://www.kyoto-u.ac.jp/en/education-campus/faq/2-7> |
 | responded | 200 | microsoft-research | <https://www.microsoft.com/en-us/research/group/deep-learning-group/videos/> |
 | responded | 200 | northwestern-university | <https://www.northwestern.edu/provost/initiatives/online-and-blended-learning/northwestern-moocs-enrollment.html> |
+| responded | 200 | national-taiwan-university | <https://www.ntu.edu.tw/english/> |
 | responded | 200 | nvidia, nvidia-fundamentals-of-deep-learning | <https://www.nvidia.com/en-eu/training/instructor-led-workshops/fundamentals-of-deep-learning/> |
 | responded | 200 | mit-14-01sc-fall-2011 | <https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/> |
 | responded | 200 | mit-14-01sc-fall-2011 | <https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/syllabus/syllabus/> |
 | responded | 200 | peking-university | <https://www.oir.pku.edu.cn/goc/Partner_Universities.htm> |
-| responded | 200 | qualcomm-developer | <https://www.qualcomm.com/developer/learning> |
 | responded | 200 | red-hat-training | <https://www.redhat.com/en/interactive-labs> |
 | responded | 200 | google-research | <https://www.research.google/conferences-and-events/google-at-eccv-2026/> |
 | responded | 200 | university-of-edinburgh | <https://www.shortcourses.ed.ac.uk/> |
