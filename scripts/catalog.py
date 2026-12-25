@@ -171,6 +171,7 @@ def render(providers, platforms, groups, records, warnings):
             anchor = name.lower().replace(" ", "-")
             index.append(f"- [{name}](#{anchor}) · {count}")
     index.append("\n[Try a study route](STUDY_ROUTES.md) · [Browse providers](PROVIDERS.md)\n")
+    index.append("More to explore pending human review · [Courses and textbooks](COURSES_AND_BOOKS.md) · [International study materials](OPEN_COURSES.md)\n")
     for name, tags in groups.items():
         matches = [r for r in records if r["subjects"][0] in tags]
         if not matches:

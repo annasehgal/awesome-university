@@ -13,7 +13,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from accept_report import accept_report
 from catalog import audit, load, overdue, render, validator
-from links import coverage, report, url_owners
+from links import GUIDES, coverage, discovery_links, report, url_owners
 
 
 class EvidenceTests(unittest.TestCase):
@@ -60,6 +60,27 @@ class EvidenceTests(unittest.TestCase):
         snapshot = "| <https://a.org/> | <https://old.org/> |"
         self.assertEqual(coverage({"https://a.org/", "https://b.org/"}, snapshot),
                          ({"https://b.org/"}, {"https://old.org/"}))
+
+    def test_guide_entries_are_checked_as_discovery_links(self):
+        owners = url_owners(self.providers, self.platforms, self.records)
+        for guide in GUIDES:
+            entries = list(discovery_links([guide], self.records))
+            self.assertTrue(entries)
+            for url, owner in entries:
+                self.assertIn(owner, owners[url.split("#")[0]])
+
+    def test_guide_rejects_unsafe_or_already_cataloged_urls(self):
+        with tempfile.TemporaryDirectory() as temp:
+            guide = Path(temp) / "picks.md"
+            for url in ("http://example.org/", "https://user@example.org/",
+                        self.records[0]["website"] + "#section"):
+                guide.write_text(f"| [Example]({url}) | Provider | Topic |\n")
+                with self.subTest(url=url), self.assertRaises(ValueError):
+                    list(discovery_links([guide], self.records))
+            guide.write_text("| [A](https://example.org/topic/) | A |\n"
+                             "| [B](https://example.org/topic) | B |\n")
+            with self.assertRaisesRegex(ValueError, "duplicate discovery"):
+                list(discovery_links([guide], []))
 
     def test_local_markdown_destinations(self):
         for folder in (Path("."), Path("docs"), Path(".github"), Path(".github/ISSUE_TEMPLATE")):

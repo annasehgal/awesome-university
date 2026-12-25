@@ -16,6 +16,8 @@ Each entry appears under its first subject. Search this page for additional tags
 
 [Try a study route](STUDY_ROUTES.md) · [Browse providers](PROVIDERS.md)
 
+More to explore pending human review · [Courses and textbooks](COURSES_AND_BOOKS.md) · [International study materials](OPEN_COURSES.md)
+
 ## Computing
 
 ### [AWS Cloud Practitioner Essentials June 2025](https://aws.amazon.com/blogs/training-and-certification/new-aws-cloud-practitioner-essentials/)
