@@ -30,6 +30,12 @@ Prepared 2026-12-25 from `LINK_REPORT.md` and the manual findings in `LINK_REVIE
 | [UT Austin training](https://tech.utexas.edu/services/training/) | Automated 403; manual review reached the training directory. | Keep the campus lead. Check LinkedIn Learning eligibility separately for students, faculty and staff. |
 | Columbia, Johns Hopkins, OpenLearn, Otago, Snowflake, Unreal Engine and Argonne URLs with automated 403s | These are access or anti-automation responses, not evidence of missing resources. | Preserve manually confirmed public resources and discovery hubs. Recheck individual offerings independently; mark login or institutional eligibility only when observed. |
 
+### P2 — Resolve edition mismatch before any CS336 assignment repair
+
+| Record | Finding | Repair |
+| --- | --- | --- |
+| [Stanford CS336 Spring 2025 and Spring 2026](https://cs336.stanford.edu/) | Both editions link to the same assignment repository branch, [assignment1-basics](https://github.com/stanford-cs336/assignment1-basics/tree/main). The repository README identifies the materials as Spring 2025, not Spring 2026. | Treat this as an edition mismatch, not a broken link or a dead resource. Keep both historical editions and the shared branch while a Spring 2026-specific official assignment is found or the Spring 2026 site confirms that the 2025 branch is intentional. Check the assignment PDF and repository provenance before changing either record. Do not silently rewrite the Spring 2025 or Spring 2026 edition. |
+
 ### P2 — Document login and enrollment gates
 
 | Resource | Current evidence | Repair |
