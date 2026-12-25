@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs224n-winter-2017",
+  "series": "stanford-cs224n",
+  "provider": "stanford",
+  "platform": "nlp",
+  "code": "CS224N",
+  "title": "Natural Language Processing with Deep Learning",
+  "edition": "Winter 2017",
+  "kind": "course",
+  "subjects": [
+    "nlp",
+    "deep-learning"
+  ],
+  "description": "Study word representations and neural sequence models for natural-language processing.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://github.com/stanfordnlp/cs224n-winter17-notes",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://github.com/stanfordnlp/cs224n-winter17-notes",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/stanfordnlp/cs224n-winter17-notes"
+  },
+  "access": "free-public",
+  "limitations": "The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-25",
+    "sources": [
+      "https://github.com/stanfordnlp/cs224n-winter17-notes"
+    ]
+  }
+}

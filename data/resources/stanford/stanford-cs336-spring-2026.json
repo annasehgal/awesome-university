@@ -30,7 +30,7 @@
     "repository": "https://github.com/stanford-cs336/assignment1-basics/tree/main"
   },
   "access": "unknown",
-  "limitations": "The assignment link is the first repository listed. Mutable branches can change between terms.",
+  "limitations": "The assignment link is the repository listed by the Spring 2026 course. The same repository is also referenced for the Spring 2025 edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.",
   "certificate": null,
   "credit": null,
   "status": "unknown",

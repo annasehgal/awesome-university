@@ -1,0 +1,45 @@
+{
+  "id": "university-of-british-columbia-diy-media",
+  "series": "university-of-british-columbia-diy-media",
+  "provider": "university-of-british-columbia",
+  "platform": null,
+  "code": null,
+  "title": "DIY Media Toolkit",
+  "edition": null,
+  "kind": "tutorial",
+  "subjects": [
+    "education",
+    "design"
+  ],
+  "description": "A guide collection for planning and creating instructional audio, video and screencasts.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://diy.open.ubc.ca/",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "free-public",
+  "limitations": "The Centre for Teaching, Learning and Technology presents this collection as a guide for media production. Individual toolkit pages have not been reviewed; UBC notes that CC BY-SA 4.0 applies except where otherwise stated.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": "CC BY-SA 4.0 except where otherwise stated.",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-25",
+    "sources": [
+      "https://diy.open.ubc.ca/"
+    ]
+  }
+}

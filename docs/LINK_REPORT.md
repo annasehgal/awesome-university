@@ -1,17 +1,16 @@
 # Link review
 
-Run on 2026-12-24 across 232 distinct URLs. Includes discovery leads. A response says nothing about course quality or availability. Redirects are left for manual review. No verification dates changed.
+Run on 2026-12-25 across 232 distinct URLs. Includes discovery leads. A response says nothing about course quality or availability. Redirects are left for manual review. No verification dates changed.
 
 [Read the manual link reviews](LINK_REVIEW_NOTES.md).
 
 ## Summary
 
 - Network or tls error — 4
-- Possible js or challenge — 6
-- Possible login — 1
+- Possible js or challenge — 7
 - Redirect — 3
-- Responded — 211
-- Restricted or blocked — 7
+- Responded — 207
+- Restricted or blocked — 11
 
 ## Metadata flags
 
@@ -27,21 +26,25 @@ Run on 2026-12-24 across 232 distinct URLs. Includes discovery leads. A response
 | network or TLS error | gaierror | stanford-cs234-winter-2018 | <https://mvideox.stanford.edu/Course/1033> |
 | possible JS or challenge | 200 | cip | <https://codeinplace.stanford.edu/> |
 | possible JS or challenge | 200 | university-of-british-columbia | <https://diy.open.ubc.ca/> |
+| possible JS or challenge | 200 | cloudflare-learning-center | <https://learn.cloudflare.com/courses/explore-cloudflare-dns> |
 | possible JS or challenge | 200 | mongodb-university | <https://learn.mongodb.com/> |
 | possible JS or challenge | 200 | stanford-cs109-autumn-2026 | <https://psetapp.stanford.edu/fall26/pset1/splash> |
 | possible JS or challenge | 200 | aws | <https://skillbuilder.aws/> |
 | possible JS or challenge | 200 | aws-aws-cloud-practitioner-essentials-june-2025 | <https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7> |
-| possible login | 200 | cloudflare-learning-center | <https://learn.cloudflare.com/courses/explore-cloudflare-dns> |
-| redirect | 301 | meta-fair | <https://ai.meta.com/learn/> |
+| redirect | 301 | meta-ai-learning-hub | <https://ai.meta.com/learn/> |
 | redirect | 301 | stanford-cs193t-autumn-2026 | <https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/course/syllabus> |
 | redirect | 303 | stanford-cs329z-fall-2026 | <https://youtu.be/DGI4vucR71w> |
 | restricted or blocked | 403 | nyu | <https://cds.nyu.edu/open-education/> |
 | restricted or blocked | 403 | online | <https://online.stanford.edu/free-courses> |
 | restricted or blocked | 403 | ut-austin | <https://tech.utexas.edu/services/training/> |
 | restricted or blocked | 403 | columbia-university | <https://www.alumni.columbia.edu/content/continue-your-columbia-education> |
+| restricted or blocked | 403 | argonne-national-laboratory | <https://www.anl.gov/ai/reference/ai-for-science-tutorial-series> |
+| restricted or blocked | 403 | deeplearning-ai, deeplearning-ai-chatgpt-prompt-engineering-for-developers | <https://www.deeplearning.ai/courses/chatgpt-prompt-eng> |
 | restricted or blocked | 403 | johns-hopkins | <https://www.jhu.edu/academics/online/> |
 | restricted or blocked | 403 | open-university, open-university-starting-with-psychology | <https://www.open.edu/openlearn/health-sports-psychology/psychology/starting-psychology/content-section-0?intro=1> |
 | restricted or blocked | 403 | university-of-otago | <https://www.otago.ac.nz/about/news/events/o-week/unio-101-university-transition-and-success> |
+| restricted or blocked | 403 | snowflake-university | <https://www.snowflake.com/en/resources/learn/snowflake-essentials-training/> |
+| restricted or blocked | 403 | unreal-engine-learning | <https://www.unrealengine.com/news/free-professional-unreal-engine-courses-now-available-on-the-epic-developer-community> |
 
 ## Other responses
 
@@ -210,7 +213,6 @@ Run on 2026-12-24 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | stanford-cs221-summer-2012-2013 | <https://web.stanford.edu/~cpiech/cs221/> |
 | responded | 200 | stanford-cs221-summer-2012-2013 | <https://web.stanford.edu/~cpiech/cs221/handouts/docs/MidtermSolution.pdf> |
 | responded | 200 | stanford-cs221-summer-2012-2013 | <https://web.stanford.edu/~cpiech/cs221/index.html> |
-| responded | 200 | argonne-national-laboratory | <https://www.anl.gov/ai/reference/ai-for-science-tutorial-series> |
 | responded | 200 | athabasca-university | <https://www.athabascau.ca/about-au/glance.html> |
 | responded | 200 | university-of-auckland | <https://www.auckland.ac.nz/en/about-us/about-the-university/the-university/sustainability-and-environment/sustainable-development-goals/sdg-impact/sdg4-impact/lifelong-learning-free-educational-resources.html> |
 | responded | 200 | brown-university | <https://www.brown.edu/academics/non-degree> |
@@ -221,7 +223,6 @@ Run on 2026-12-24 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | cornell, cornell-cs-3110-fall-2025 | <https://www.cs.cornell.edu/courses/cs3110/2025fa/> |
 | responded | 200 | cu-boulder | <https://www.cu.edu/mooc/cu-boulder-moocs> |
 | responded | 200 | databricks-academy | <https://www.databricks.com/learn/training/training-faqs> |
-| responded | 200 | deeplearning-ai, deeplearning-ai-chatgpt-prompt-engineering-for-developers | <https://www.deeplearning.ai/courses/chatgpt-prompt-eng> |
 | responded | 200 | docker-docs | <https://www.docker.com/101-tutorial/> |
 | responded | 200 | elastic-training | <https://www.elastic.co/training> |
 | responded | 200 | epfl | <https://www.epfl.ch/education/continuing-education/non-certifying-continuing-education/> |
@@ -242,7 +243,6 @@ Run on 2026-12-24 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | red-hat-training | <https://www.redhat.com/en/interactive-labs> |
 | responded | 200 | google-research | <https://www.research.google/conferences-and-events/google-at-eccv-2026/> |
 | responded | 200 | university-of-edinburgh | <https://www.shortcourses.ed.ac.uk/> |
-| responded | 200 | snowflake-university | <https://www.snowflake.com/en/resources/learn/snowflake-essentials-training/> |
 | responded | 200 | seoul-national-university | <https://www.snu.ac.kr/about/sharing-snu/knowledge-sharing> |
 | responded | 200 | tableau-learning | <https://www.tableau.com/learn/training> |
 | responded | 200 | the-odin-project | <https://www.theodinproject.com/paths> |
@@ -250,7 +250,6 @@ Run on 2026-12-24 across 232 distinct URLs. Includes discovery leads. A response
 | responded | 200 | tum-munich | <https://www.tum.de/en/studies/support-and-advice/support-during-studies/learning-workshops> |
 | responded | 200 | ucl | <https://www.ucl.ac.uk/events/lunch-hour-lectures> |
 | responded | 200 | ucla | <https://www.uclaextension.edu/uclaxopen> |
-| responded | 200 | unreal-engine-learning | <https://www.unrealengine.com/news/free-professional-unreal-engine-courses-now-available-on-the-epic-developer-community> |
 | responded | 200 | university-of-amsterdam | <https://www.uva.nl/en/openprogrammes> |
 | responded | 200 | stanford-cme295-autumn-2026 | <https://www.youtube.com/playlist?list=PLakGfbKCei80> |
 | responded | 200 | cornell-cs-3110-fall-2025 | <https://www.youtube.com/playlist?list=PLre5AT9JnKShBOPeuiD9b-I4XROIJhkIU> |
