@@ -4,9 +4,9 @@
   "provider": "stanford",
   "platform": "cs",
   "code": "CS224W",
-  "title": "Machine Learning with Graphs",
+  "title": "Machine Learning with Graphs — course notes",
   "edition": null,
-  "kind": "course",
+  "kind": "companion",
   "subjects": [
     "ml",
     "graph-theory"
@@ -30,13 +30,13 @@
     "repository": "https://github.com/snap-stanford/cs224w-notes"
   },
   "access": "free-public",
-  "limitations": "The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.",
+  "limitations": "The notes are marked as under construction. Their term and current maintenance status are unconfirmed.",
   "certificate": null,
   "credit": null,
-  "status": "maintained",
+  "status": "unknown",
   "license": null,
   "verification": {
-    "level": 2,
+    "level": 1,
     "date": "2026-12-25",
     "sources": [
       "https://snap-stanford.github.io/cs224w-notes/",

@@ -3,6 +3,9 @@ from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 import ipaddress
+import argparse
+import os
+import re
 from pathlib import Path
 import socket
 import time
@@ -10,7 +13,7 @@ from urllib.parse import urldefrag, urlsplit
 
 import requests
 
-from catalog import load, urls
+from catalog import load, overdue, urls
 
 
 def classify(code, body):
@@ -67,8 +70,7 @@ def batch(items):
     return results
 
 
-def report():
-    providers, platforms, _, records, warnings = load()
+def url_owners(providers, platforms, records):
     owners = defaultdict(set)
     for r in records:
         for u in urls(r):
@@ -77,17 +79,34 @@ def report():
         for name, p in group.items():
             if p[field]:
                 owners[urldefrag(p[field]).url].add(name)
+    return owners
+
+
+def coverage(owners, snapshot):
+    checked = set(re.findall(r"<(https://[^>]+)>", snapshot))
+    current = {u.replace("|", "%7C") for u in owners}
+    return current - checked, checked - current
+
+
+def report():
+    providers, platforms, _, records, warnings = load()
+    owners = url_owners(providers, platforms, records)
     hosts = defaultdict(list)
     for url in sorted(owners):
         hosts[urlsplit(url).hostname].append(url)
     with ThreadPoolExecutor(max_workers=6) as pool:
         results = sorted(item for group in pool.map(batch, hosts.values()) for item in group)
     counts = Counter(label for label, _, _ in results)
-    lines = ["# Link review", "", f"Run on {date.today()} across {len(results)} distinct URLs. "
+    today = date.today()
+    revision = os.environ.get("GITHUB_SHA", "local checkout")
+    lines = ["# Link review", "", f"Run on {today} across {len(results)} distinct URLs. "
              "Includes discovery leads. A response says nothing about course quality or availability. "
              "Redirects are left for manual review. No verification dates changed.", "",
+             f"Source revision: `{revision}`.", "",
              '[Read the manual link reviews](LINK_REVIEW_NOTES.md).', "", "## Summary", ""]
     lines.extend(f"- {k.capitalize()} — {v}" for k, v in sorted(counts.items()))
+    lines.extend(["", "## Evidence older than 180 days", ""])
+    lines.extend(f"- {rid}" for rid in overdue(records, today) or ["None"])
     lines.extend(["", "## Metadata flags", ""] + [f"- {w}" for w in warnings or ["None"]])
     for ok, title in [(False, "Review queue"), (True, "Other responses")]:
         lines.extend(["", "## "+title, "", "| Result | HTTP or error | Record or lead | URL |",
@@ -100,4 +119,16 @@ def report():
 
 
 if __name__ == "__main__":
-    Path("docs/LINK_REPORT.md").write_text(report(), encoding="utf8")
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--coverage", action="store_true", help="Compare URLs offline without changing files")
+    args = parser.parse_args()
+    path = Path("docs/LINK_REPORT.md")
+    if args.coverage:
+        providers, platforms, _, records, _ = load()
+        owners = url_owners(providers, platforms, records)
+        pending, obsolete = coverage(owners, path.read_text(encoding="utf8"))
+        print(f"{len(owners)} current URLs, {len(pending)} pending, {len(obsolete)} obsolete")
+        for u in sorted(pending):
+            print("Pending:", u)
+    else:
+        path.write_text(report(), encoding="utf8")

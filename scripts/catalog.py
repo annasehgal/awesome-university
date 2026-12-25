@@ -4,7 +4,7 @@ import json
 import re
 import sys
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
@@ -46,6 +46,11 @@ def key(value):
     return re.sub(r"[\W_]+", "", (value or "").casefold())
 
 
+def overdue(records, today):
+    return sorted(r["id"] for r in records
+                  if (today - date.fromisoformat(r["verification"]["date"])).days > 180)
+
+
 def audit(providers, platforms, groups, records):
     errors, warnings = [], []
     seen, shared = {}, defaultdict(set)
@@ -72,13 +77,20 @@ def audit(providers, platforms, groups, records):
             errors.append(f"{rid}: unknown subject")
         if r["website"] not in v["sources"]:
             errors.append(f"{rid}: website missing from sources")
+        if r.get("video_warning") and not r["materials"]["video"]:
+            errors.append(f"{rid}: video warning without video")
+        notes = v.get("observations", {})
+        structure = [r["materials"][k] for k in ("syllabus", "lectures")]
+        if v["level"] >= 2 and not any(u in v["sources"] for u in structure) and not notes.get("structure"):
+            errors.append(f"{rid}: cite a syllabus or lecture index or document structure")
+        for level, field in enumerate(("materials", "access", "progression"), 3):
+            if v["level"] >= level and not notes.get(field, "").strip():
+                errors.append(f"{rid}: missing {field} observation")
         if v["level"] >= 4 and r["access"] == "unknown":
             errors.append(f"{rid}: access evidence needed")
         age = (date.today() - date.fromisoformat(v["date"])).days
         if age < 0:
             errors.append(f"{rid}: future review")
-        if age > 180:
-            warnings.append(f"{rid}: review older than 180 days")
         edition = key(r["edition"])
         identities = [("id", rid), ("series", r["series"], edition),
                       ("title", p, key(r["title"]), edition),
@@ -145,8 +157,20 @@ def render(providers, platforms, groups, records, warnings):
              "| Review level | Entries |\n| --- | ---: |"]
     counts = Counter(r["verification"]["level"] for r in records)
     stats.extend(f"| {i} | {counts[i]} |" for i in range(1, 6))
-    stats.append("\n## Shared URLs and overdue reviews\n")
+    stats.append("\n## Review calendar\n")
+    stats.append("Recheck each group after 180 days. Run `python3 scripts/catalog.py` to list records overdue today.\n")
+    due = Counter(date.fromisoformat(r["verification"]["date"]) + timedelta(days=181) for r in records)
+    stats.extend(f"- From {day} · {count} records" for day, count in sorted(due.items()))
+    stats.append("\n## Shared URLs\n")
     stats.extend(f"- {w}" for w in warnings or ["None"])
+    primary = Counter(r["subjects"][0] for r in records)
+    index.append("## Jump to a subject\n")
+    for name, tags in groups.items():
+        count = sum(primary[t] for t in tags)
+        if count:
+            anchor = name.lower().replace(" ", "-")
+            index.append(f"- [{name}](#{anchor}) · {count}")
+    index.append("\n[Try a study route](STUDY_ROUTES.md) · [Browse providers](PROVIDERS.md)\n")
     for name, tags in groups.items():
         matches = [r for r in records if r["subjects"][0] in tags]
         if not matches:
@@ -162,7 +186,8 @@ def render(providers, platforms, groups, records, warnings):
                           f"**Access** ({r['access']}) {md(r['limitations'])}\n",
                           f"[Details and sources]({record(r)}) · L{v['level']} · {v['date']} · status {r['status']}\n"])
             if r["provider"] == "stanford":
-                materials = " · ".join(f"[{k}]({u})" for k, u in r["materials"].items() if u)
+                labels = {"video": "video (" + r["video_warning"] + ")"} if r.get("video_warning") else {}
+                materials = " · ".join(f"[{labels.get(k, k)}]({u})" for k, u in r["materials"].items() if u)
                 stan.extend([f"### [{label}]({r['website']})\n", md(r["description"])+"\n",
                              f"- **Instructor** {md(r['instructors'])}",
                              f"- **Preparation** {md(r['prerequisites'])}",
@@ -185,6 +210,8 @@ def render(providers, platforms, groups, records, warnings):
                 name = f"[{name}]({provider['lead']})"
             count = sum(r["provider"] == pid for r in records)
             resources = f"[{count}](../data/resources/{pid}/)" if count else "Discovery lead"
+            if pid == "stanford":
+                resources += " · [Course guide](STANFORD.md)"
             directory.append(f"| {name} | {provider['country'] or '—'} | {resources} |")
         directory.append("")
     return {f"docs/{name}.md": "\n".join(lines).rstrip()+"\n" for name, lines in
@@ -202,3 +229,5 @@ if __name__ == "__main__":
         elif not Path(file).exists() or Path(file).read_text(encoding="utf8") != content:
             sys.exit(f"Regenerate {file} with --write")
     print(f"{len(data[3])} records validated. {len(data[4])} review flags.")
+    for rid in overdue(data[3], date.today()):
+        print(f"Review overdue: {rid}")

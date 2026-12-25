@@ -13,7 +13,7 @@
   ],
   "description": "Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.",
   "level": null,
-  "instructors": null,
+  "instructors": "Percy Liang, Dorsa Sadigh",
   "prerequisites": null,
   "duration": null,
   "website": "https://stanford-cs221.github.io/autumn2019/",
@@ -29,14 +29,14 @@
     "textbook": null,
     "repository": "https://github.com/stanford-cs221/autumn2019"
   },
-  "access": "free-public",
-  "limitations": "The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.",
+  "access": "mixed",
+  "limitations": "Public course pages and sample projects are available. Recordings require a Canvas login. The sample repository may change independently of the 2019 edition.",
   "certificate": null,
   "credit": null,
   "status": "archived",
   "license": null,
   "verification": {
-    "level": 2,
+    "level": 1,
     "date": "2026-12-25",
     "sources": [
       "https://stanford-cs221.github.io/autumn2019/",

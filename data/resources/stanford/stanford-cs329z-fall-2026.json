@@ -17,6 +17,7 @@
   "prerequisites": null,
   "duration": null,
   "website": "https://cs329z.stanford.edu/",
+  "video_warning": "reported unavailable",
   "materials": {
     "syllabus": "https://cs329z.stanford.edu/index.html#schedule",
     "lectures": "https://web.stanford.edu/class/cs329z/slides/lecture01.pdf",
@@ -30,7 +31,7 @@
     "repository": null
   },
   "access": "unknown",
-  "limitations": "The linked YouTube video displayed an unavailable message to a reader. The historical link is retained for correction; a replacement matching this lecture is unconfirmed. The course site lists other videos and paper discussions, but their playback is unconfirmed.",
+  "limitations": "The linked video was unavailable to a reader. Other recordings are untested. Assignment 1 includes offline tests and live model tests that require an API key and cost money. Check terminal isolation on your platform before running code. Keep credentials out of shared files.",
   "certificate": null,
   "credit": null,
   "status": "unknown",
@@ -39,7 +40,8 @@
     "level": 1,
     "date": "2026-12-24",
     "sources": [
-      "https://cs329z.stanford.edu/"
+      "https://cs329z.stanford.edu/",
+      "https://github.com/cs329z/assignment1-harness"
     ]
   }
 }

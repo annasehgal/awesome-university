@@ -74,23 +74,23 @@ Use Python loops and functions to manipulate images, then process strings and gr
 
 Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
 
-- **Instructor** unknown
+- **Instructor** Percy Liang, Dorsa Sadigh
 - **Preparation** unknown
 - **Materials** [syllabus](https://stanford-cs221.github.io/autumn2019/) · [projects](https://github.com/stanford-cs221/sample-projects) · [repository](https://github.com/stanford-cs221/autumn2019)
-- **Access** The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.
+- **Access** Public course pages and sample projects are available. Recordings require a Canvas login. The sample repository may change independently of the 2019 edition.
 - **Rights** unknown
-- [Full record](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L2 · 2026-12-25
+- [Full record](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L1 · 2026-12-25
 
-### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/)
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/autumn2026/)
 
 Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.
 
-- **Instructor** unknown
+- **Instructor** Percy Liang
 - **Preparation** unknown
-- **Materials** [lectures](https://github.com/stanford-cs221/lectures) · [repository](https://github.com/stanford-cs221/lectures)
-- **Access** The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.
+- **Materials** [syllabus](https://stanford-cs221.github.io/autumn2026/) · [lectures](https://github.com/stanford-cs221/lectures) · [repository](https://github.com/stanford-cs221/lectures)
+- **Access** The course links to public slides and code. Recordings require Canvas. The lecture README names Autumn 2026 while the repository description names 2025. Check the term before using individual files.
 - **Rights** unknown
-- [Full record](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L2 · 2026-12-25
+- [Full record](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L1 · 2026-12-25
 
 ### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
 
@@ -164,8 +164,8 @@ Choose tasks for an agent, build a harness around a language model and evaluate 
 
 - **Instructor** Diyi Yang, Michael Ryan, John Yang
 - **Preparation** unknown
-- **Materials** [syllabus](https://cs329z.stanford.edu/index.html#schedule) · [lectures](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [video](https://youtu.be/DGI4vucR71w) · [assignments](https://github.com/cs329z/assignment1-harness) · [projects](https://cs329z.stanford.edu/project.html)
-- **Access** The linked YouTube video displayed an unavailable message to a reader. The historical link is retained for correction; a replacement matching this lecture is unconfirmed. The course site lists other videos and paper discussions, but their playback is unconfirmed.
+- **Materials** [syllabus](https://cs329z.stanford.edu/index.html#schedule) · [lectures](https://web.stanford.edu/class/cs329z/slides/lecture01.pdf) · [video (reported unavailable)](https://youtu.be/DGI4vucR71w) · [assignments](https://github.com/cs329z/assignment1-harness) · [projects](https://cs329z.stanford.edu/project.html)
+- **Access** The linked video was unavailable to a reader. Other recordings are untested. Assignment 1 includes offline tests and live model tests that require an API key and cost money. Check terminal isolation on your platform before running code. Keep credentials out of shared files.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs329z-fall-2026.json) · L1 · 2026-12-24
 
@@ -235,17 +235,6 @@ Compare supervised prediction with unsupervised pattern discovery and decision m
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs229-summer-2026.json) · L1 · 2026-12-24
 
-### [CS224W Machine Learning with Graphs](https://snap-stanford.github.io/cs224w-notes/)
-
-Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
-
-- **Instructor** unknown
-- **Preparation** unknown
-- **Materials** [lectures](https://snap-stanford.github.io/cs224w-notes/) · [repository](https://github.com/snap-stanford/cs224w-notes)
-- **Access** The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.
-- **Rights** unknown
-- [Full record](../data/resources/stanford/stanford-cs224w-course-notes.json) · L2 · 2026-12-25
-
 ### [CS224W Machine Learning with Graphs Fall 2026](https://web.stanford.edu/class/cs224w/)
 
 Use graph structure to represent nodes and study how message passing supports predictions.
@@ -257,16 +246,16 @@ Use graph structure to represent nodes and study how message passing supports pr
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs224w-fall-2026.json) · L1 · 2026-12-24
 
-### [CS224N Natural Language Processing with Deep Learning Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+### [CS224W Machine Learning with Graphs — course notes](https://snap-stanford.github.io/cs224w-notes/)
 
-Study word representations and neural sequence models for natural-language processing.
+Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
 
 - **Instructor** unknown
 - **Preparation** unknown
-- **Materials** [lectures](https://github.com/stanfordnlp/cs224n-winter17-notes) · [repository](https://github.com/stanfordnlp/cs224n-winter17-notes)
-- **Access** The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+- **Materials** [lectures](https://snap-stanford.github.io/cs224w-notes/) · [repository](https://github.com/snap-stanford/cs224w-notes)
+- **Access** The notes are marked as under construction. Their term and current maintenance status are unconfirmed.
 - **Rights** unknown
-- [Full record](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L2 · 2026-12-25
+- [Full record](../data/resources/stanford/stanford-cs224w-course-notes.json) · L1 · 2026-12-25
 
 ### [CS224N Natural Language Processing with Deep Learning Winter 2026](https://web.stanford.edu/class/cs224n/index.html)
 
@@ -279,13 +268,24 @@ Represent words as vectors and build neural models that process sequences and at
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs224n-winter-2026.json) · L1 · 2026-12-24
 
+### [CS224N Natural Language Processing with Deep Learning — course notes Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+
+Study word representations and neural sequence models for natural-language processing.
+
+- **Instructor** unknown
+- **Preparation** unknown
+- **Materials** [lectures](https://github.com/stanfordnlp/cs224n-winter17-notes) · [repository](https://github.com/stanfordnlp/cs224n-winter17-notes)
+- **Access** The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+- **Rights** unknown
+- [Full record](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L1 · 2026-12-25
+
 ### [CS234 Reinforcement Learning Winter 2018](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/)
 
 Compare how agents estimate long-term rewards and improve policies through interaction.
 
 - **Instructor** Emma Brunskill
 - **Preparation** Python, probability and statistics. See page for further math requirements.
-- **Materials** [syllabus](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html) · [lectures](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html) · [video](https://mvideox.stanford.edu/Course/1033) · [assignments](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/assignments.html) · [projects](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/project.html)
+- **Materials** [syllabus](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html) · [lectures](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html) · [video (historical host unreachable)](https://mvideox.stanford.edu/Course/1033) · [assignments](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/assignments.html) · [projects](https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/project.html)
 - **Access** The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately. An official replacement matching the Winter 2018 lectures is unconfirmed.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs234-winter-2018.json) · L2 · 2026-12-24
@@ -303,7 +303,7 @@ Practice prompting, managing sources and evaluating when to delegate actions to 
 
 ### [CME295 Transformers & Large Language Models Autumn 2026](https://cme295.stanford.edu/)
 
-Follow text from tokenization and embeddings into attention layers and transformer applications.
+Study transformers and language models, then explore tool calling, context management and agent evaluation in lectures 6 and 7.
 
 - **Instructor** Afshine Amidi, Shervine Amidi
 - **Preparation** unknown

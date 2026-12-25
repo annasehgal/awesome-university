@@ -16,6 +16,7 @@
   "prerequisites": "Python, probability and statistics. See page for further math requirements.",
   "duration": null,
   "website": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/",
+  "video_warning": "historical host unreachable",
   "materials": {
     "syllabus": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html",
     "lectures": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html",
