@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs221-autumn-2026",
+  "series": "stanford-cs221",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS221",
+  "title": "Artificial Intelligence: Principles and Techniques",
+  "edition": "Autumn 2026",
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "algorithms"
+  ],
+  "description": "Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://stanford-cs221.github.io/",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://github.com/stanford-cs221/lectures",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/stanford-cs221/lectures"
+  },
+  "access": "free-public",
+  "limitations": "The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.",
+  "certificate": null,
+  "credit": null,
+  "status": "maintained",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-25",
+    "sources": [
+      "https://github.com/stanford-cs221/lectures",
+      "https://stanford-cs221.github.io/"
+    ]
+  }
+}

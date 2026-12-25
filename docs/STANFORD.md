@@ -70,6 +70,28 @@ Use Python loops and functions to manipulate images, then process strings and gr
 - **Rights** © Stanford 2026. Reuse terms unknown.
 - [Full record](../data/resources/stanford/stanford-cs106a-autumn-2026.json) · L1 · 2026-12-24
 
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2019](https://stanford-cs221.github.io/autumn2019/)
+
+Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
+
+- **Instructor** unknown
+- **Preparation** Programming experience, probability and linear algebra
+- **Materials** [syllabus](https://stanford-cs221.github.io/autumn2019/) · [projects](https://github.com/stanford-cs221/sample-projects) · [repository](https://github.com/stanford-cs221/autumn2019)
+- **Access** The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.
+- **Rights** unknown
+- [Full record](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L2 · 2026-12-25
+
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/)
+
+Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.
+
+- **Instructor** unknown
+- **Preparation** unknown
+- **Materials** [lectures](https://github.com/stanford-cs221/lectures) · [repository](https://github.com/stanford-cs221/lectures)
+- **Access** The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.
+- **Rights** unknown
+- [Full record](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L2 · 2026-12-25
+
 ### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
 
 Model search decisions with Pacman and study learning through vision and driving exercises.
@@ -213,6 +235,17 @@ Compare supervised prediction with unsupervised pattern discovery and decision m
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs229-summer-2026.json) · L1 · 2026-12-24
 
+### [CS224W Machine Learning with Graphs](https://snap-stanford.github.io/cs224w-notes/)
+
+Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
+
+- **Instructor** unknown
+- **Preparation** unknown
+- **Materials** [lectures](https://snap-stanford.github.io/cs224w-notes/) · [repository](https://github.com/snap-stanford/cs224w-notes)
+- **Access** The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.
+- **Rights** unknown
+- [Full record](../data/resources/stanford/stanford-cs224w-course-notes.json) · L2 · 2026-12-25
+
 ### [CS224W Machine Learning with Graphs Fall 2026](https://web.stanford.edu/class/cs224w/)
 
 Use graph structure to represent nodes and study how message passing supports predictions.
@@ -223,6 +256,17 @@ Use graph structure to represent nodes and study how message passing supports pr
 - **Access** Recordings use Canvas for enrolled students. Public resources may cover earlier terms.
 - **Rights** unknown
 - [Full record](../data/resources/stanford/stanford-cs224w-fall-2026.json) · L1 · 2026-12-24
+
+### [CS224N Natural Language Processing with Deep Learning Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+
+Study word representations and neural sequence models for natural-language processing.
+
+- **Instructor** unknown
+- **Preparation** unknown
+- **Materials** [lectures](https://github.com/stanfordnlp/cs224n-winter17-notes) · [repository](https://github.com/stanfordnlp/cs224n-winter17-notes)
+- **Access** The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+- **Rights** unknown
+- [Full record](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L2 · 2026-12-25
 
 ### [CS224N Natural Language Processing with Deep Learning Winter 2026](https://web.stanford.edu/class/cs224n/index.html)
 

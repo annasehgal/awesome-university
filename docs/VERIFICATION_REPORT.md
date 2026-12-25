@@ -2,12 +2,12 @@
 
 # Evidence inventory
 
-51 entries from 22 providers. 131 provider identities including discovery leads.
+55 entries from 22 providers. 131 provider identities including discovery leads.
 
 | Review level | Entries |
 | --- | ---: |
 | 1 | 41 |
-| 2 | 10 |
+| 2 | 14 |
 | 3 | 0 |
 | 4 | 0 |
 | 5 | 0 |

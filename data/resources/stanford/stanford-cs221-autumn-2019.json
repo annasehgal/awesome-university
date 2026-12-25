@@ -1,0 +1,47 @@
+{
+  "id": "stanford-cs221-autumn-2019",
+  "series": "stanford-cs221",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS221",
+  "title": "Artificial Intelligence: Principles and Techniques",
+  "edition": "Autumn 2019",
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "algorithms"
+  ],
+  "description": "Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://stanford-cs221.github.io/autumn2019/",
+  "materials": {
+    "syllabus": "https://stanford-cs221.github.io/autumn2019/",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": "https://github.com/stanford-cs221/sample-projects",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/stanford-cs221/autumn2019"
+  },
+  "access": "free-public",
+  "limitations": "The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-25",
+    "sources": [
+      "https://stanford-cs221.github.io/autumn2019/",
+      "https://github.com/stanford-cs221/autumn2019",
+      "https://github.com/stanford-cs221/sample-projects"
+    ]
+  }
+}
