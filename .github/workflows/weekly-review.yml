@@ -8,7 +8,7 @@ permissions:
 concurrency: weekly-catalog-review
 jobs:
   report:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/catalog-review-improvements'
+    if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -45,8 +45,7 @@ jobs:
         run: python3 -I scripts/accept_report.py
       - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
-          base: catalog-review-improvements
-          branch: automation/weekly-link-review-preview-54167db
+          branch: automation/weekly-link-review
           title: Update weekly catalog review
           commit-message: Refresh catalog review reports
           body: Review changed responses and aging source checks before merging.

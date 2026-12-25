@@ -8,7 +8,7 @@
 
 This report preserves the findings at the audited commit. The follow-up branch keeps 59 records, reclassifies two note collections, lowers four unsupported level-2 claims and adds assignment warnings. It moves the institution-specific guide into provider navigation, adds study routes and separates the review calendar from the live overdue list. Evidence observations, an offline URL comparison and a separate publication job address parts of roadmap items 1–8.
 
-The saved scan still covers 232 of 253 current URLs after adding a term-specific source. Run `python3 scripts/links.py --coverage` for the current difference. The next hosted dispatch must verify the revised workflow. Open work includes human review of the pilot paths, dated evidence for deeper ratings, network isolation and a hashed dependency lock. Optional tools and badges remain deferred.
+The previous scan covered 232 of 253 current URLs after adding a term-specific source. The [hosted verification run](https://github.com/annasehgal/awesome-university/actions/runs/51771486057) checked all 253 URLs and produced [PR #8](https://github.com/annasehgal/awesome-university/pull/8) against the feature branch. Of the 21 additional URLs, 19 responded normally, Purdue showed a possible login and OpenMined redirected. Run `python3 scripts/links.py --coverage` to compare your checkout with its saved report. Open work includes human review of the pilot paths, dated evidence for deeper ratings, network isolation and a hashed dependency lock. Optional tools and badges remain deferred.
 
 ## Executive summary
 
