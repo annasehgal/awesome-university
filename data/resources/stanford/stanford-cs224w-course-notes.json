@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs224w-course-notes",
+  "series": "stanford-cs224w",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS224W",
+  "title": "Machine Learning with Graphs",
+  "edition": null,
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "graph-theory"
+  ],
+  "description": "Use graph representations and network methods to analyze node, edge and graph-level prediction problems.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://snap-stanford.github.io/cs224w-notes/",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://snap-stanford.github.io/cs224w-notes/",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/snap-stanford/cs224w-notes"
+  },
+  "access": "free-public",
+  "limitations": "The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.",
+  "certificate": null,
+  "credit": null,
+  "status": "maintained",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-25",
+    "sources": [
+      "https://snap-stanford.github.io/cs224w-notes/",
+      "https://github.com/snap-stanford/cs224w-notes"
+    ]
+  }
+}

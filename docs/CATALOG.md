@@ -128,6 +128,26 @@ Work through shell pipelines, editor workflows, data wrangling and version contr
 
 ## Artificial intelligence
 
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2019](https://stanford-cs221.github.io/autumn2019/)
+
+Stanford University · course · level unknown · ml, algorithms
+
+Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
+
+**Access** (free-public) The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.
+
+[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L2 · 2026-12-25 · status archived
+
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/)
+
+Stanford University · course · level unknown · ml, algorithms
+
+Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.
+
+**Access** (free-public) The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.
+
+[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L2 · 2026-12-25 · status maintained
+
 ### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
 
 Stanford University · course · level unknown · ml, algorithms
@@ -298,6 +318,16 @@ Move from regression to classification and compare approaches to representing nu
 
 [Details and sources](../data/resources/google/google-machine-learning-crash-course.json) · L1 · 2026-12-24 · status unknown
 
+### [CS224W Machine Learning with Graphs](https://snap-stanford.github.io/cs224w-notes/)
+
+Stanford University · course · level unknown · ml, graph-theory
+
+Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
+
+**Access** (free-public) The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.
+
+[Details and sources](../data/resources/stanford/stanford-cs224w-course-notes.json) · L2 · 2026-12-25 · status maintained
+
 ### [CS224W Machine Learning with Graphs Fall 2026](https://web.stanford.edu/class/cs224w/)
 
 Stanford University · course · level unknown · ml, graph-theory
@@ -307,6 +337,16 @@ Use graph structure to represent nodes and study how message passing supports pr
 **Access** (mixed) Recordings use Canvas for enrolled students. Public resources may cover earlier terms.
 
 [Details and sources](../data/resources/stanford/stanford-cs224w-fall-2026.json) · L1 · 2026-12-24 · status unknown
+
+### [CS224N Natural Language Processing with Deep Learning Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+
+Stanford University · course · level unknown · nlp, deep-learning
+
+Study word representations and neural sequence models for natural-language processing.
+
+**Access** (free-public) The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+
+[Details and sources](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L2 · 2026-12-25 · status archived
 
 ### [CS224N Natural Language Processing with Deep Learning Winter 2026](https://web.stanford.edu/class/cs224n/index.html)
 
