@@ -1,0 +1,44 @@
+{
+  "id": "iit-kharagpur-introduction-to-machine-learning-jul-sep-2026",
+  "series": "iit-kharagpur-introduction-to-machine-learning",
+  "provider": "iit-kharagpur",
+  "platform": null,
+  "code": "106105152",
+  "title": "Introduction to Machine Learning - IITKGP",
+  "edition": "July-September 2026",
+  "kind": "mooc",
+  "subjects": [
+    "ml"
+  ],
+  "description": "An eight-week introduction to machine learning taught by IIT Kharagpur faculty, listed with 45 lessons.",
+  "level": null,
+  "instructors": "Sudeshna Sarkar",
+  "prerequisites": null,
+  "duration": "8 weeks",
+  "website": "https://www.nptel.ac.in/courses/106105152",
+  "materials": {
+    "syllabus": "https://www.nptel.ac.in/courses/106105152",
+    "lectures": "https://www.nptel.ac.in/courses/106105152",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "The July-September 2026 enrollment is closed. The reviewed page described free auditing and a paid certification exam; access to individual lessons and assignments was not rechecked.",
+  "certificate": "NPTEL certification requires paid exam registration and a passing combined score.",
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-25",
+    "sources": [
+      "https://www.nptel.ac.in/courses/106105152"
+    ]
+  }
+}

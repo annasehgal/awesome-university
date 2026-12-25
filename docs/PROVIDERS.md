@@ -27,7 +27,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [IIT Bombay](https://www.cdeep.iitb.ac.in/courses_participation.php) | IN | Discovery lead |
 | IIT Delhi | IN | Discovery lead |
 | [IIT Kanpur](https://www.iitk.ac.in/see/courses.html) | IN | Discovery lead |
-| [IIT Kharagpur](https://www.nptel.ac.in/courses/106105152) | IN | Discovery lead |
+| [IIT Kharagpur](https://www.nptel.ac.in/courses/106105152) | IN | [1](../data/resources/iit-kharagpur/) |
 | [IIT Madras](https://nptel.ac.in/courses/112106286) | IN | [1](../data/resources/iit-madras/) |
 | [Imperial College London](https://www.imperial.ac.uk/whats-on/about-imperial-events/our-events/) | GB | Discovery lead |
 | [Indian Institute of Science](https://cce.iisc.ac.in/) | IN | Discovery lead |
@@ -58,7 +58,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [University College London](https://www.ucl.ac.uk/events/lunch-hour-lectures) | GB | Discovery lead |
 | [University of Amsterdam](https://www.uva.nl/en/openprogrammes) | NL | Discovery lead |
 | [University of Auckland](https://www.auckland.ac.nz/en/about-us/about-the-university/the-university/sustainability-and-environment/sustainable-development-goals/sdg-impact/sdg4-impact/lifelong-learning-free-educational-resources.html) | NZ | Discovery lead |
-| [University of British Columbia](https://diy.open.ubc.ca/) | CA | Discovery lead |
+| [University of British Columbia](https://diy.open.ubc.ca/) | CA | [1](../data/resources/university-of-british-columbia/) |
 | [University of California, Berkeley](https://data8.org/fa24/) | US | [1](../data/resources/berkeley/) |
 | [University of California, Los Angeles](https://www.uclaextension.edu/uclaxopen) | US | Discovery lead |
 | [University of California, San Diego](https://healthyaging.ucsd.edu/events/public-lectures.html) | US | Discovery lead |
