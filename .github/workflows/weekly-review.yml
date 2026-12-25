@@ -4,8 +4,7 @@ on:
     - cron: '23 7 * * 1'
   workflow_dispatch:
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 concurrency: weekly-catalog-review
 jobs:
   report:
@@ -13,28 +12,41 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - run: python scripts/catalog.py --write
+      - run: python scripts/catalog.py
       - run: python scripts/links.py
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: weekly-link-review
           path: docs/LINK_REPORT.md
-      - uses: peter-evans/create-pull-request@v8
+          if-no-files-found: error
+  publish:
+    needs: report
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: weekly-link-review
+          path: ${{ runner.temp }}/review
+      - name: Validate and copy the report as plain text
+        run: python3 -I scripts/accept_report.py
+      - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           branch: automation/weekly-link-review
           title: Update weekly catalog review
           commit-message: Refresh catalog review reports
           body: Review changed responses and aging source checks before merging.
-          add-paths: |
-            docs/LINK_REPORT.md
-            docs/VERIFICATION_REPORT.md
-            docs/CATALOG.md
-            docs/PROVIDERS.md
-            docs/STANFORD.md
+          add-paths: docs/LINK_REPORT.md

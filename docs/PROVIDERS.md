@@ -49,7 +49,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Seoul National University](https://www.snu.ac.kr/about/sharing-snu/knowledge-sharing) | KR | Discovery lead |
 | [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/study-sjtu/special/programs/3) | CN | Discovery lead |
 | [Sorbonne University](https://lettres.sorbonne-universite.fr/formation/mooc) | FR | Discovery lead |
-| [Stanford University](https://see.stanford.edu/) | US | [33](../data/resources/stanford/) |
+| [Stanford University](https://see.stanford.edu/) | US | [33](../data/resources/stanford/) · [Course guide](STANFORD.md) |
 | [Technical University of Munich](https://www.tum.de/en/studies/support-and-advice/support-during-studies/learning-workshops) | DE | Discovery lead |
 | [The Open University](https://www.open.edu/openlearn/health-sports-psychology/psychology/starting-psychology/content-section-0?intro=1) | GB | [1](../data/resources/open-university/) |
 | [Tsinghua University](https://www.tsinghua.edu.cn/en/Admissions/Online_Education/Global_Open_Courses.htm) | CN | Discovery lead |

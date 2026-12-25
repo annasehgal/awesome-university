@@ -6,12 +6,19 @@
 
 | Review level | Entries |
 | --- | ---: |
-| 1 | 45 |
-| 2 | 14 |
+| 1 | 49 |
+| 2 | 10 |
 | 3 | 0 |
 | 4 | 0 |
 | 5 | 0 |
 
-## Shared URLs and overdue reviews
+## Review calendar
+
+Recheck each group after 180 days. Run `python3 scripts/catalog.py` to list records overdue today.
+
+- From 2027-06-23 · 51 records
+- From 2027-06-24 · 8 records
+
+## Shared URLs
 
 - Shared repository https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026

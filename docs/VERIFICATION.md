@@ -13,3 +13,13 @@ Assign the highest cumulative level supported by the sources. Record the local c
 A null field means unconfirmed. A materials URL can lead to an index, an individual sample or an enrollment gate. Free-preview describes the accessible portion. An archived edition can remain valuable indefinitely. Record explicit provider conditions for any credit or certificate. Review older evidence after 180 days.
 
 The weekly report records a bounded anonymous HTTP request per URL, checks redirect and error responses, and flags some login pages and JavaScript challenges. It samples the first 32 KiB of HTML. Reviewers inspect redirect destinations, platform changes, media playback, file permissions and edition drift. A successful response alone cannot verify those properties.
+
+## Recording evidence
+
+At level 2, cite a syllabus or lecture index among the sources or describe the structure in `verification.observations.structure`. A person must still inspect the schedule. A public file alone cannot establish that the whole course is accessible.
+
+For higher levels include cumulative, nonempty notes under `verification.observations`. At level 3, `materials` describes the lesson and practice sampled. At level 4, `access` describes what opened anonymously and what required login, payment or special equipment. At level 5, `progression` traces an objective through practice and assessment. Link the supporting pages in `verification.sources`. A validator can check the presence of notes. The reviewer must assess their accuracy.
+
+Use `video_warning` for a retained video link known to be unavailable or unreliable. Keep its history in the review notes. Use `companion` for standalone course notes. Keep the human review date unchanged when doing automated maintenance.
+
+The review calendar starts flagging entries on day 181. Run `python3 scripts/links.py --coverage` offline to see URLs missing from the saved snapshot. The next weekly scan refreshes the response classifications and overdue list.

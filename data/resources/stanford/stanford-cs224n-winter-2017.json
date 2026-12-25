@@ -4,9 +4,9 @@
   "provider": "stanford",
   "platform": "nlp",
   "code": "CS224N",
-  "title": "Natural Language Processing with Deep Learning",
+  "title": "Natural Language Processing with Deep Learning — course notes",
   "edition": "Winter 2017",
-  "kind": "course",
+  "kind": "companion",
   "subjects": [
     "nlp",
     "deep-learning"
@@ -36,7 +36,7 @@
   "status": "archived",
   "license": null,
   "verification": {
-    "level": 2,
+    "level": 1,
     "date": "2026-12-25",
     "sources": [
       "https://github.com/stanfordnlp/cs224n-winter17-notes"

@@ -5,12 +5,12 @@ Explore university courses, professional training, research tutorials and commun
 | Start here | What you’ll find |
 | --- | --- |
 | [Browse by subject](docs/CATALOG.md) | Descriptions, access conditions and dated source records |
-| [Explore Stanford](docs/STANFORD.md) | Platforms, instructors, assignments and historical editions |
+| [Try a study route](docs/STUDY_ROUTES.md) | Suggested starting points and exercises in economics, history, calculus and AI |
 | [Browse providers](docs/PROVIDERS.md) | Organizations grouped by provider type, including discovery leads |
-| [Review the evidence](docs/VERIFICATION_REPORT.md) | Verification depth, shared links and aging records |
-| [Check link health](docs/LINK_REPORT.md) | Latest automated observations and URLs needing review |
+| [Review the evidence](docs/VERIFICATION_REPORT.md) | Review depth, shared links and upcoming review dates |
+| [Check link health](docs/LINK_REPORT.md) | Last scan and links needing review. New additions may still be pending. |
 
-For example, begin calculus with MIT’s archived lectures and problem sets, study Reconstruction through Yale’s recorded history course, or compare the preparation and cost of industry training. Check each record for registration, certificate and academic credit conditions.
+**Choosing a course?** Check its access note first. A public syllabus can lead to exercises that require enrollment, paid tools or a textbook. Open “Details and sources” for prerequisites and the evidence behind each listing.
 
 [Suggest a resource or correction](CONTRIBUTING.md) · [Verification policy](docs/VERIFICATION.md) · [Implementation and research](docs/IMPLEMENTATION.md) · [Citation](CITATION.cff)
 

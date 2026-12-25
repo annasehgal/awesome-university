@@ -21,3 +21,11 @@ The tests cover resource identity and metadata, provider/platform and subject
 references, generated indexes, and link-check network and rate-limit handling.
 
 Include regenerated indexes in the same change. Describe which pages you inspected, what required an account, and which claims still need review. A maintainer can run the optional network check with `.venv/bin/python scripts/links.py`.
+
+## Working in parallel
+
+Name the provider or change in your branch, for example `catalog/openlearn-access`. Agree on who edits each record before starting. Research can run in parallel. Refresh each PR against main in sequence, reconcile source records first and regenerate indexes from the combined data. Preserve independent tests from both branches. Rerun validation and review the final diff after every update.
+
+For a correction such as OpenLearn, distinguish hours of study from the requirements for a participation statement. Record what opened anonymously, link the exact page and leave academic credit unknown unless the provider confirms it. For a schema change, include one example that must pass and one that must fail.
+
+Use `python3 scripts/links.py --coverage` for an offline comparison with the last scan. For network checks follow [the isolation policy](SECURITY.md). See [agent guidance](AGENTS.md) for delegation and handoffs.

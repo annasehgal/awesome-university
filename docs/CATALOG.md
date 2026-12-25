@@ -4,6 +4,18 @@
 
 Each entry appears under its first subject. Search this page for additional tags. Open the record for prerequisites, credentials, rights and sources. [Verification levels](VERIFICATION.md) describe review depth. Unknown means unconfirmed.
 
+## Jump to a subject
+
+- [Computing](#computing) · 12
+- [Artificial intelligence](#artificial-intelligence) · 29
+- [Mathematics and statistics](#mathematics-and-statistics) · 7
+- [Engineering](#engineering) · 3
+- [Natural sciences](#natural-sciences) · 2
+- [Business and economics](#business-and-economics) · 3
+- [Humanities and society](#humanities-and-society) · 3
+
+[Try a study route](STUDY_ROUTES.md) · [Browse providers](PROVIDERS.md)
+
 ## Computing
 
 ### [AWS Cloud Practitioner Essentials June 2025](https://aws.amazon.com/blogs/training-and-certification/new-aws-cloud-practitioner-essentials/)
@@ -144,19 +156,19 @@ Stanford University · course · level unknown · ml, algorithms
 
 Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
 
-**Access** (free-public) The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.
+**Access** (mixed) Public course pages and sample projects are available. Recordings require a Canvas login. The sample repository may change independently of the 2019 edition.
 
-[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L2 · 2026-12-25 · status archived
+[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L1 · 2026-12-25 · status archived
 
-### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/)
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/autumn2026/)
 
 Stanford University · course · level unknown · ml, algorithms
 
 Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.
 
-**Access** (free-public) The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.
+**Access** (mixed) The course links to public slides and code. Recordings require Canvas. The lecture README names Autumn 2026 while the repository description names 2025. Check the term before using individual files.
 
-[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L2 · 2026-12-25 · status maintained
+[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L1 · 2026-12-25 · status maintained
 
 ### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
 
@@ -234,7 +246,7 @@ Stanford University · course · level unknown · agents, evaluation
 
 Choose tasks for an agent, build a harness around a language model and evaluate its behavior.
 
-**Access** (unknown) The linked YouTube video displayed an unavailable message to a reader. The historical link is retained for correction; a replacement matching this lecture is unconfirmed. The course site lists other videos and paper discussions, but their playback is unconfirmed.
+**Access** (unknown) The linked video was unavailable to a reader. Other recordings are untested. Assignment 1 includes offline tests and live model tests that require an API key and cost money. Check terminal isolation on your platform before running code. Keep credentials out of shared files.
 
 [Details and sources](../data/resources/stanford/stanford-cs329z-fall-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -338,16 +350,6 @@ Move from regression to classification and compare approaches to representing nu
 
 [Details and sources](../data/resources/google/google-machine-learning-crash-course.json) · L1 · 2026-12-24 · status unknown
 
-### [CS224W Machine Learning with Graphs](https://snap-stanford.github.io/cs224w-notes/)
-
-Stanford University · course · level unknown · ml, graph-theory
-
-Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
-
-**Access** (free-public) The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.
-
-[Details and sources](../data/resources/stanford/stanford-cs224w-course-notes.json) · L2 · 2026-12-25 · status maintained
-
 ### [CS224W Machine Learning with Graphs Fall 2026](https://web.stanford.edu/class/cs224w/)
 
 Stanford University · course · level unknown · ml, graph-theory
@@ -358,15 +360,15 @@ Use graph structure to represent nodes and study how message passing supports pr
 
 [Details and sources](../data/resources/stanford/stanford-cs224w-fall-2026.json) · L1 · 2026-12-24 · status unknown
 
-### [CS224N Natural Language Processing with Deep Learning Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+### [CS224W Machine Learning with Graphs — course notes](https://snap-stanford.github.io/cs224w-notes/)
 
-Stanford University · course · level unknown · nlp, deep-learning
+Stanford University · companion · level unknown · ml, graph-theory
 
-Study word representations and neural sequence models for natural-language processing.
+Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
 
-**Access** (free-public) The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+**Access** (free-public) The notes are marked as under construction. Their term and current maintenance status are unconfirmed.
 
-[Details and sources](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L2 · 2026-12-25 · status archived
+[Details and sources](../data/resources/stanford/stanford-cs224w-course-notes.json) · L1 · 2026-12-25 · status unknown
 
 ### [CS224N Natural Language Processing with Deep Learning Winter 2026](https://web.stanford.edu/class/cs224n/index.html)
 
@@ -377,6 +379,16 @@ Represent words as vectors and build neural models that process sequences and at
 **Access** (mixed) Winter recordings require Canvas login. The linked public playlists cover earlier terms.
 
 [Details and sources](../data/resources/stanford/stanford-cs224n-winter-2026.json) · L1 · 2026-12-24 · status unknown
+
+### [CS224N Natural Language Processing with Deep Learning — course notes Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+
+Stanford University · companion · level unknown · nlp, deep-learning
+
+Study word representations and neural sequence models for natural-language processing.
+
+**Access** (free-public) The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+
+[Details and sources](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L1 · 2026-12-25 · status archived
 
 ### [Practical Deep Learning for Coders 2022 Part 1](https://course.fast.ai/index.html)
 
@@ -410,9 +422,9 @@ Practice prompting, managing sources and evaluating when to delegate actions to 
 
 ### [CME295 Transformers & Large Language Models Autumn 2026](https://cme295.stanford.edu/)
 
-Stanford University · course · level unknown · llms, nlp
+Stanford University · course · level unknown · llms, nlp, agents, evaluation
 
-Follow text from tokenization and embeddings into attention layers and transformer applications.
+Study transformers and language models, then explore tool calling, context management and agent evaluation in lectures 6 and 7.
 
 **Access** (unknown) Select 2026 on the syllabus. No homework. Two exams are described. Check recording dates against the selected year.
 
@@ -594,7 +606,7 @@ The Open University · course · introductory · psychology
 
 Compare psychological explanations for how people think, feel and behave.
 
-**Access** (unknown) OpenLearn introduction reviewed via indexed provider text. Automated retrieval returned 403.
+**Access** (free-public) The free course includes downloadable materials. Sign in to enrol, track progress and earn a free statement of participation. A reader confirmed access despite an automated 403 response.
 
 [Details and sources](../data/resources/open-university/open-university-starting-with-psychology.json) · L1 · 2026-12-24 · status unknown
 

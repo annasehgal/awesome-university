@@ -141,6 +141,7 @@
       "pattern": "^https://[^\\s]+$",
       "format": "uri"
     },
+    "video_warning": {"type": "string", "pattern": "\\S"},
     "materials": {
       "type": "object",
       "properties": {
@@ -350,6 +351,16 @@
         "date": {
           "type": "string",
           "format": "date"
+        },
+        "observations": {
+          "type": "object",
+          "properties": {
+            "structure": {"type": "string", "pattern": "\\S"},
+            "materials": {"type": "string", "pattern": "\\S"},
+            "access": {"type": "string", "pattern": "\\S"},
+            "progression": {"type": "string", "pattern": "\\S"}
+          },
+          "additionalProperties": false
         },
         "sources": {
           "type": "array",

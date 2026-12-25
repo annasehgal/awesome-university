@@ -14,7 +14,7 @@
   "level": "introductory",
   "instructors": null,
   "prerequisites": null,
-  "duration": null,
+  "duration": "5 hours",
   "website": "https://www.open.edu/openlearn/health-sports-psychology/psychology/starting-psychology/content-section-0?intro=1",
   "materials": {
     "syllabus": null,
@@ -28,8 +28,8 @@
     "textbook": null,
     "repository": null
   },
-  "access": "unknown",
-  "limitations": "OpenLearn introduction reviewed via indexed provider text. Automated retrieval returned 403.",
+  "access": "free-public",
+  "limitations": "The free course includes downloadable materials. Sign in to enrol, track progress and earn a free statement of participation. A reader confirmed access despite an automated 403 response.",
   "certificate": null,
   "credit": null,
   "status": "unknown",

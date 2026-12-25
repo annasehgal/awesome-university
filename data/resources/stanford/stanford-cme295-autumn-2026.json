@@ -9,9 +9,11 @@
   "kind": "course",
   "subjects": [
     "llms",
-    "nlp"
+    "nlp",
+    "agents",
+    "evaluation"
   ],
-  "description": "Follow text from tokenization and embeddings into attention layers and transformer applications.",
+  "description": "Study transformers and language models, then explore tool calling, context management and agent evaluation in lectures 6 and 7.",
   "level": null,
   "instructors": "Afshine Amidi, Shervine Amidi",
   "prerequisites": null,

@@ -13,12 +13,12 @@
   ],
   "description": "Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.",
   "level": null,
-  "instructors": null,
+  "instructors": "Percy Liang",
   "prerequisites": null,
   "duration": null,
-  "website": "https://stanford-cs221.github.io/",
+  "website": "https://stanford-cs221.github.io/autumn2026/",
   "materials": {
-    "syllabus": null,
+    "syllabus": "https://stanford-cs221.github.io/autumn2026/",
     "lectures": "https://github.com/stanford-cs221/lectures",
     "video": null,
     "assignments": null,
@@ -29,17 +29,18 @@
     "textbook": null,
     "repository": "https://github.com/stanford-cs221/lectures"
   },
-  "access": "free-public",
-  "limitations": "The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.",
+  "access": "mixed",
+  "limitations": "The course links to public slides and code. Recordings require Canvas. The lecture README names Autumn 2026 while the repository description names 2025. Check the term before using individual files.",
   "certificate": null,
   "credit": null,
   "status": "maintained",
   "license": null,
   "verification": {
-    "level": 2,
+    "level": 1,
     "date": "2026-12-25",
     "sources": [
       "https://github.com/stanford-cs221/lectures",
+      "https://stanford-cs221.github.io/autumn2026/",
       "https://stanford-cs221.github.io/"
     ]
   }
