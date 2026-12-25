@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs336-spring-2024",
+  "series": "stanford-cs336",
+  "provider": "stanford",
+  "platform": "lm",
+  "code": "CS336",
+  "title": "Language Modeling from Scratch",
+  "edition": "Spring 2024",
+  "kind": "course",
+  "subjects": [
+    "llms",
+    "efficiency"
+  ],
+  "description": "Profile a transformer and implement a custom kernel for RMS normalization.",
+  "level": null,
+  "instructors": "Tatsunori Hashimoto, Percy Liang",
+  "prerequisites": "Python, machine learning, systems and college mathematics. Review the detailed preparation list.",
+  "duration": null,
+  "website": "https://cs336.stanford.edu/spring2024/",
+  "materials": {
+    "syllabus": "https://cs336.stanford.edu/spring2024/#schedule",
+    "lectures": "https://cs336.stanford.edu/spring2024/",
+    "video": null,
+    "assignments": "https://github.com/stanford-cs336/spring2024-assignment1-basics",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/stanford-cs336/spring2024-assignment1-basics"
+  },
+  "access": "unknown",
+  "limitations": "The assignment link is the first repository listed. Mutable branches can change between terms.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs336.stanford.edu/spring2024/"
+    ]
+  }
+}

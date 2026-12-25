@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs224n-winter-2026",
+  "series": "stanford-cs224n",
+  "provider": "stanford",
+  "platform": "nlp",
+  "code": "CS224N",
+  "title": "Natural Language Processing with Deep Learning",
+  "edition": "Winter 2026",
+  "kind": "course",
+  "subjects": [
+    "nlp",
+    "deep-learning"
+  ],
+  "description": "Represent words as vectors and build neural models that process sequences and attend to context.",
+  "level": null,
+  "instructors": "Diyi Yang, Yejin Choi",
+  "prerequisites": "Python, NumPy and PyTorch plus the mathematical background on the course page",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/cs224n/index.html",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/cs224n/index.html#schedule",
+    "lectures": "https://web.stanford.edu/class/cs224n/index.html",
+    "video": null,
+    "assignments": null,
+    "projects": "https://web.stanford.edu/class/cs224n/project.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "Winter recordings require Canvas login. The linked public playlists cover earlier terms.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/cs224n/index.html"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the directory and separately credit the educators whose work you use."
+title: Awesome University
+type: dataset
+authors:
+  - name: Awesome University contributors
+repository-code: https://github.com/annasehgal/awesome-university
+license: CC0-1.0

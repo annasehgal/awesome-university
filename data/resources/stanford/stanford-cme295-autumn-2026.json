@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cme295-autumn-2026",
+  "series": "stanford-cme295",
+  "provider": "stanford",
+  "platform": "cme",
+  "code": "CME295",
+  "title": "Transformers & Large Language Models",
+  "edition": "Autumn 2026",
+  "kind": "course",
+  "subjects": [
+    "llms",
+    "nlp"
+  ],
+  "description": "Follow text from tokenization and embeddings into attention layers and transformer applications.",
+  "level": null,
+  "instructors": "Afshine Amidi, Shervine Amidi",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://cme295.stanford.edu/",
+  "materials": {
+    "syllabus": "https://cme295.stanford.edu/syllabus/",
+    "lectures": "https://cme295.stanford.edu/syllabus/",
+    "video": "https://www.youtube.com/playlist?list=PLakGfbKCei80",
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": "https://cme295.stanford.edu/",
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Select 2026 on the syllabus. No homework. Two exams are described. Check recording dates against the selected year.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": "© 2026 Stanford University. Reuse terms unknown.",
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cme295.stanford.edu/",
+      "https://cme295.stanford.edu/syllabus/"
+    ]
+  }
+}

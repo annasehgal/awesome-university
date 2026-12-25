@@ -1,0 +1,46 @@
+{
+  "id": "fast-ai-practical-deep-learning-for-coders-2022-part-1",
+  "series": "fast-ai-practical-deep-learning-for-coders",
+  "provider": "fast-ai",
+  "platform": null,
+  "code": null,
+  "title": "Practical Deep Learning for Coders",
+  "edition": "2022 Part 1",
+  "kind": "project-curriculum",
+  "subjects": [
+    "deep-learning",
+    "vision",
+    "nlp"
+  ],
+  "description": "Deploy a model early, then unpack neural networks and apply them to language, images and recommendations.",
+  "level": null,
+  "instructors": "Jeremy Howard",
+  "prerequisites": "Coding experience, preferably Python",
+  "duration": "About 90 minutes per lesson",
+  "website": "https://course.fast.ai/index.html",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://course.fast.ai/Lessons/lesson1.html",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Free lessons. Account requirements and charges for compute depend on the notebook host.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://course.fast.ai/index.html"
+    ]
+  }
+}

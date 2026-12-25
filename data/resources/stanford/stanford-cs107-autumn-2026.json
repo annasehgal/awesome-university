@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs107-autumn-2026",
+  "series": "stanford-cs107",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS107",
+  "title": "Computer Organization & Systems",
+  "edition": "Autumn 2026",
+  "kind": "course",
+  "subjects": [
+    "systems",
+    "architecture"
+  ],
+  "description": "Trace C pointers through the stack and heap, inspect x86-64 instructions and build a heap allocator.",
+  "level": null,
+  "instructors": "Jerry Cain",
+  "prerequisites": "CS106B or equivalent and practical C/C++ experience",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/cs107/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/cs107/syllabus",
+    "lectures": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/lectures/01/Lecture01.pdf",
+    "video": null,
+    "assignments": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/assign0/",
+    "projects": null,
+    "exams": null,
+    "solutions": "https://web.stanford.edu/class/archive/cs/cs107/cs107.1272/quizzes/cs107-quiz-01-autumn26-solution.pdf",
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Course tooling uses Stanford Myth machines. Solutions link covers a quiz.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/cs107/",
+      "https://web.stanford.edu/class/cs107/syllabus"
+    ]
+  }
+}

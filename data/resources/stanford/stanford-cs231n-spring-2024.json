@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs231n-spring-2024",
+  "series": "stanford-cs231n",
+  "provider": "stanford",
+  "platform": "vision",
+  "code": "CS231N",
+  "title": "Deep Learning for Computer Vision",
+  "edition": "Spring 2024",
+  "kind": "course",
+  "subjects": [
+    "vision",
+    "deep-learning"
+  ],
+  "description": "Trace gradients through visual networks and compare techniques for training image classifiers.",
+  "level": null,
+  "instructors": "Fei-Fei Li, Ehsan Adeli, Zane Durante, Ruohan Zhang, Chen Wang",
+  "prerequisites": "Python, NumPy, calculus and linear algebra. See the course page for full expectations.",
+  "duration": null,
+  "website": "https://cs231n.stanford.edu/2024/",
+  "materials": {
+    "syllabus": "https://cs231n.stanford.edu/2024/schedule.html",
+    "lectures": "https://cs231n.stanford.edu/2024/schedule.html",
+    "video": null,
+    "assignments": "https://cs231n.stanford.edu/2024/assignments.html",
+    "projects": "https://cs231n.stanford.edu/2024/project.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "The schedule is public. This offering uses Canvas for enrolled students’ recordings.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs231n.stanford.edu/2024/",
+      "https://cs231n.stanford.edu/2024/schedule.html"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs234-winter-2018",
+  "series": "stanford-cs234",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS234",
+  "title": "Reinforcement Learning",
+  "edition": "Winter 2018",
+  "kind": "course",
+  "subjects": [
+    "reinforcement-learning"
+  ],
+  "description": "Compare how agents estimate long-term rewards and improve policies through interaction.",
+  "level": null,
+  "instructors": "Emma Brunskill",
+  "prerequisites": "Python, probability and statistics. See page for further math requirements.",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html",
+    "lectures": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html",
+    "video": "https://mvideox.stanford.edu/Course/1033",
+    "assignments": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/assignments.html",
+    "projects": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/project.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/",
+      "https://web.stanford.edu/class/archive/cs/cs234/cs234.1184/schedule.html"
+    ]
+  }
+}

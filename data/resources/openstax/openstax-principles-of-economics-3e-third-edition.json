@@ -1,0 +1,44 @@
+{
+  "id": "openstax-principles-of-economics-3e-third-edition",
+  "series": "openstax-principles-of-economics-3e",
+  "provider": "openstax",
+  "platform": null,
+  "code": null,
+  "title": "Principles of Economics 3e",
+  "edition": "Third edition",
+  "kind": "open-textbook",
+  "subjects": [
+    "economics"
+  ],
+  "description": "Study market decisions at the household and firm level before moving to growth, employment and macroeconomic policy.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://openstax.org/books/principles-economics-3e/pages/preface",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": "https://openstax.org/books/principles-economics-3e/pages/preface",
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Start from the preface and table of contents. Check credits for exceptions.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": "CC BY-NC-SA 4.0. Check individual exceptions.",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://openstax.org/books/principles-economics-3e/pages/preface"
+    ]
+  }
+}

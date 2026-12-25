@@ -1,0 +1,45 @@
+{
+  "id": "cmu-15-445-645-fall-2024",
+  "series": "cmu-15-445-645",
+  "provider": "cmu",
+  "platform": null,
+  "code": "15-445/645",
+  "title": "Intro to Database Systems",
+  "edition": "Fall 2024",
+  "kind": "course",
+  "subjects": [
+    "databases",
+    "systems"
+  ],
+  "description": "Connect storage layouts and compression to index concurrency and the cost of query plans.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://15445.courses.cs.cmu.edu/fall2024/schedule.html",
+  "materials": {
+    "syllabus": "https://15445.courses.cs.cmu.edu/fall2024/schedule.html",
+    "lectures": "https://15445.courses.cs.cmu.edu/fall2024/schedule.html",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Official indexed schedule reviewed. Direct retrieval failed during review, so file access remains uncertain.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://15445.courses.cs.cmu.edu/fall2024/schedule.html"
+    ]
+  }
+}

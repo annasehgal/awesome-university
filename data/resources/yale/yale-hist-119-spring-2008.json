@@ -1,0 +1,45 @@
+{
+  "id": "yale-hist-119-spring-2008",
+  "series": "yale-hist-119",
+  "provider": "yale",
+  "platform": null,
+  "code": "HIST 119",
+  "title": "The Civil War and Reconstruction Era, 1845-1877",
+  "edition": "Spring 2008",
+  "kind": "lecture-series",
+  "subjects": [
+    "history",
+    "politics"
+  ],
+  "description": "Examine slavery, secession and wartime emancipation, then trace debates over citizenship during Reconstruction.",
+  "level": null,
+  "instructors": "David W. Blight",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://oyc.yale.edu/history/hist-119",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://oyc.yale.edu/history/hist-119",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Recordings date from 2008. Check each lecture’s credits for exceptions.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": "Most material CC BY-NC-SA 3.0 with exceptions.",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://oyc.yale.edu/history/hist-119"
+    ]
+  }
+}

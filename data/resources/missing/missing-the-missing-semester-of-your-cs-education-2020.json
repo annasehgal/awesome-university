@@ -1,0 +1,46 @@
+{
+  "id": "missing-the-missing-semester-of-your-cs-education-2020",
+  "series": "missing-the-missing-semester-of-your-cs-education",
+  "provider": "missing",
+  "platform": null,
+  "code": null,
+  "title": "The Missing Semester of Your CS Education",
+  "edition": "2020",
+  "kind": "lecture-series",
+  "subjects": [
+    "software",
+    "systems"
+  ],
+  "description": "Work through shell pipelines, editor workflows, data wrangling and version control in a sequence of tool-focused lectures.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://missing.csail.mit.edu/2020/index.html",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://missing.csail.mit.edu/2020/course-shell/",
+    "video": "https://www.youtube.com/playlist?list=PLyzOVJj3bHQuloKGG59rS43e29ro7I57J",
+    "assignments": "https://missing.csail.mit.edu/2020/course-shell/",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "free-preview",
+  "limitations": "The first lesson includes shell examples and exercises. Later editions differ.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://missing.csail.mit.edu/2020/index.html",
+      "https://missing.csail.mit.edu/2020/course-shell/"
+    ]
+  }
+}

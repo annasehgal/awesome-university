@@ -1,0 +1,45 @@
+{
+  "id": "stanford-ee364a-winter-2027",
+  "series": "stanford-ee364a",
+  "provider": "stanford",
+  "platform": "ee",
+  "code": "EE364A",
+  "title": "Convex Optimization I",
+  "edition": "Winter 2027",
+  "kind": "course",
+  "subjects": [
+    "optimization",
+    "electrical"
+  ],
+  "description": "Recognize convex problem structure and formulate optimization models that can be solved numerically.",
+  "level": null,
+  "instructors": "Stephen Boyd, Babak Ayazifar",
+  "prerequisites": "Linear algebra and probability. Numerical computing experience is useful.",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/ee364a/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/ee364a/",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Preview only. The page announces January 2027 and is under construction. Also CME364A.",
+  "certificate": null,
+  "credit": null,
+  "status": "announced",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/ee364a/"
+    ]
+  }
+}

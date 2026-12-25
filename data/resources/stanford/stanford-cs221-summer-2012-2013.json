@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs221-summer-2012-2013",
+  "series": "stanford-cs221",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS221",
+  "title": "Artificial Intelligence: Principles and Techniques",
+  "edition": "Summer 2012-2013",
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "algorithms"
+  ],
+  "description": "Model search decisions with Pacman and study learning through vision and driving exercises.",
+  "level": null,
+  "instructors": "Chris Piech",
+  "prerequisites": "Data structures, algorithms, probability and linear algebra",
+  "duration": null,
+  "website": "https://web.stanford.edu/~cpiech/cs221/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/~cpiech/cs221/index.html#schedule",
+    "lectures": null,
+    "video": null,
+    "assignments": "https://web.stanford.edu/~cpiech/cs221/",
+    "projects": null,
+    "exams": null,
+    "solutions": "https://web.stanford.edu/~cpiech/cs221/handouts/docs/MidtermSolution.pdf",
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Year range follows the instructor page. The solutions link covers the midterm.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/~cpiech/cs221/"
+    ]
+  }
+}

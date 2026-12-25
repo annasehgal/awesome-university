@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs224w-fall-2026",
+  "series": "stanford-cs224w",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS224W",
+  "title": "Machine Learning with Graphs",
+  "edition": "Fall 2026",
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "graph-theory"
+  ],
+  "description": "Use graph structure to represent nodes and study how message passing supports predictions.",
+  "level": null,
+  "instructors": "Jure Leskovec, Charilaos Kanatsoulis (guest)",
+  "prerequisites": "Programming and mathematical preparation as listed in the prerequisites",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/cs224w/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/cs224w/index.html#schedule",
+    "lectures": null,
+    "video": null,
+    "assignments": "https://web.stanford.edu/class/cs224w/homework/CS224W_Aut2627_HW1.pdf",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "Recordings use Canvas for enrolled students. Public resources may cover earlier terms.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/cs224w/"
+    ]
+  }
+}

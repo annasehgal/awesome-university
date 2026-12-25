@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs236-fall-2023",
+  "series": "stanford-cs236",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS236",
+  "title": "Deep Generative Models",
+  "edition": "Fall 2023",
+  "kind": "course",
+  "subjects": [
+    "generative-ai",
+    "deep-learning"
+  ],
+  "description": "Compare likelihood-based models, variational inference and adversarial approaches to generating data.",
+  "level": null,
+  "instructors": "Stefano Ermon",
+  "prerequisites": "Probability, calculus and programming, preferably Python",
+  "duration": null,
+  "website": "https://deepgenerativemodels.github.io/",
+  "materials": {
+    "syllabus": "https://deepgenerativemodels.github.io/syllabus.html",
+    "lectures": "https://deepgenerativemodels.github.io/syllabus.html",
+    "video": null,
+    "assignments": null,
+    "projects": "https://deepgenerativemodels.github.io/project.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The syllabus points to Panopto for recordings and separate notes.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://deepgenerativemodels.github.io/",
+      "https://deepgenerativemodels.github.io/syllabus.html"
+    ]
+  }
+}

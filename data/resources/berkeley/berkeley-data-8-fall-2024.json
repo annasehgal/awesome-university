@@ -1,0 +1,46 @@
+{
+  "id": "berkeley-data-8-fall-2024",
+  "series": "berkeley-data-8",
+  "provider": "berkeley",
+  "platform": null,
+  "code": "Data 8",
+  "title": "Foundations of Data Science",
+  "edition": "Fall 2024",
+  "kind": "course",
+  "subjects": [
+    "statistics",
+    "programming"
+  ],
+  "description": "Use Python tables and visualizations to explore data, then reason about uncertainty using simulation.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://data8.org/fa24/",
+  "materials": {
+    "syllabus": "https://data8.org/fa24/policies/",
+    "lectures": "https://data8.org/fa24/",
+    "video": null,
+    "assignments": "https://data8.org/fa24/",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Archived reference. Check dependencies before running labs. Recordings and submission tools may require course accounts.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://data8.org/fa24/",
+      "https://data8.org/fa24/policies/"
+    ]
+  }
+}

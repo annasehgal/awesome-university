@@ -1,0 +1,45 @@
+{
+  "id": "iit-madras-engineering-mechanics-jul-oct-2026",
+  "series": "iit-madras-engineering-mechanics",
+  "provider": "iit-madras",
+  "platform": null,
+  "code": null,
+  "title": "Engineering Mechanics",
+  "edition": "Jul-Oct 2026",
+  "kind": "mooc",
+  "subjects": [
+    "mechanical",
+    "physics"
+  ],
+  "description": "Draw force systems and analyze the equilibrium of rigid bodies before working with trusses.",
+  "level": "undergraduate",
+  "instructors": "K. Ramesh, Hariprasad M P",
+  "prerequisites": null,
+  "duration": "12 weeks",
+  "website": "https://nptel.ac.in/courses/112106286",
+  "materials": {
+    "syllabus": "https://nptel.ac.in/courses/112106286",
+    "lectures": "https://nptel.ac.in/courses/112106286",
+    "video": null,
+    "assignments": "https://nptel.ac.in/courses/112106286",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "NPTEL lists free auditing. Enrollment for this run is closed and assignment submission requires enrollment.",
+  "certificate": null,
+  "credit": "Listed as 4 credits. Recognition and eligibility for individual learners unverified.",
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://nptel.ac.in/courses/112106286"
+    ]
+  }
+}

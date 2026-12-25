@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs229-summer-2026",
+  "series": "stanford-cs229",
+  "provider": "stanford",
+  "platform": "ml",
+  "code": "CS229",
+  "title": "Machine Learning",
+  "edition": "Summer 2026",
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "statistics"
+  ],
+  "description": "Compare supervised prediction with unsupervised pattern discovery and decision making under feedback.",
+  "level": null,
+  "instructors": "Jehangir Amjad, Anand Avati",
+  "prerequisites": "Python, NumPy, probability, multivariable calculus and linear algebra",
+  "duration": null,
+  "website": "https://cs229.stanford.edu/",
+  "materials": {
+    "syllabus": "https://docs.google.com/spreadsheets/d/1X8OpCbt6SyJ3_qlj5LxvZFoOtbjBadBVRzdmY4s6vb4/edit?usp=sharing",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The syllabus is a separate spreadsheet. Earlier notes do not establish access to this offering.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs229.stanford.edu/"
+    ]
+  }
+}

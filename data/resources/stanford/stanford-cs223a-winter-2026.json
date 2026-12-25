@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs223a-winter-2026",
+  "series": "stanford-cs223a",
+  "provider": "stanford",
+  "platform": "manips",
+  "code": "CS223A",
+  "title": "Introduction to Robotics",
+  "edition": "Winter 2026",
+  "kind": "course",
+  "subjects": [
+    "robotics",
+    "control"
+  ],
+  "description": "Model the motion and forces of a robotic arm and use those models to design controllers.",
+  "level": null,
+  "instructors": "Oussama Khatib, Shameek Ganguly",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://cs.stanford.edu/group/manips/teaching/cs223a/",
+  "materials": {
+    "syllabus": "https://cs.stanford.edu/group/manips/teaching/cs223a/",
+    "lectures": null,
+    "video": null,
+    "assignments": "https://cs.stanford.edu/group/manips/teaching/cs223a/#assignments",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Also ME320. Panopto videos use Canvas, homework uses Gradescope and the reader is listed at the bookstore.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs.stanford.edu/group/manips/teaching/cs223a/"
+    ]
+  }
+}

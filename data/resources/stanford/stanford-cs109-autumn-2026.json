@@ -1,0 +1,47 @@
+{
+  "id": "stanford-cs109-autumn-2026",
+  "series": "stanford-cs109",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS109",
+  "title": "Probability for Computer Scientists",
+  "edition": "Autumn 2026",
+  "kind": "course",
+  "subjects": [
+    "probability",
+    "statistics"
+  ],
+  "description": "Connect counting and conditional probability to Bayesian reasoning and data analysis.",
+  "level": null,
+  "instructors": "Chris Gregg",
+  "prerequisites": "CS106B and MATH 21 calculus or equivalent",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/cs109/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/cs109/handouts/syllabus.html",
+    "lectures": "https://web.stanford.edu/class/cs109/schedule.html",
+    "video": null,
+    "assignments": "https://psetapp.stanford.edu/fall26/pset1/splash",
+    "projects": "https://web.stanford.edu/class/cs109/handouts/challenge.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "The course schedule is public. Recordings use Canvas. Opening Problem Set 1 prompted the reader for single sign-on before they could read the questions.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/cs109/",
+      "https://web.stanford.edu/class/cs109/schedule.html",
+      "https://web.stanford.edu/class/cs109/handouts/syllabus.html"
+    ]
+  }
+}

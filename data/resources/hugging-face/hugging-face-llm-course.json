@@ -1,0 +1,45 @@
+{
+  "id": "hugging-face-llm-course",
+  "series": "hugging-face-llm-course",
+  "provider": "hugging-face",
+  "platform": null,
+  "code": null,
+  "title": "LLM Course",
+  "edition": null,
+  "kind": "pathway",
+  "subjects": [
+    "llms",
+    "nlp"
+  ],
+  "description": "Use Transformers to run pretrained models, fine-tune them on datasets and share the resulting artifacts.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": "Good Python skills. Introductory deep learning recommended.",
+  "duration": null,
+  "website": "https://huggingface.co/learn/llm-course/chapter1/1",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "textbook": null,
+    "repository": null
+  },
+  "access": "free-preview",
+  "limitations": "Free reading. The FAQ and certification exam navigation are inconsistent. Check before planning around a credential.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://huggingface.co/learn/llm-course/chapter1/1"
+    ]
+  }
+}

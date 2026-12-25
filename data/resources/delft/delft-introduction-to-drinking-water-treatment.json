@@ -1,0 +1,45 @@
+{
+  "id": "delft-introduction-to-drinking-water-treatment",
+  "series": "delft-introduction-to-drinking-water-treatment",
+  "provider": "delft",
+  "platform": null,
+  "code": null,
+  "title": "Introduction to Drinking Water Treatment",
+  "edition": null,
+  "kind": "course",
+  "subjects": [
+    "civil",
+    "environment"
+  ],
+  "description": "Trace water through conventional treatment stages and distinguish the physical, chemical and biological processes.",
+  "level": "graduate",
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://ocw.tudelft.nl/courses/introduction-to-drinking-water-treatment/",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The OCW site announces a platform transition. Recheck downloads after migration.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": "CC BY-NC-SA 4.0. Check individual exceptions.",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://ocw.tudelft.nl/courses/introduction-to-drinking-water-treatment/"
+    ]
+  }
+}

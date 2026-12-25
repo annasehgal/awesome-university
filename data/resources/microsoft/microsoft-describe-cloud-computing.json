@@ -1,0 +1,44 @@
+{
+  "id": "microsoft-describe-cloud-computing",
+  "series": "microsoft-describe-cloud-computing",
+  "provider": "microsoft",
+  "platform": null,
+  "code": null,
+  "title": "Describe cloud computing",
+  "edition": null,
+  "kind": "module",
+  "subjects": [
+    "cloud"
+  ],
+  "description": "Choose between public, private and hybrid deployments and identify who is responsible for each layer.",
+  "level": "introductory",
+  "instructors": null,
+  "prerequisites": "Basic IT terminology and concepts",
+  "duration": null,
+  "website": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+  "materials": {
+    "syllabus": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Module assessment is distinct from a professional certification exam.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"
+    ]
+  }
+}

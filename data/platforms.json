@@ -1,0 +1,104 @@
+{
+  "see": {
+    "provider": "stanford",
+    "name": "Stanford Engineering Everywhere",
+    "url": "https://see.stanford.edu/",
+    "note": "Course archive with reuse guidance. Check each course for exceptions."
+  },
+  "online": {
+    "provider": "stanford",
+    "name": "Stanford Online",
+    "url": "https://online.stanford.edu/free-courses",
+    "note": "The Free Online Courses page loaded in a reader’s browser and links to Health & Medicine, Education, Engineering, and Arts & Humanities. Check individual course pages for enrollment and credential terms."
+  },
+  "cs": {
+    "provider": "stanford",
+    "name": "Computer Science",
+    "url": "https://web.stanford.edu/class/cs106a/",
+    "note": "Department course sites vary by quarter. Look for archives before relying on rolling URLs."
+  },
+  "ee": {
+    "provider": "stanford",
+    "name": "Electrical Engineering",
+    "url": "https://ee263.stanford.edu/",
+    "note": "Course sites include earlier versions with changes to content and numbering."
+  },
+  "cme": {
+    "provider": "stanford",
+    "name": "Computational and Mathematical Engineering",
+    "url": "https://cme295.stanford.edu/",
+    "note": "Use the year selector on the syllabus."
+  },
+  "hai": {
+    "provider": "stanford",
+    "name": "Stanford HAI",
+    "url": "https://hai.stanford.edu/education",
+    "note": "Education portfolio for leaders. Check each program for admissions and pricing."
+  },
+  "cip": {
+    "provider": "stanford",
+    "name": "Code in Place",
+    "url": "https://codeinplace.stanford.edu/",
+    "note": "The public homepage loaded in a reader’s browser. This free six-week program covers the first half of CS106A, from Karel control flow through Python lists and dictionaries. Beginners should plan for at least seven hours per week. Current enrollment availability is unconfirmed."
+  },
+  "robotics": {
+    "provider": "stanford",
+    "name": "Stanford Robotics Lab",
+    "url": "https://robotics.stanford.edu/teaching.html",
+    "note": "Lab teaching directory. Check dates and follow individual class links."
+  },
+  "manips": {
+    "provider": "stanford",
+    "name": "Robotics teaching site",
+    "url": "https://cs.stanford.edu/group/manips/teaching/cs223a/",
+    "note": "Cross-listed robotics class with Canvas recordings."
+  },
+  "faculty": {
+    "provider": "stanford",
+    "name": "Hunt Allcott",
+    "url": "https://allcott.people.stanford.edu/teaching",
+    "note": "Faculty teaching archive includes work taught at other institutions."
+  },
+  "math": {
+    "provider": "stanford",
+    "name": "Stanford Mathematics",
+    "url": "https://mathematics.stanford.edu/node/58146/introductory-course-topic-lists",
+    "note": "Topic lists for comparing preparation. These are outlines."
+  },
+  "humanities": {
+    "provider": "stanford",
+    "name": "Stanford Humanities Center",
+    "url": "https://shc.stanford.edu/stanford-humanities-center/events/public-lectures",
+    "note": "Public lecture series. An event announcement does not guarantee a recording."
+  },
+  "video": {
+    "provider": "stanford",
+    "name": "Stanford on YouTube",
+    "url": "https://www.youtube.com/watch?v=iJfw6lDlTuA",
+    "note": "Example from Continuing Studies. Check uploader and lecture date."
+  },
+  "vision": {
+    "provider": "stanford",
+    "name": "CS231n archive",
+    "url": "https://cs231n.stanford.edu/2026/",
+    "note": "Prior schedules separate public notes from enrolled video access."
+  },
+  "nlp": {
+    "provider": "stanford",
+    "name": "Natural language processing",
+    "url": "https://web.stanford.edu/class/cs224n/index.html",
+    "note": "Prior public playlists differ from the current Canvas course."
+  },
+  "ml": {
+    "provider": "stanford",
+    "name": "Machine learning",
+    "url": "https://cs229.stanford.edu/",
+    "note": "Past terms and a separate syllabus spreadsheet."
+  },
+  "lm": {
+    "provider": "stanford",
+    "name": "Language modeling",
+    "url": "https://cs336.stanford.edu/",
+    "note": "Historic course pages may reference mutable GitHub branches."
+  }
+}

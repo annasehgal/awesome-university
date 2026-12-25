@@ -1,0 +1,46 @@
+{
+  "id": "cornell-cs-3110-fall-2025",
+  "series": "cornell-cs-3110",
+  "provider": "cornell",
+  "platform": null,
+  "code": "CS 3110",
+  "title": "Data Structures and Functional Programming",
+  "edition": "Fall 2025",
+  "kind": "course",
+  "subjects": [
+    "programming",
+    "algorithms"
+  ],
+  "description": "Study recursive structures, modules and program correctness through Cornell’s OCaml textbook and associated videos.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://www.cs.cornell.edu/courses/cs3110/2025fa/",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": "https://www.youtube.com/playlist?list=PLre5AT9JnKShBOPeuiD9b-I4XROIJhkIU",
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": "https://cs3110.github.io/textbook/cover.html",
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "Canvas is for registered students. The textbook lists CC BY-NC-ND 4.0, which does not establish terms for the videos.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://www.cs.cornell.edu/courses/cs3110/2025fa/",
+      "https://cs3110.github.io/textbook/cover.html"
+    ]
+  }
+}

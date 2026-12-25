@@ -1,0 +1,44 @@
+{
+  "id": "stanford-lecture-1-the-theoretical-minimum-january-2012",
+  "series": "stanford-lecture-1-the-theoretical-minimum",
+  "provider": "stanford",
+  "platform": "video",
+  "code": null,
+  "title": "Lecture 1 | The Theoretical Minimum",
+  "edition": "January 2012",
+  "kind": "lecture",
+  "subjects": [
+    "physics"
+  ],
+  "description": "Start studying quantum mechanics with Leonard Susskind’s opening Continuing Studies lecture.",
+  "level": null,
+  "instructors": "Leonard Susskind",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://www.youtube.com/watch?v=iJfw6lDlTuA",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": "https://www.youtube.com/watch?v=iJfw6lDlTuA",
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Single recording. Playback and availability of the rest of the sequence were not tested.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://www.youtube.com/watch?v=iJfw6lDlTuA"
+    ]
+  }
+}

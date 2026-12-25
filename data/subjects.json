@@ -1,0 +1,106 @@
+{
+  "Computing": [
+    "programming",
+    "algorithms",
+    "systems",
+    "databases",
+    "software",
+    "networks",
+    "compilers",
+    "architecture",
+    "parallel",
+    "cloud",
+    "graphics",
+    "distributed"
+  ],
+  "Artificial intelligence": [
+    "ml",
+    "deep-learning",
+    "nlp",
+    "vision",
+    "reinforcement-learning",
+    "generative-ai",
+    "llms",
+    "agents",
+    "robotics",
+    "multimodal",
+    "safety",
+    "evaluation",
+    "efficiency",
+    "optimization-ai",
+    "infrastructure"
+  ],
+  "Security and privacy": [
+    "network-security",
+    "application-security",
+    "cryptography",
+    "privacy",
+    "forensics",
+    "systems-security",
+    "security-engineering",
+    "cloud-security",
+    "ai-security",
+    "compliance"
+  ],
+  "Mathematics and statistics": [
+    "calculus",
+    "linear-algebra",
+    "discrete",
+    "probability",
+    "statistics",
+    "optimization",
+    "numerical-methods",
+    "graph-theory",
+    "math-for-ai"
+  ],
+  "Engineering": [
+    "electrical",
+    "computer-engineering",
+    "mechanical",
+    "civil",
+    "chemical",
+    "aerospace",
+    "biomedical",
+    "materials",
+    "control"
+  ],
+  "Natural sciences": [
+    "physics",
+    "chemistry",
+    "biology",
+    "biotechnology",
+    "neuroscience",
+    "astronomy",
+    "environment",
+    "earth-science"
+  ],
+  "Business and economics": [
+    "economics",
+    "finance",
+    "accounting",
+    "entrepreneurship",
+    "business",
+    "management",
+    "marketing",
+    "operations-research",
+    "quantitative-finance"
+  ],
+  "Humanities and society": [
+    "humanities",
+    "history",
+    "philosophy",
+    "psychology",
+    "politics",
+    "sociology",
+    "linguistics",
+    "education",
+    "design",
+    "built-environment",
+    "public-policy",
+    "law"
+  ],
+  "Health": [
+    "medicine",
+    "public-health"
+  ]
+}

@@ -1,0 +1,788 @@
+{
+  "allen-institute-for-ai": {
+    "name": "Allen Institute for AI",
+    "type": "research",
+    "country": null,
+    "lead": "https://allenai.org/"
+  },
+  "amd-developer": {
+    "name": "AMD developer",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.amd.com/en/developer/resources/technical-articles/2025/join-amd-ai-academy-.html"
+  },
+  "anthropic-academy": {
+    "name": "Anthropic Academy",
+    "type": "industry",
+    "country": null,
+    "lead": "https://claude.com/changelog/claude-academy"
+  },
+  "apple-developer": {
+    "name": "Apple Developer",
+    "type": "industry",
+    "country": null,
+    "lead": "https://developer.apple.com/get-started/"
+  },
+  "argonne-national-laboratory": {
+    "name": "Argonne National Laboratory",
+    "type": "research",
+    "country": null,
+    "lead": "https://www.anl.gov/ai/reference/ai-for-science-tutorial-series"
+  },
+  "arizona-state-university": {
+    "name": "Arizona State University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://libguides.asu.edu/OpenEducation/OEResources"
+  },
+  "arm-learning-paths": {
+    "name": "Arm learning paths",
+    "type": "industry",
+    "country": null,
+    "lead": "https://learn.arm.com/learning-paths/"
+  },
+  "athabasca-university": {
+    "name": "Athabasca University",
+    "type": "academic",
+    "country": "CA",
+    "lead": "https://www.athabascau.ca/about-au/glance.html"
+  },
+  "australian-national-university": {
+    "name": "Australian National University",
+    "type": "academic",
+    "country": "AU",
+    "lead": "https://libguides.anu.edu.au/c.php?g=985435&p=7183504"
+  },
+  "aws": {
+    "name": "AWS Skill Builder",
+    "country": null,
+    "lead": "https://skillbuilder.aws/",
+    "type": "industry"
+  },
+  "berkeley": {
+    "name": "University of California, Berkeley",
+    "country": "US",
+    "lead": "https://data8.org/fa24/",
+    "type": "academic"
+  },
+  "berkeley-ai-research": {
+    "name": "Berkeley AI Research",
+    "type": "research",
+    "country": null,
+    "lead": "https://bair.berkeley.edu/resources/courses"
+  },
+  "brown-university": {
+    "name": "Brown University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.brown.edu/academics/non-degree"
+  },
+  "caltech": {
+    "name": "California Institute of Technology",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://onlineeducation.caltech.edu/courses"
+  },
+  "cambridge-university": {
+    "name": "University of Cambridge",
+    "type": "academic",
+    "country": "GB",
+    "lead": null
+  },
+  "cern": {
+    "name": "CERN",
+    "type": "research",
+    "country": null,
+    "lead": "https://educational-resources.web.cern.ch/online-courses/"
+  },
+  "cisco-networking-academy": {
+    "name": "Cisco Networking Academy",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html"
+  },
+  "cloudflare-learning-center": {
+    "name": "Cloudflare Learning Center",
+    "type": "industry",
+    "country": null,
+    "lead": "https://learn.cloudflare.com/courses/explore-cloudflare-dns"
+  },
+  "cmu": {
+    "name": "Carnegie Mellon University",
+    "country": "US",
+    "lead": "https://15445.courses.cs.cmu.edu/fall2024/schedule.html",
+    "type": "academic"
+  },
+  "cncf-training": {
+    "name": "CNCF training",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.cncf.io/training/"
+  },
+  "columbia-university": {
+    "name": "Columbia University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.alumni.columbia.edu/content/continue-your-columbia-education"
+  },
+  "cornell": {
+    "name": "Cornell University",
+    "country": "US",
+    "lead": "https://www.cs.cornell.edu/courses/cs3110/2025fa/",
+    "type": "academic"
+  },
+  "cu-boulder": {
+    "name": "University of Colorado Boulder",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.cu.edu/mooc/cu-boulder-moocs"
+  },
+  "databricks-academy": {
+    "name": "Databricks Academy",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.databricks.com/learn/training/training-faqs"
+  },
+  "deeplearning-ai": {
+    "name": "DeepLearning.AI",
+    "country": null,
+    "lead": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng",
+    "type": "industry"
+  },
+  "delft": {
+    "name": "Delft University of Technology",
+    "country": "NL",
+    "lead": "https://ocw.tudelft.nl/courses/introduction-to-drinking-water-treatment/",
+    "type": "academic"
+  },
+  "docker-docs": {
+    "name": "Docker docs",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.docker.com/101-tutorial/"
+  },
+  "duke": {
+    "name": "Duke University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://openacademy.duke.edu/about"
+  },
+  "ecole-polytechnique": {
+    "name": "École Polytechnique",
+    "type": "academic",
+    "country": "FR",
+    "lead": "https://programmes.polytechnique.edu/en/e-learning"
+  },
+  "elastic-training": {
+    "name": "Elastic training",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.elastic.co/training"
+  },
+  "epfl": {
+    "name": "EPFL",
+    "type": "academic",
+    "country": "CH",
+    "lead": "https://www.epfl.ch/education/continuing-education/non-certifying-continuing-education/"
+  },
+  "eth-zurich": {
+    "name": "ETH Zurich",
+    "type": "academic",
+    "country": "CH",
+    "lead": "https://ethz.ch/en/the-eth-zurich/education/innovation/OffeneLernangebote.html"
+  },
+  "fast-ai": {
+    "name": "fast.ai",
+    "country": null,
+    "lead": "https://course.fast.ai/index.html",
+    "type": "community"
+  },
+  "freecodecamp": {
+    "name": "freeCodeCamp",
+    "type": "community",
+    "country": null,
+    "lead": "https://www.freecodecamp.org/"
+  },
+  "fudan": {
+    "name": "Fudan University",
+    "type": "academic",
+    "country": "CN",
+    "lead": "https://fisf.fudan.edu.cn/en_show-141-475.html"
+  },
+  "georgia-tech": {
+    "name": "Georgia Institute of Technology",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://pe.gatech.edu/massive-open-online-courses"
+  },
+  "github-skills": {
+    "name": "GitHub Skills",
+    "type": "industry",
+    "country": null,
+    "lead": "https://skills.github.com/"
+  },
+  "google": {
+    "name": "Google Developers",
+    "country": null,
+    "lead": "https://developers.google.com/machine-learning/crash-course",
+    "type": "industry"
+  },
+  "google-cloud-skills-boost": {
+    "name": "Google Cloud Skills Boost",
+    "type": "industry",
+    "country": null,
+    "lead": "https://cloud.google.com/resources/boost-your-cloud-skills-with-google"
+  },
+  "google-research": {
+    "name": "Google Research",
+    "type": "research",
+    "country": null,
+    "lead": "https://www.research.google/conferences-and-events/google-at-eccv-2026/"
+  },
+  "harvard": {
+    "name": "Harvard University",
+    "country": "US",
+    "lead": "https://cs50.harvard.edu/x/2025/",
+    "type": "academic"
+  },
+  "hashicorp-tutorials": {
+    "name": "HashiCorp tutorials",
+    "type": "industry",
+    "country": null,
+    "lead": "https://developer.hashicorp.com/tutorials"
+  },
+  "helsinki": {
+    "name": "University of Helsinki",
+    "country": "FI",
+    "lead": "https://fullstackopen.com/en/about/",
+    "type": "academic"
+  },
+  "hkust": {
+    "name": "Hong Kong University of Science and Technology",
+    "type": "academic",
+    "country": "HK",
+    "lead": "https://cei.hkust.edu.hk/en-hk/education-innovation/mooc"
+  },
+  "hugging-face": {
+    "name": "Hugging Face",
+    "country": null,
+    "lead": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "type": "industry"
+  },
+  "hugging-face-research": {
+    "name": "Hugging Face research",
+    "type": "research",
+    "country": null,
+    "lead": null
+  },
+  "ibm-developer": {
+    "name": "IBM Developer",
+    "type": "industry",
+    "country": null,
+    "lead": "https://developer.ibm.com/tutorials/"
+  },
+  "ibm-skillsbuild": {
+    "name": "IBM SkillsBuild",
+    "type": "industry",
+    "country": null,
+    "lead": "https://skillsbuild.org/?hl=en-US"
+  },
+  "iisc": {
+    "name": "Indian Institute of Science",
+    "type": "academic",
+    "country": "IN",
+    "lead": "https://cce.iisc.ac.in/"
+  },
+  "iit-bombay": {
+    "name": "IIT Bombay",
+    "type": "academic",
+    "country": "IN",
+    "lead": "https://www.cdeep.iitb.ac.in/courses_participation.php"
+  },
+  "iit-delhi": {
+    "name": "IIT Delhi",
+    "type": "academic",
+    "country": "IN",
+    "lead": null
+  },
+  "iit-kanpur": {
+    "name": "IIT Kanpur",
+    "type": "academic",
+    "country": "IN",
+    "lead": "https://www.iitk.ac.in/see/courses.html"
+  },
+  "iit-kharagpur": {
+    "name": "IIT Kharagpur",
+    "type": "academic",
+    "country": "IN",
+    "lead": "https://www.nptel.ac.in/courses/106105152"
+  },
+  "iit-madras": {
+    "name": "IIT Madras",
+    "country": "IN",
+    "lead": "https://nptel.ac.in/courses/112106286",
+    "type": "academic"
+  },
+  "illinois-urbana-champaign": {
+    "name": "University of Illinois Urbana-Champaign",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://education.illinois.edu/academics/online-academics/open-content"
+  },
+  "imperial-college-london": {
+    "name": "Imperial College London",
+    "type": "academic",
+    "country": "GB",
+    "lead": "https://www.imperial.ac.uk/whats-on/about-imperial-events/our-events/"
+  },
+  "intel-developer": {
+    "name": "Intel developer",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.intel.com/content/www/us/en/developer/learn/overview.html"
+  },
+  "johns-hopkins": {
+    "name": "Johns Hopkins University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.jhu.edu/academics/online/"
+  },
+  "kaist": {
+    "name": "KAIST",
+    "type": "academic",
+    "country": "KR",
+    "lead": "https://cs101.kaist.ac.kr/"
+  },
+  "ku-leuven": {
+    "name": "KU Leuven",
+    "type": "academic",
+    "country": "BE",
+    "lead": "https://www.kuleuven.be/english/education/student/beyond-boundaries/moocs"
+  },
+  "kubernetes-tutorials": {
+    "name": "Kubernetes",
+    "type": "industry",
+    "country": null,
+    "lead": null
+  },
+  "kyoto-university": {
+    "name": "Kyoto University",
+    "type": "academic",
+    "country": "JP",
+    "lead": "https://www.kyoto-u.ac.jp/en/education-campus/faq/2-7"
+  },
+  "linux-foundation-training": {
+    "name": "Linux Foundation training",
+    "type": "industry",
+    "country": null,
+    "lead": "https://training.linuxfoundation.org/courses/introduction-to-linux/"
+  },
+  "matlab-academy": {
+    "name": "MATLAB Academy",
+    "type": "industry",
+    "country": null,
+    "lead": "https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted/"
+  },
+  "meta-ai-learning-hub": {
+    "name": "Meta AI Learning Hub",
+    "type": "industry",
+    "country": null,
+    "lead": "https://ai.meta.com/learn/"
+  },
+  "meta-developers": {
+    "name": "Meta developers",
+    "type": "industry",
+    "country": null,
+    "lead": "https://developers.meta.com/vr/essentials/programs/"
+  },
+  "meta-fair": {
+    "name": "Meta FAIR",
+    "type": "research",
+    "country": null,
+    "lead": null
+  },
+  "microsoft": {
+    "name": "Microsoft Learn",
+    "country": null,
+    "lead": "https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/",
+    "type": "industry"
+  },
+  "microsoft-research": {
+    "name": "Microsoft Research",
+    "type": "research",
+    "country": null,
+    "lead": "https://www.microsoft.com/en-us/research/group/deep-learning-group/videos/"
+  },
+  "missing": {
+    "name": "The Missing Semester of Your CS Education",
+    "country": null,
+    "lead": "https://missing.csail.mit.edu/2020/index.html",
+    "type": "community"
+  },
+  "mit": {
+    "name": "Massachusetts Institute of Technology",
+    "country": "US",
+    "lead": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+    "type": "academic"
+  },
+  "mit-csail": {
+    "name": "MIT CSAIL",
+    "type": "research",
+    "country": null,
+    "lead": "https://css.csail.mit.edu/"
+  },
+  "mongodb-university": {
+    "name": "MongoDB University",
+    "type": "industry",
+    "country": null,
+    "lead": "https://learn.mongodb.com/"
+  },
+  "nanyang-technological-university": {
+    "name": "Nanyang Technological University",
+    "type": "academic",
+    "country": "SG",
+    "lead": "https://personal.ntu.edu.sg/assourav/teaching.html"
+  },
+  "nasa": {
+    "name": "NASA",
+    "country": "US",
+    "lead": "https://science.nasa.gov/resource/tutorial-nasas-eyes-on-the-earth/",
+    "type": "research"
+  },
+  "national-taiwan-university": {
+    "name": "National Taiwan University",
+    "type": "academic",
+    "country": "TW",
+    "lead": null
+  },
+  "national-university-of-singapore": {
+    "name": "National University of Singapore",
+    "type": "academic",
+    "country": "SG",
+    "lead": "https://fass.nus.edu.sg/philo/lifelong-learning/"
+  },
+  "northwestern-university": {
+    "name": "Northwestern University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.northwestern.edu/provost/initiatives/online-and-blended-learning/northwestern-moocs-enrollment.html"
+  },
+  "nvidia": {
+    "name": "NVIDIA",
+    "country": null,
+    "lead": "https://www.nvidia.com/en-eu/training/instructor-led-workshops/fundamentals-of-deep-learning/",
+    "type": "industry"
+  },
+  "nyu": {
+    "name": "New York University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://cds.nyu.edu/open-education/"
+  },
+  "open-university": {
+    "name": "The Open University",
+    "country": "GB",
+    "lead": "https://www.open.edu/openlearn/health-sports-psychology/psychology/starting-psychology/content-section-0?intro=1",
+    "type": "academic"
+  },
+  "openai-academy": {
+    "name": "OpenAI Academy",
+    "type": "industry",
+    "country": null,
+    "lead": "https://help.openai.com/en/articles/20001270-openai-academy-courses"
+  },
+  "openmined": {
+    "name": "OpenMined",
+    "type": "research",
+    "country": null,
+    "lead": null
+  },
+  "openstax": {
+    "name": "OpenStax, Rice University",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://openstax.org/books/principles-economics-3e/pages/preface"
+  },
+  "oracle-university": {
+    "name": "Oracle University",
+    "type": "industry",
+    "country": null,
+    "lead": "https://mylearn.oracle.com/ou/story/163512?filters=Format-Course"
+  },
+  "ossu": {
+    "name": "Open Source Society University",
+    "country": null,
+    "lead": "https://github.com/ossu/computer-science",
+    "type": "community"
+  },
+  "oxford-university": {
+    "name": "University of Oxford",
+    "type": "academic",
+    "country": "GB",
+    "lead": "https://podcasts.ox.ac.uk/about"
+  },
+  "peking-university": {
+    "name": "Peking University",
+    "type": "academic",
+    "country": "CN",
+    "lead": "https://www.oir.pku.edu.cn/goc/Partner_Universities.htm"
+  },
+  "postech": {
+    "name": "POSTECH",
+    "type": "academic",
+    "country": "KR",
+    "lead": "https://postech.ac.kr/eng/academics/online_open_course.do"
+  },
+  "princeton": {
+    "name": "Princeton University",
+    "country": "US",
+    "lead": "https://algs4.cs.princeton.edu/home/",
+    "type": "academic"
+  },
+  "purdue": {
+    "name": "Purdue University",
+    "type": "academic",
+    "country": "US",
+    "lead": null
+  },
+  "qualcomm-developer": {
+    "name": "Qualcomm developer",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.qualcomm.com/developer/learning"
+  },
+  "red-hat-training": {
+    "name": "Red Hat Training",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.redhat.com/en/interactive-labs"
+  },
+  "salesforce-trailhead": {
+    "name": "Salesforce Trailhead",
+    "type": "industry",
+    "country": null,
+    "lead": "https://trailhead.salesforce.com/?lang=en"
+  },
+  "seoul-national-university": {
+    "name": "Seoul National University",
+    "type": "academic",
+    "country": "KR",
+    "lead": "https://www.snu.ac.kr/about/sharing-snu/knowledge-sharing"
+  },
+  "shanghai-jiao-tong": {
+    "name": "Shanghai Jiao Tong University",
+    "type": "academic",
+    "country": "CN",
+    "lead": "https://en.sjtu.edu.cn/study-sjtu/special/programs/3"
+  },
+  "snowflake-university": {
+    "name": "Snowflake University",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.snowflake.com/en/resources/learn/snowflake-essentials-training/"
+  },
+  "sorbonne-university": {
+    "name": "Sorbonne University",
+    "type": "academic",
+    "country": "FR",
+    "lead": "https://lettres.sorbonne-universite.fr/formation/mooc"
+  },
+  "stanford": {
+    "name": "Stanford University",
+    "country": "US",
+    "lead": "https://see.stanford.edu/",
+    "type": "academic"
+  },
+  "stanford-hai": {
+    "name": "Stanford Institute for Human-Centered AI",
+    "country": "US",
+    "lead": "https://hai.stanford.edu/education",
+    "type": "research"
+  },
+  "tableau-learning": {
+    "name": "Tableau learning",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.tableau.com/learn/training"
+  },
+  "the-carpentries": {
+    "name": "The Carpentries",
+    "type": "community",
+    "country": null,
+    "lead": "https://carpentries.org/lessons/"
+  },
+  "the-odin-project": {
+    "name": "The Odin Project",
+    "type": "community",
+    "country": null,
+    "lead": "https://www.theodinproject.com/paths"
+  },
+  "tsinghua": {
+    "name": "Tsinghua University",
+    "type": "academic",
+    "country": "CN",
+    "lead": "https://www.tsinghua.edu.cn/en/Admissions/Online_Education/Global_Open_Courses.htm"
+  },
+  "tum-munich": {
+    "name": "Technical University of Munich",
+    "type": "academic",
+    "country": "DE",
+    "lead": "https://www.tum.de/en/studies/support-and-advice/support-during-studies/learning-workshops"
+  },
+  "uc-san-diego": {
+    "name": "University of California, San Diego",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://healthyaging.ucsd.edu/events/public-lectures.html"
+  },
+  "ucl": {
+    "name": "University College London",
+    "type": "academic",
+    "country": "GB",
+    "lead": "https://www.ucl.ac.uk/events/lunch-hour-lectures"
+  },
+  "ucla": {
+    "name": "University of California, Los Angeles",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.uclaextension.edu/uclaxopen"
+  },
+  "umass-amherst": {
+    "name": "University of Massachusetts Amherst",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://www.cics.umass.edu/deans-lecture-series"
+  },
+  "unam-mexico": {
+    "name": "Universidad Nacional Autónoma de México",
+    "type": "academic",
+    "country": "MX",
+    "lead": "https://mooc.unam.mx/"
+  },
+  "unity-learn": {
+    "name": "Unity Learn",
+    "type": "industry",
+    "country": null,
+    "lead": "https://learn.unity.com/learn/"
+  },
+  "universidade-de-sao-paulo": {
+    "name": "Universidade de São Paulo",
+    "type": "academic",
+    "country": "BR",
+    "lead": "https://www5.usp.br/ensino/cursos-on-line/"
+  },
+  "university-of-amsterdam": {
+    "name": "University of Amsterdam",
+    "type": "academic",
+    "country": "NL",
+    "lead": "https://www.uva.nl/en/openprogrammes"
+  },
+  "university-of-auckland": {
+    "name": "University of Auckland",
+    "type": "academic",
+    "country": "NZ",
+    "lead": "https://www.auckland.ac.nz/en/about-us/about-the-university/the-university/sustainability-and-environment/sustainable-development-goals/sdg-impact/sdg4-impact/lifelong-learning-free-educational-resources.html"
+  },
+  "university-of-british-columbia": {
+    "name": "University of British Columbia",
+    "type": "academic",
+    "country": "CA",
+    "lead": "https://diy.open.ubc.ca/"
+  },
+  "university-of-cape-town": {
+    "name": "University of Cape Town",
+    "type": "academic",
+    "country": "ZA",
+    "lead": "https://uct.ac.za/research-innovation-uct-and-un-sdgs/goal-4-quality-education/4-3-1"
+  },
+  "university-of-chicago": {
+    "name": "University of Chicago",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://econ4everyone.uchicago.edu/"
+  },
+  "university-of-copenhagen": {
+    "name": "University of Copenhagen",
+    "type": "academic",
+    "country": "DK",
+    "lead": "https://cobl.ku.dk/moocs/"
+  },
+  "university-of-edinburgh": {
+    "name": "University of Edinburgh",
+    "type": "academic",
+    "country": "GB",
+    "lead": "https://www.shortcourses.ed.ac.uk/"
+  },
+  "university-of-hong-kong": {
+    "name": "University of Hong Kong",
+    "type": "academic",
+    "country": "HK",
+    "lead": "https://libguides.lib.hku.hk/infolit"
+  },
+  "university-of-maryland": {
+    "name": "University of Maryland",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://exstadmin.umd.edu/professional-continuing-education/umd-moocs/overview"
+  },
+  "university-of-michigan": {
+    "name": "University of Michigan",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://open.umich.edu/find/find-open-educational-resources"
+  },
+  "university-of-otago": {
+    "name": "University of Otago",
+    "type": "academic",
+    "country": "NZ",
+    "lead": "https://www.otago.ac.nz/about/news/events/o-week/unio-101-university-transition-and-success"
+  },
+  "university-of-southern-california": {
+    "name": "University of Southern California",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://dornsife.usc.edu/news/stories/ai-essentials-courses-give-students-three-perspectives-on-ai/"
+  },
+  "university-of-tokyo": {
+    "name": "University of Tokyo",
+    "type": "academic",
+    "country": "JP",
+    "lead": "https://www.he.u-tokyo.ac.jp/en/purpose/online-class/"
+  },
+  "university-of-washington": {
+    "name": "University of Washington",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://econ.washington.edu/public-lectures-and-lifelong-learning"
+  },
+  "university-of-wisconsin-madison": {
+    "name": "University of Wisconsin–Madison",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://humanities.wisc.edu/about/"
+  },
+  "unreal-engine-learning": {
+    "name": "Unreal Engine learning",
+    "type": "industry",
+    "country": null,
+    "lead": "https://www.unrealengine.com/news/free-professional-unreal-engine-courses-now-available-on-the-epic-developer-community"
+  },
+  "upenn": {
+    "name": "University of Pennsylvania",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://tinyml.seas.upenn.edu/"
+  },
+  "ut-austin": {
+    "name": "University of Texas at Austin",
+    "type": "academic",
+    "country": "US",
+    "lead": "https://tech.utexas.edu/services/training/"
+  },
+  "yale": {
+    "name": "Yale University",
+    "country": "US",
+    "lead": "https://oyc.yale.edu/history/hist-119",
+    "type": "academic"
+  }
+}

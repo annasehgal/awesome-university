@@ -1,0 +1,46 @@
+{
+  "id": "stanford-environmental-economics-models-data-and-policy-design",
+  "series": "stanford-environmental-economics-models-data-and-policy-design",
+  "provider": "stanford",
+  "platform": "faculty",
+  "code": null,
+  "title": "Environmental Economics: Models, Data, and Policy Design",
+  "edition": null,
+  "kind": "course",
+  "subjects": [
+    "economics",
+    "environment",
+    "public-policy"
+  ],
+  "description": "Estimate the social cost of carbon using data and economic models, then consider how policy can reduce pollution.",
+  "level": null,
+  "instructors": "Hunt Allcott",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://allcott.people.stanford.edu/teaching/EE",
+  "materials": {
+    "syllabus": "https://docs.google.com/document/d/1G2xpehN3unZceiAkwBi6C8f9-e7REsgG-nLGefXPdmI/edit",
+    "lectures": "https://drive.google.com/drive/folders/1nXMqKGy4Uz0I6dt__3EbFPwoDli61-qc?usp=drive_link",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The instructor links external documents. File permissions were not checked.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://allcott.people.stanford.edu/teaching/EE"
+    ]
+  }
+}

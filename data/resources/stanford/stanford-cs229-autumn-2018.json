@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs229-autumn-2018",
+  "series": "stanford-cs229",
+  "provider": "stanford",
+  "platform": "ml",
+  "code": "CS229",
+  "title": "Machine Learning",
+  "edition": "Autumn 2018",
+  "kind": "course",
+  "subjects": [
+    "ml",
+    "statistics"
+  ],
+  "description": "Follow the sequence from linear regression and classification to learning theory and unsupervised methods.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://cs229.stanford.edu/syllabus-autumn2018.html",
+  "materials": {
+    "syllabus": "https://cs229.stanford.edu/syllabus-autumn2018.html",
+    "lectures": "https://cs229.stanford.edu/syllabus-autumn2018.html",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The schedule distinguishes SCPD and other recording links. Playback untested.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs229.stanford.edu/syllabus-autumn2018.html"
+    ]
+  }
+}

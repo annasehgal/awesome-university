@@ -1,0 +1,46 @@
+{
+  "id": "nvidia-fundamentals-of-deep-learning",
+  "series": "nvidia-fundamentals-of-deep-learning",
+  "provider": "nvidia",
+  "platform": null,
+  "code": null,
+  "title": "Fundamentals of Deep Learning",
+  "edition": null,
+  "kind": "workshop",
+  "subjects": [
+    "deep-learning",
+    "vision",
+    "nlp"
+  ],
+  "description": "Train neural networks for vision and language tasks, then adapt a pretrained model using transfer learning.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": "Python 3 collections and control flow, pandas and regression lines",
+  "duration": "8 hours",
+  "website": "https://www.nvidia.com/en-eu/training/instructor-led-workshops/fundamentals-of-deep-learning/",
+  "materials": {
+    "syllabus": "https://www.nvidia.com/en-eu/training/instructor-led-workshops/fundamentals-of-deep-learning/",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "paid",
+  "limitations": "NVIDIA DLI lists $500 for public workshops. Enterprise pricing is separate. Check local events for dates and fees.",
+  "certificate": "NVIDIA DLI certificate after passing the assessment",
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://www.nvidia.com/en-eu/training/instructor-led-workshops/fundamentals-of-deep-learning/"
+    ]
+  }
+}

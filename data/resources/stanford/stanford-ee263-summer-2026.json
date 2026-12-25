@@ -1,0 +1,46 @@
+{
+  "id": "stanford-ee263-summer-2026",
+  "series": "stanford-ee263",
+  "provider": "stanford",
+  "platform": "ee",
+  "code": "EE263",
+  "title": "Matrix Methods: Singular Value Decomposition",
+  "edition": "Summer 2026",
+  "kind": "course",
+  "subjects": [
+    "linear-algebra",
+    "electrical"
+  ],
+  "description": "Apply singular value decomposition to engineering problems and find minimum-norm solutions.",
+  "level": "advanced",
+  "instructors": "Amirhossein Afsharrad",
+  "prerequisites": "Linear algebra at ENGR108 or MATH104 level and basic probability",
+  "duration": null,
+  "website": "https://ee263.stanford.edu/",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://ee263.stanford.edu/lectures.html",
+    "video": null,
+    "assignments": "https://ee263.stanford.edu/homework.html",
+    "projects": null,
+    "exams": "https://ee263.stanford.edu/exams.html",
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Earlier versions covered dynamical systems. The material changed after the course split.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://ee263.stanford.edu/",
+      "https://ee263.stanford.edu/lectures.html"
+    ]
+  }
+}

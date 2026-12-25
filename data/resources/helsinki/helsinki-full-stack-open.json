@@ -1,0 +1,45 @@
+{
+  "id": "helsinki-full-stack-open",
+  "series": "helsinki-full-stack-open",
+  "provider": "helsinki",
+  "platform": null,
+  "code": null,
+  "title": "Full Stack Open",
+  "edition": null,
+  "kind": "mooc",
+  "subjects": [
+    "software",
+    "databases"
+  ],
+  "description": "Build a React client and a Node.js API, then connect the application to a database and test it.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": "Programming, web and database fundamentals, Git",
+  "duration": null,
+  "website": "https://fullstackopen.com/en/about/",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "The course distinguishes open study from completion requirements. Verify current registration and exam deadlines.",
+  "certificate": "Free certificate subject to course requirements",
+  "credit": "5–14 ECTS pathway subject to University of Helsinki requirements. Reading alone earns none.",
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://fullstackopen.com/en/about/"
+    ]
+  }
+}

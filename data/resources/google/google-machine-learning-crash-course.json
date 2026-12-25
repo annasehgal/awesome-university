@@ -1,0 +1,45 @@
+{
+  "id": "google-machine-learning-crash-course",
+  "series": "google-machine-learning-crash-course",
+  "provider": "google",
+  "platform": null,
+  "code": null,
+  "title": "Machine Learning Crash Course",
+  "edition": null,
+  "kind": "professional-training",
+  "subjects": [
+    "ml",
+    "statistics"
+  ],
+  "description": "Move from regression to classification and compare approaches to representing numerical and categorical features.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://developers.google.com/machine-learning/crash-course",
+  "materials": {
+    "syllabus": "https://developers.google.com/machine-learning/crash-course",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Exercises may depend on external runtimes. Account requirements were not tested.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://developers.google.com/machine-learning/crash-course"
+    ]
+  }
+}

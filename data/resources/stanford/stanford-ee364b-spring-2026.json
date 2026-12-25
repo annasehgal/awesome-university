@@ -1,0 +1,46 @@
+{
+  "id": "stanford-ee364b-spring-2026",
+  "series": "stanford-ee364b",
+  "provider": "stanford",
+  "platform": "ee",
+  "code": "EE364B",
+  "title": "Convex Optimization II",
+  "edition": "Spring 2026",
+  "kind": "course",
+  "subjects": [
+    "optimization",
+    "electrical"
+  ],
+  "description": "Compare subgradient, cutting-plane and ellipsoid methods for problems beyond smooth optimization.",
+  "level": null,
+  "instructors": "Mert Pilanci",
+  "prerequisites": "EE364A",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/ee364b/",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://web.stanford.edu/class/ee364b/lectures.html",
+    "video": null,
+    "assignments": "https://web.stanford.edu/class/ee364b/homework.html",
+    "projects": "https://web.stanford.edu/class/ee364b/projects.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Also CME364B. Lecture index reviewed, homework submission untested.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/ee364b/",
+      "https://web.stanford.edu/class/ee364b/lectures.html"
+    ]
+  }
+}

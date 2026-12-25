@@ -1,0 +1,45 @@
+{
+  "id": "deeplearning-ai-chatgpt-prompt-engineering-for-developers",
+  "series": "deeplearning-ai-chatgpt-prompt-engineering-for-developers",
+  "provider": "deeplearning-ai",
+  "platform": null,
+  "code": null,
+  "title": "ChatGPT Prompt Engineering for Developers",
+  "edition": null,
+  "kind": "professional-training",
+  "subjects": [
+    "llms",
+    "software"
+  ],
+  "description": "Write prompts in Python to summarize, infer and transform text, then combine them in a chatbot.",
+  "level": "introductory",
+  "instructors": "Isa Fulford, Andrew Ng",
+  "prerequisites": "Basic Python",
+  "duration": "1 h 40 min",
+  "website": "https://www.deeplearning.ai/courses/chatgpt-prompt-eng",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Provider advertises temporary free access and a PRO accomplishment. Check sign-up terms before starting.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://www.deeplearning.ai/courses/chatgpt-prompt-eng"
+    ]
+  }
+}

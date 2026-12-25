@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "propertyNames": {
+    "type": "string",
+    "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "type": {
+        "enum": [
+          "academic",
+          "industry",
+          "community",
+          "research"
+        ]
+      },
+      "country": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "lead": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^https://[^\\s]+$",
+            "format": "uri"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    "required": [
+      "name",
+      "type",
+      "country",
+      "lead"
+    ],
+    "additionalProperties": false
+  },
+  "minProperties": 1
+}

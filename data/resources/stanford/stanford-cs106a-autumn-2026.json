@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs106a-autumn-2026",
+  "series": "stanford-cs106a",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS106A",
+  "title": "Programming Methodology",
+  "edition": "Autumn 2026",
+  "kind": "course",
+  "subjects": [
+    "programming"
+  ],
+  "description": "Use Python loops and functions to manipulate images, then process strings and grids.",
+  "level": "introductory",
+  "instructors": "Nick Parlante",
+  "prerequisites": "None",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/cs106a/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/cs106a/handouts_w2021/syllabus-cs106a.html",
+    "lectures": "https://web.stanford.edu/class/cs106a/schedule",
+    "video": null,
+    "assignments": "https://web.stanford.edu/class/cs106a/handouts_w2021/homework-1-bit.html",
+    "projects": null,
+    "exams": null,
+    "solutions": "https://web.stanford.edu/class/cs106a/handouts_w2021/midterm-26-1-solution.html",
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Some handout paths retain earlier year labels. Check the header before reusing a solution.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": "© Stanford 2026. Reuse terms unknown.",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/cs106a/",
+      "https://web.stanford.edu/class/cs106a/schedule"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "stanford-cs193t-autumn-2026",
+  "series": "stanford-cs193t",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS193T",
+  "title": "Thinking with AI",
+  "edition": "Autumn 2026",
+  "kind": "course",
+  "subjects": [
+    "agents",
+    "evaluation"
+  ],
+  "description": "Practice prompting, managing sources and evaluating when to delegate actions to an AI tool.",
+  "level": "introductory",
+  "instructors": "Cynthia Bailey",
+  "prerequisites": "None",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/cs193t/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/course/syllabus",
+    "lectures": "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/lectures/01-welcome/",
+    "video": "https://www.youtube.com/watch?v=I7zvCSGMkoc",
+    "assignments": "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/1-ai-foundations/",
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "free-preview",
+  "limitations": "Lecture one and assignment one opened without login. Submission, video playback and grading were not tested.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/cs193t/",
+      "https://web.stanford.edu/class/cs193t/schedule/",
+      "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/lectures/01-welcome/",
+      "https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/assignments/1-ai-foundations/"
+    ]
+  }
+}

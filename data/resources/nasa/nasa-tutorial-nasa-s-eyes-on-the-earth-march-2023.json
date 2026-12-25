@@ -1,0 +1,45 @@
+{
+  "id": "nasa-tutorial-nasa-s-eyes-on-the-earth-march-2023",
+  "series": "nasa-tutorial-nasa-s-eyes-on-the-earth",
+  "provider": "nasa",
+  "platform": null,
+  "code": null,
+  "title": "Tutorial: NASA's Eyes on the Earth",
+  "edition": "March 2023",
+  "kind": "tutorial",
+  "subjects": [
+    "earth-science",
+    "environment"
+  ],
+  "description": "Navigate a visualization of Earth observations and inspect satellite missions in three dimensions.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://science.nasa.gov/resource/tutorial-nasas-eyes-on-the-earth/",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": "https://science.nasa.gov/resource/tutorial-nasas-eyes-on-the-earth/",
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "NASA/JPL-Caltech demonstration. The interface may have changed since recording.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://science.nasa.gov/resource/tutorial-nasas-eyes-on-the-earth/"
+    ]
+  }
+}

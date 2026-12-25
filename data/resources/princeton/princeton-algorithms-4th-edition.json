@@ -1,0 +1,44 @@
+{
+  "id": "princeton-algorithms-4th-edition",
+  "series": "princeton-algorithms",
+  "provider": "princeton",
+  "platform": null,
+  "code": null,
+  "title": "Algorithms",
+  "edition": "4th edition",
+  "kind": "companion",
+  "subjects": [
+    "algorithms"
+  ],
+  "description": "Compare union-find, sorting and search implementations and analyze their running times.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://algs4.cs.princeton.edu/home/",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": "https://algs4.cs.princeton.edu/home/",
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Companion site by Robert Sedgewick and Kevin Wayne. Do not assume access to the entire commercial book.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://algs4.cs.princeton.edu/home/"
+    ]
+  }
+}

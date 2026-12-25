@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs231n-spring-2023",
+  "series": "stanford-cs231n",
+  "provider": "stanford",
+  "platform": "vision",
+  "code": "CS231N",
+  "title": "Deep Learning for Computer Vision",
+  "edition": "Spring 2023",
+  "kind": "course",
+  "subjects": [
+    "vision",
+    "deep-learning"
+  ],
+  "description": "Build an image classifier and study how convolutional layers extract features.",
+  "level": null,
+  "instructors": "Fei-Fei Li, Yunzhu Li, Ruohan Gao",
+  "prerequisites": "Python, NumPy, calculus and linear algebra. See the course page for full expectations.",
+  "duration": null,
+  "website": "https://cs231n.stanford.edu/2023/",
+  "materials": {
+    "syllabus": "https://cs231n.stanford.edu/2023/schedule.html",
+    "lectures": "https://cs231n.stanford.edu/2023/schedule.html",
+    "video": null,
+    "assignments": "https://cs231n.stanford.edu/2023/assignments.html",
+    "projects": "https://cs231n.stanford.edu/2023/project.html",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "mixed",
+  "limitations": "The schedule is public. This offering uses Canvas for enrolled students’ recordings.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 2,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs231n.stanford.edu/2023/",
+      "https://cs231n.stanford.edu/2023/schedule.html"
+    ]
+  }
+}

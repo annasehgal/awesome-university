@@ -1,0 +1,37 @@
+name: Weekly link review
+on:
+  schedule:
+    - cron: '23 7 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: weekly-catalog-review
+jobs:
+  report:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/catalog.py --write
+      - run: python scripts/links.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-link-review
+          path: docs/LINK_REPORT.md
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/weekly-link-review
+          title: Update weekly catalog review
+          commit-message: Refresh catalog review reports
+          body: Review changed responses and aging source checks before merging.
+          add-paths: |
+            docs/LINK_REPORT.md
+            docs/VERIFICATION_REPORT.md

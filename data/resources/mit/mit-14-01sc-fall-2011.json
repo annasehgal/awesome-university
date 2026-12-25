@@ -1,0 +1,44 @@
+{
+  "id": "mit-14-01sc-fall-2011",
+  "series": "mit-14-01sc",
+  "provider": "mit",
+  "platform": null,
+  "code": "14.01SC",
+  "title": "Principles of Microeconomics",
+  "edition": "Fall 2011",
+  "kind": "course",
+  "subjects": [
+    "economics"
+  ],
+  "description": "Use supply and demand to analyze pricing, market power and the effects of public interventions.",
+  "level": "undergraduate",
+  "instructors": "Jonathan Gruber",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/",
+  "materials": {
+    "syllabus": "https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/pages/syllabus/syllabus/",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "OCW edition. Consult unit pages for exercises and readings.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": "CC BY-NC-SA 4.0. Check individual exceptions.",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/"
+    ]
+  }
+}

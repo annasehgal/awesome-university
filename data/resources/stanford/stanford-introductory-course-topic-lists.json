@@ -1,0 +1,45 @@
+{
+  "id": "stanford-introductory-course-topic-lists",
+  "series": "stanford-introductory-course-topic-lists",
+  "provider": "stanford",
+  "platform": "math",
+  "code": null,
+  "title": "Introductory Course Topic Lists",
+  "edition": null,
+  "kind": "outline",
+  "subjects": [
+    "linear-algebra",
+    "calculus"
+  ],
+  "description": "Compare expected topics across introductory math courses, including how Math 51 connects vectors, planes and subspaces.",
+  "level": "introductory",
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://mathematics.stanford.edu/node/58146/introductory-course-topic-lists",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Placement and review outline without an assessed sequence.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://mathematics.stanford.edu/node/58146/introductory-course-topic-lists"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "harvard-cs50x-2025",
+  "series": "harvard-cs50x",
+  "provider": "harvard",
+  "platform": null,
+  "code": "CS50x",
+  "title": "CS50x",
+  "edition": "2025",
+  "kind": "mooc",
+  "subjects": [
+    "programming",
+    "algorithms"
+  ],
+  "description": "Work from Scratch and C to Python, SQL and web development through weekly problem sets.",
+  "level": "introductory",
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://cs50.harvard.edu/x/2025/",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://cs50.harvard.edu/x/2025/",
+    "video": null,
+    "assignments": "https://cs50.harvard.edu/x/2025/",
+    "projects": "https://cs50.harvard.edu/x/2025/",
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Older course site. Follow the current offering for submission and certificate rules.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://cs50.harvard.edu/x/2025/"
+    ]
+  }
+}

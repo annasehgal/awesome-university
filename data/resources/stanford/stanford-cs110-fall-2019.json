@@ -1,0 +1,45 @@
+{
+  "id": "stanford-cs110-fall-2019",
+  "series": "stanford-cs110",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS110",
+  "title": "Principles of Computer Systems",
+  "edition": "Fall 2019",
+  "kind": "course",
+  "subjects": [
+    "systems",
+    "parallel"
+  ],
+  "description": "Follow filesystem calls into Unix processes, then reason about locks and coordination between workers.",
+  "level": null,
+  "instructors": "Chris Gregg",
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://web.stanford.edu/class/archive/cs/cs110/cs110.1202/",
+  "materials": {
+    "syllabus": "https://web.stanford.edu/class/archive/cs/cs110/cs110.1202/",
+    "lectures": "https://slides.com/tofergregg/lecture-01-introduction",
+    "video": null,
+    "assignments": "https://web.stanford.edu/class/archive/cs/cs110/cs110.1202/",
+    "projects": null,
+    "exams": null,
+    "solutions": "https://web.stanford.edu/class/archive/cs/cs110/cs110.1202/",
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Lab solutions are indexed on the calendar. Some links leave the archive and may have changed.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/archive/cs/cs110/cs110.1202/"
+    ]
+  }
+}

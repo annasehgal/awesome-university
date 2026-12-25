@@ -1,0 +1,44 @@
+{
+  "id": "aws-aws-cloud-practitioner-essentials-june-2025",
+  "series": "aws-aws-cloud-practitioner-essentials",
+  "provider": "aws",
+  "platform": null,
+  "code": null,
+  "title": "AWS Cloud Practitioner Essentials",
+  "edition": "June 2025",
+  "kind": "certification-prep",
+  "subjects": [
+    "cloud"
+  ],
+  "description": "Follow a 13-module introduction to cloud concepts and AWS services with demonstrations for business and technical roles.",
+  "level": "introductory",
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://aws.amazon.com/blogs/training-and-certification/new-aws-cloud-practitioner-essentials/",
+  "materials": {
+    "syllabus": "https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "A reader could view the Skill Builder course page while signed out. Lesson access, enrollment terms and exam fees remain unconfirmed. The course prepares learners for a separate certification exam.",
+  "certificate": null,
+  "credit": null,
+  "status": "unknown",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://aws.amazon.com/blogs/training-and-certification/new-aws-cloud-practitioner-essentials/"
+    ]
+  }
+}

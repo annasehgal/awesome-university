@@ -1,0 +1,103 @@
+"""Advisory checks for reviewed URLs on the trusted default branch only."""
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+import ipaddress
+from pathlib import Path
+import socket
+import time
+from urllib.parse import urldefrag, urlsplit
+
+import requests
+
+from catalog import load, urls
+
+
+def classify(code, body):
+    if code in (404, 410):
+        return "possibly broken"
+    if code in (401, 403, 407, 451):
+        return "restricted or blocked"
+    if code == 429:
+        return "rate limited"
+    if 300 <= code < 400:
+        return "redirect"
+    if code >= 500 or code == 408:
+        return "temporary failure"
+    if code != 200:
+        return "unexpected response"
+    body = body.lower()
+    if any(s in body for s in (b'type="password"', b"sign in to continue", b"login required")):
+        return "possible login"
+    if any(s in body for s in (b"enable javascript", b"just a moment...", b"requires javascript")):
+        return "possible JS or challenge"
+    if any(s in body for s in (b"<title>404", b"<title>page not found")):
+        return "possible soft 404"
+    return "responded"
+
+
+def check(url):
+    host = urlsplit(url).hostname
+    try:
+        addresses = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+        if not addresses or any(not ipaddress.ip_address(a[4][0]).is_global for a in addresses):
+            return "blocked address", "-"
+        with requests.Session() as client:
+            client.trust_env = False
+            client.headers["User-Agent"] = "AwesomeUniversityLinkCheck/1.0 (+https://github.com/annasehgal/awesome-university)"
+            with client.get(url, allow_redirects=False, stream=True, timeout=(5, 10)) as r:
+                body = next(r.iter_content(32768), b"") if "html" in r.headers.get("Content-Type", "") else b""
+                return classify(r.status_code, body), str(r.status_code)
+    except (requests.RequestException, OSError, UnicodeError, ValueError) as exc:
+        return "network or TLS error", type(exc).__name__
+
+
+def batch(items):
+    results = []
+    limited = False
+    for i, u in enumerate(items):
+        if limited:
+            results.append(("deferred after 429", "-", u))
+            continue
+        if i:
+            time.sleep(1)
+        label, code = check(u)
+        limited = code == "429"
+        results.append((label, code, u))
+    return results
+
+
+def report():
+    providers, platforms, _, records, warnings = load()
+    owners = defaultdict(set)
+    for r in records:
+        for u in urls(r):
+            owners[urldefrag(u).url].add(r["id"])
+    for group, field in [(providers, "lead"), (platforms, "url")]:
+        for name, p in group.items():
+            if p[field]:
+                owners[urldefrag(p[field]).url].add(name)
+    hosts = defaultdict(list)
+    for url in sorted(owners):
+        hosts[urlsplit(url).hostname].append(url)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = sorted(item for group in pool.map(batch, hosts.values()) for item in group)
+    counts = Counter(label for label, _, _ in results)
+    lines = ["# Link review", "", f"Run on {date.today()} across {len(results)} distinct URLs. "
+             "Includes discovery leads. A response says nothing about course quality or availability. "
+             "Redirects are left for manual review. No verification dates changed.", "",
+             '[Read the manual link reviews](LINK_REVIEW_NOTES.md).', "", "## Summary", ""]
+    lines.extend(f"- {k.capitalize()} — {v}" for k, v in sorted(counts.items()))
+    lines.extend(["", "## Metadata flags", ""] + [f"- {w}" for w in warnings or ["None"]])
+    for ok, title in [(False, "Review queue"), (True, "Other responses")]:
+        lines.extend(["", "## "+title, "", "| Result | HTTP or error | Record or lead | URL |",
+                      "| --- | --- | --- | --- |"])
+        for label, code, u in results:
+            if (label == "responded") == ok:
+                safe = u.replace("|", "%7C")
+                lines.append(f"| {label} | {code} | {', '.join(sorted(owners[u]))} | <{safe}> |")
+    return "\n".join(lines)+"\n"
+
+
+if __name__ == "__main__":
+    Path("docs/LINK_REPORT.md").write_text(report(), encoding="utf8")

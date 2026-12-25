@@ -1,24 +1,19 @@
-# awesome-university
-A curated directory of university-level educational resources.
+# Awesome University
 
-Scope
-- Computer Science
-- Artificial Intelligence & Machine Learning
-- Mathematics & Statistics
-- Engineering
-- Cybersecurity
-- Robotics
-- Business & Economics
-- Natural Sciences
+Explore university courses, professional training, research tutorials and community curricula. Each entry describes what you can study and links to the educator’s materials.
 
-## License
+| Start here | What you’ll find |
+| --- | --- |
+| [Browse by subject](docs/CATALOG.md) | Descriptions, access conditions and dated source records |
+| [Explore Stanford](docs/STANFORD.md) | Platforms, instructors, assignments and historical editions |
+| [Browse providers](docs/PROVIDERS.md) | Organizations grouped by provider type, including discovery leads |
+| [Review the evidence](docs/VERIFICATION_REPORT.md) | Verification depth, shared links and aging records |
+| [Check link health](docs/LINK_REPORT.md) | Latest automated observations and URLs needing review |
 
-The original content and curated educational resource directory in this repository are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
+For example, begin calculus with MIT’s archived lectures and problem sets, study Reconstruction through Yale’s recorded history course, or compare the preparation and cost of industry training. Check each record for registration, certificate and academic credit conditions.
 
-You are free to copy, modify, distribute, and reuse this repository's original content for any purpose, including commercial purposes, without requesting permission.
+[Suggest a resource or correction](CONTRIBUTING.md) · [Verification policy](docs/VERIFICATION.md) · [Implementation and research](docs/IMPLEMENTATION.md) · [Citation](CITATION.cff)
 
-**Third-party materials:** Course descriptions, lecture recordings, slides, assignments, images, and other resources linked from this repository remain subject to their respective copyright and licensing terms. CC0 does not apply to third-party materials.
+## Rights
 
-**Software:** Original source code is licensed separately under the MIT License.
-
-University names and trademarks belong to their respective owners. Their inclusion does not imply endorsement or affiliation.
+The [CC0 dedication](LICENSE) covers original descriptions and curated metadata to the extent contributors own the rights. The [MIT license](LICENSE-CODE) covers original software. Each linked work retains its own rights and attribution requirements. Provider names identify sources. Inclusion implies no partnership or endorsement.

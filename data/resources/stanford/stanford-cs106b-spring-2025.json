@@ -1,0 +1,46 @@
+{
+  "id": "stanford-cs106b-spring-2025",
+  "series": "stanford-cs106b",
+  "provider": "stanford",
+  "platform": "cs",
+  "code": "CS106B",
+  "title": "Programming Abstractions",
+  "edition": "Spring 2025",
+  "kind": "course",
+  "subjects": [
+    "programming",
+    "algorithms"
+  ],
+  "description": "Practice recursive backtracking and analyze the cost of operations on abstract data types in C++.",
+  "level": null,
+  "instructors": "Sean (as listed)",
+  "prerequisites": "CS106A",
+  "duration": null,
+  "website": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1256/",
+  "materials": {
+    "syllabus": null,
+    "lectures": "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1256/about_lectures",
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": null
+  },
+  "access": "unknown",
+  "limitations": "Several links point to Summer 2025. Only the Spring overview and lecture logistics are attributed here. Recordings use Canvas.",
+  "certificate": null,
+  "credit": null,
+  "status": "archived",
+  "license": "Lecture page prohibits redistribution (© Stanford University 2024).",
+  "verification": {
+    "level": 1,
+    "date": "2026-12-24",
+    "sources": [
+      "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1256/",
+      "https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1256/about_lectures"
+    ]
+  }
+}
