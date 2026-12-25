@@ -89,7 +89,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 
 | Provider | Location | Catalog records |
 | --- | --- | --- |
-| [AMD developer](https://www.amd.com/en/developer/resources/technical-articles/2025/join-amd-ai-academy-.html) | — | Discovery lead |
+| [AMD developer](https://www.amd.com/en/developer/resources/technical-articles/2025/join-amd-ai-academy-.html) | — | [1](../data/resources/amd-developer/) |
 | [Anthropic Academy](https://claude.com/changelog/claude-academy) | — | Discovery lead |
 | [Apple Developer](https://developer.apple.com/get-started/) | — | Discovery lead |
 | [Arm learning paths](https://learn.arm.com/learning-paths/) | — | Discovery lead |
@@ -108,7 +108,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Hugging Face](https://huggingface.co/learn/llm-course/chapter1/1) | — | [1](../data/resources/hugging-face/) |
 | [IBM Developer](https://developer.ibm.com/tutorials/) | — | Discovery lead |
 | [IBM SkillsBuild](https://skillsbuild.org/?hl=en-US) | — | Discovery lead |
-| [Intel developer](https://www.intel.com/content/www/us/en/developer/learn/overview.html) | — | Discovery lead |
+| [Intel developer](https://www.intel.com/content/www/us/en/developer/learn/overview.html) | — | [1](../data/resources/intel-developer/) |
 | [Kubernetes](https://kubernetes.io/docs/tutorials/) | — | Discovery lead |
 | [Linux Foundation training](https://training.linuxfoundation.org/courses/introduction-to-linux/) | — | Discovery lead |
 | [MATLAB Academy](https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted/) | — | Discovery lead |

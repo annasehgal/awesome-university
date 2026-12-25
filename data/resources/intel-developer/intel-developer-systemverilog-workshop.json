@@ -1,0 +1,46 @@
+{
+  "id": "intel-developer-systemverilog-workshop",
+  "series": "intel-developer-systemverilog-workshop",
+  "provider": "intel-developer",
+  "platform": null,
+  "code": null,
+  "title": "SystemVerilog Workshop",
+  "edition": null,
+  "kind": "workshop",
+  "subjects": [
+    "computer-engineering",
+    "programming"
+  ],
+  "description": "Study SystemVerilog with Intel's workshop slide decks, lab manuals and downloadable lab archives.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://github.com/intel/FPGA-Devcloud/tree/master/main/QuickStartGuides/Workshop_System_Verilog",
+  "materials": {
+    "syllabus": null,
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/intel/FPGA-Devcloud/tree/master/main/QuickStartGuides/Workshop_System_Verilog"
+  },
+  "access": "free-public",
+  "limitations": "The workshop files are publicly available. Intel marked the DevCloud repository discontinued and no longer maintained. Using external DevCloud resources or compatible FPGA tools may have separate requirements that were not checked.",
+  "certificate": null,
+  "credit": null,
+  "status": "discontinued",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-25",
+    "sources": [
+      "https://github.com/intel/FPGA-Devcloud",
+      "https://github.com/intel/FPGA-Devcloud/tree/master/main/QuickStartGuides/Workshop_System_Verilog"
+    ]
+  }
+}

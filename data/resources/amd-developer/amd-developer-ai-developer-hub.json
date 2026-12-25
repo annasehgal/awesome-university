@@ -1,0 +1,47 @@
+{
+  "id": "amd-developer-ai-developer-hub",
+  "series": "amd-developer-ai-developer-hub",
+  "provider": "amd-developer",
+  "platform": null,
+  "code": null,
+  "title": "AI Developer Hub",
+  "edition": null,
+  "kind": "developer-education",
+  "subjects": [
+    "deep-learning",
+    "llms",
+    "infrastructure"
+  ],
+  "description": "Work through notebook tutorials for model inference, fine-tuning, pretraining and GPU development on AMD GPUs.",
+  "level": null,
+  "instructors": null,
+  "prerequisites": null,
+  "duration": null,
+  "website": "https://github.com/ROCm/gpuaidev",
+  "materials": {
+    "syllabus": "https://github.com/ROCm/gpuaidev/blob/main/README.md",
+    "lectures": null,
+    "video": null,
+    "assignments": null,
+    "projects": null,
+    "exams": null,
+    "solutions": null,
+    "readings": null,
+    "textbook": null,
+    "repository": "https://github.com/ROCm/gpuaidev"
+  },
+  "access": "free-public",
+  "limitations": "The repository and notebooks are public. Running individual tutorials may require compatible AMD GPU and ROCm software; per-notebook requirements and credential needs were not checked.",
+  "certificate": null,
+  "credit": null,
+  "status": "maintained",
+  "license": null,
+  "verification": {
+    "level": 1,
+    "date": "2026-12-25",
+    "sources": [
+      "https://github.com/ROCm/gpuaidev",
+      "https://github.com/ROCm/gpuaidev/blob/main/README.md"
+    ]
+  }
+}
