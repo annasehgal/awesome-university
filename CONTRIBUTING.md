@@ -17,4 +17,7 @@ python3 -m venv .venv
 .venv/bin/python -m unittest discover -s tests
 ```
 
+The tests cover resource identity and metadata, provider/platform and subject
+references, generated indexes, and link-check network and rate-limit handling.
+
 Include regenerated indexes in the same change. Describe which pages you inspected, what required an account, and which claims still need review. A maintainer can run the optional network check with `.venv/bin/python scripts/links.py`.
