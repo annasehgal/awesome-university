@@ -238,6 +238,16 @@ Train neural networks for vision and language tasks, then adapt a pretrained mod
 
 [Details and sources](../data/resources/nvidia/nvidia-fundamentals-of-deep-learning.json) · L1 · 2026-12-24 · status unknown
 
+### [106105152 Introduction to Machine Learning - IITKGP July-September 2026](https://www.nptel.ac.in/courses/106105152)
+
+IIT Kharagpur · mooc · level unknown · ml
+
+An eight-week introduction to machine learning taught by IIT Kharagpur faculty, listed with 45 lessons.
+
+**Access** (mixed) The July-September 2026 enrollment is closed. The reviewed page described free auditing and a paid certification exam; access to individual lessons and assignments was not rechecked.
+
+[Details and sources](../data/resources/iit-kharagpur/iit-kharagpur-introduction-to-machine-learning-jul-sep-2026.json) · L1 · 2026-12-25 · status archived
+
 ### [CS223A Introduction to Robotics Winter 2026](https://cs.stanford.edu/group/manips/teaching/cs223a/)
 
 Stanford University · course · level unknown · robotics, control
@@ -547,6 +557,16 @@ Use supply and demand to analyze pricing, market power and the effects of public
 [Details and sources](../data/resources/mit/mit-14-01sc-fall-2011.json) · L1 · 2026-12-24 · status archived
 
 ## Humanities and society
+
+### [DIY Media Toolkit](https://diy.open.ubc.ca/)
+
+University of British Columbia · tutorial · level unknown · education, design
+
+A guide collection for planning and creating instructional audio, video and screencasts.
+
+**Access** (free-public) The Centre for Teaching, Learning and Technology presents this collection as a guide for media production. Individual toolkit pages have not been reviewed; UBC notes that CC BY-SA 4.0 applies except where otherwise stated.
+
+[Details and sources](../data/resources/university-of-british-columbia/university-of-british-columbia-diy-media.json) · L1 · 2026-12-25 · status unknown
 
 ### [Starting with psychology](https://www.open.edu/openlearn/health-sports-psychology/psychology/starting-psychology/content-section-0?intro=1)
 
