@@ -35,3 +35,6 @@ jobs:
           add-paths: |
             docs/LINK_REPORT.md
             docs/VERIFICATION_REPORT.md
+            docs/CATALOG.md
+            docs/PROVIDERS.md
+            docs/STANFORD.md

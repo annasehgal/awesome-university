@@ -93,7 +93,8 @@ def audit(providers, platforms, groups, records):
             shared[normalize(u)].add(rid)
     for u, ids in sorted(shared.items()):
         if len(ids) > 1:
-            warnings.append(f"Shared {u} — {', '.join(sorted(ids))}")
+            label = "Shared repository" if "github.com" in u else "Shared URL"
+            warnings.append(f"{label} {u} — {', '.join(sorted(ids))}")
     return errors, warnings
 
 
