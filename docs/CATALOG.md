@@ -82,7 +82,7 @@ Carnegie Mellon University · course · level unknown · databases, systems
 
 Connect storage layouts and compression to index concurrency and the cost of query plans.
 
-**Access** (unknown) Official indexed schedule reviewed. Direct retrieval failed during review, so file access remains uncertain.
+**Access** (unknown) Official indexed schedule reviewed. Direct retrieval timed out during review, so file access and any individual lesson availability remain uncertain.
 
 [Details and sources](../data/resources/cmu/cmu-15-445-645-fall-2024.json) · L1 · 2026-12-24 · status archived
 
@@ -127,6 +127,26 @@ Work through shell pipelines, editor workflows, data wrangling and version contr
 [Details and sources](../data/resources/missing/missing-the-missing-semester-of-your-cs-education-2020.json) · L1 · 2026-12-24 · status archived
 
 ## Artificial intelligence
+
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2019](https://stanford-cs221.github.io/autumn2019/)
+
+Stanford University · course · level unknown · ml, algorithms
+
+Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
+
+**Access** (free-public) The official Stanford organization repository was inspected through GitHub and exposes the public course website and project repository. Course page and schedule reachability outside GitHub was not tested.
+
+[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L2 · 2026-12-25 · status archived
+
+### [CS221 Artificial Intelligence: Principles and Techniques Autumn 2026](https://stanford-cs221.github.io/)
+
+Stanford University · course · level unknown · ml, algorithms
+
+Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.
+
+**Access** (free-public) The official CS221 lecture repository README was inspected and identifies Autumn 2026 lectures. It does not establish access to enrolled recordings or assessments.
+
+[Details and sources](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L2 · 2026-12-25 · status maintained
 
 ### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
 
@@ -204,7 +224,7 @@ Stanford University · course · level unknown · agents, evaluation
 
 Choose tasks for an agent, build a harness around a language model and evaluate its behavior.
 
-**Access** (unknown) The linked YouTube video displayed an unavailable message to a reader. The course site lists other videos and paper discussions. Their playback is unconfirmed.
+**Access** (unknown) The linked YouTube video displayed an unavailable message to a reader. The historical link is retained for correction; a replacement matching this lecture is unconfirmed. The course site lists other videos and paper discussions, but their playback is unconfirmed.
 
 [Details and sources](../data/resources/stanford/stanford-cs329z-fall-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -264,7 +284,7 @@ Stanford University · course · level unknown · llms, efficiency
 
 Build a transformer and optimize its attention computation against measured bottlenecks.
 
-**Access** (unknown) The assignment link is the first repository listed. Mutable branches can change between terms.
+**Access** (unknown) The assignment link is the repository listed by the Spring 2025 course. The same repository is also referenced for a later edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2025.json) · L1 · 2026-12-24 · status archived
 
@@ -274,7 +294,7 @@ Stanford University · course · level unknown · llms, efficiency
 
 Benchmark transformer layers and study the relationship between compute budgets and scaling.
 
-**Access** (unknown) The assignment link is the first repository listed. Mutable branches can change between terms.
+**Access** (unknown) The assignment link is the repository listed by the Spring 2026 course. The same repository is also referenced for the Spring 2025 edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -308,6 +328,16 @@ Move from regression to classification and compare approaches to representing nu
 
 [Details and sources](../data/resources/google/google-machine-learning-crash-course.json) · L1 · 2026-12-24 · status unknown
 
+### [CS224W Machine Learning with Graphs](https://snap-stanford.github.io/cs224w-notes/)
+
+Stanford University · course · level unknown · ml, graph-theory
+
+Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
+
+**Access** (free-public) The official SNAP Stanford repository provides course notes, but no term edition is stated by the repository metadata.
+
+[Details and sources](../data/resources/stanford/stanford-cs224w-course-notes.json) · L2 · 2026-12-25 · status maintained
+
 ### [CS224W Machine Learning with Graphs Fall 2026](https://web.stanford.edu/class/cs224w/)
 
 Stanford University · course · level unknown · ml, graph-theory
@@ -317,6 +347,16 @@ Use graph structure to represent nodes and study how message passing supports pr
 **Access** (mixed) Recordings use Canvas for enrolled students. Public resources may cover earlier terms.
 
 [Details and sources](../data/resources/stanford/stanford-cs224w-fall-2026.json) · L1 · 2026-12-24 · status unknown
+
+### [CS224N Natural Language Processing with Deep Learning Winter 2017](https://github.com/stanfordnlp/cs224n-winter17-notes)
+
+Stanford University · course · level unknown · nlp, deep-learning
+
+Study word representations and neural sequence models for natural-language processing.
+
+**Access** (free-public) The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+
+[Details and sources](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L2 · 2026-12-25 · status archived
 
 ### [CS224N Natural Language Processing with Deep Learning Winter 2026](https://web.stanford.edu/class/cs224n/index.html)
 
@@ -344,7 +384,7 @@ Stanford University · course · level unknown · reinforcement-learning
 
 Compare how agents estimate long-term rewards and improve policies through interaction.
 
-**Access** (unknown) The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately.
+**Access** (unknown) The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately. An official replacement matching the Winter 2018 lectures is unconfirmed.
 
 [Details and sources](../data/resources/stanford/stanford-cs234-winter-2018.json) · L2 · 2026-12-24 · status archived
 

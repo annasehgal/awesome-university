@@ -2,16 +2,16 @@
 
 # Evidence inventory
 
-53 entries from 24 providers. 131 provider identities including discovery leads.
+57 entries from 24 providers. 131 provider identities including discovery leads.
 
 | Review level | Entries |
 | --- | ---: |
 | 1 | 43 |
-| 2 | 10 |
+| 2 | 14 |
 | 3 | 0 |
 | 4 | 0 |
 | 5 | 0 |
 
 ## Shared URLs and overdue reviews
 
-- Shared https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026
+- Shared repository https://github.com/stanford-cs336/assignment1-basics/tree/main — stanford-cs336-spring-2025, stanford-cs336-spring-2026
