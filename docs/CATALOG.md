@@ -128,6 +128,16 @@ Work through shell pipelines, editor workflows, data wrangling and version contr
 
 ## Artificial intelligence
 
+### [AI Developer Hub](https://github.com/ROCm/gpuaidev)
+
+AMD developer · developer-education · level unknown · deep-learning, llms, infrastructure
+
+Work through notebook tutorials for model inference, fine-tuning, pretraining and GPU development on AMD GPUs.
+
+**Access** (free-public) The repository and notebooks are public. Running individual tutorials may require compatible AMD GPU and ROCm software; per-notebook requirements and credential needs were not checked.
+
+[Details and sources](../data/resources/amd-developer/amd-developer-ai-developer-hub.json) · L1 · 2026-12-25 · status maintained
+
 ### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
 
 Stanford University · course · level unknown · ml, algorithms
@@ -451,6 +461,16 @@ Trace water through conventional treatment stages and distinguish the physical, 
 **Access** (unknown) The OCW site announces a platform transition. Recheck downloads after migration.
 
 [Details and sources](../data/resources/delft/delft-introduction-to-drinking-water-treatment.json) · L1 · 2026-12-24 · status unknown
+
+### [SystemVerilog Workshop](https://github.com/intel/FPGA-Devcloud/tree/master/main/QuickStartGuides/Workshop_System_Verilog)
+
+Intel developer · workshop · level unknown · computer-engineering, programming
+
+Study SystemVerilog with Intel's workshop slide decks, lab manuals and downloadable lab archives.
+
+**Access** (free-public) The workshop files are publicly available. Intel marked the DevCloud repository discontinued and no longer maintained. Using external DevCloud resources or compatible FPGA tools may have separate requirements that were not checked.
+
+[Details and sources](../data/resources/intel-developer/intel-developer-systemverilog-workshop.json) · L1 · 2026-12-25 · status discontinued
 
 ## Natural sciences
 
