@@ -24,9 +24,9 @@ More to explore pending human review · [Courses and textbooks](COURSES_AND_BOOK
 
 AWS Skill Builder · certification-prep · introductory · cloud
 
-Follow a 13-module introduction to cloud concepts and AWS services with demonstrations for business and technical roles.
+Follow a 13\-module introduction to cloud concepts and AWS services with demonstrations for business and technical roles\.
 
-**Access** (unknown) A reader could view the Skill Builder course page while signed out. Lesson access, enrollment terms and exam fees remain unconfirmed. The course prepares learners for a separate certification exam.
+**Access** (unknown) A reader could view the Skill Builder course page while signed out\. Lesson access, enrollment terms and exam fees remain unconfirmed\. The course prepares learners for a separate certification exam\.
 
 [Details and sources](../data/resources/aws/aws-aws-cloud-practitioner-essentials-june-2025.json) · L1 · 2026-12-24 · status unknown
 
@@ -34,9 +34,9 @@ Follow a 13-module introduction to cloud concepts and AWS services with demonstr
 
 Princeton University · companion · level unknown · algorithms
 
-Compare union-find, sorting and search implementations and analyze their running times.
+Compare union\-find, sorting and search implementations and analyze their running times\.
 
-**Access** (unknown) Companion site by Robert Sedgewick and Kevin Wayne. Do not assume access to the entire commercial book.
+**Access** (unknown) Companion site by Robert Sedgewick and Kevin Wayne\. Do not assume access to the entire commercial book\.
 
 [Details and sources](../data/resources/princeton/princeton-algorithms-4th-edition.json) · L1 · 2026-12-24 · status unknown
 
@@ -44,19 +44,19 @@ Compare union-find, sorting and search implementations and analyze their running
 
 Harvard University · mooc · introductory · programming, algorithms
 
-Work from Scratch and C to Python, SQL and web development through weekly problem sets.
+Work from Scratch and C to Python, SQL and web development through weekly problem sets\.
 
-**Access** (unknown) Older course site. Follow the current offering for submission and certificate rules.
+**Access** (unknown) Older course site\. Follow the current offering for submission and certificate rules\.
 
 [Details and sources](../data/resources/harvard/harvard-cs50x-2025.json) · L1 · 2026-12-24 · status archived
 
-### [CS107 Computer Organization & Systems Autumn 2026](https://web.stanford.edu/class/cs107/)
+### [CS107 Computer Organization &amp; Systems Autumn 2026](https://web.stanford.edu/class/cs107/)
 
 Stanford University · course · level unknown · systems, architecture
 
-Trace C pointers through the stack and heap, inspect x86-64 instructions and build a heap allocator.
+Trace C pointers through the stack and heap, inspect x86\-64 instructions and build a heap allocator\.
 
-**Access** (unknown) Course tooling uses Stanford Myth machines. Solutions link covers a quiz.
+**Access** (unknown) Course tooling uses Stanford Myth machines\. Solutions link covers a quiz\.
 
 [Details and sources](../data/resources/stanford/stanford-cs107-autumn-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -64,9 +64,9 @@ Trace C pointers through the stack and heap, inspect x86-64 instructions and bui
 
 Cornell University · course · level unknown · programming, algorithms
 
-Study recursive structures, modules and program correctness through Cornell’s OCaml textbook and associated videos.
+Study recursive structures, modules and program correctness through Cornell’s OCaml textbook and associated videos\.
 
-**Access** (mixed) Canvas is for registered students. The textbook lists CC BY-NC-ND 4.0, which does not establish terms for the videos.
+**Access** (mixed) Canvas is for registered students\. The textbook lists CC BY\-NC\-ND 4\.0, which does not establish terms for the videos\.
 
 [Details and sources](../data/resources/cornell/cornell-cs-3110-fall-2025.json) · L1 · 2026-12-24 · status unknown
 
@@ -74,9 +74,9 @@ Study recursive structures, modules and program correctness through Cornell’s 
 
 Microsoft Learn · module · introductory · cloud
 
-Choose between public, private and hybrid deployments and identify who is responsible for each layer.
+Choose between public, private and hybrid deployments and identify who is responsible for each layer\.
 
-**Access** (unknown) Module assessment is distinct from a professional certification exam.
+**Access** (unknown) Module assessment is distinct from a professional certification exam\.
 
 [Details and sources](../data/resources/microsoft/microsoft-describe-cloud-computing.json) · L1 · 2026-12-24 · status unknown
 
@@ -84,19 +84,19 @@ Choose between public, private and hybrid deployments and identify who is respon
 
 University of Helsinki · mooc · level unknown · software, databases
 
-Build a React client and a Node.js API, then connect the application to a database and test it.
+Build a React client and a Node\.js API, then connect the application to a database and test it\.
 
-**Access** (unknown) The course distinguishes open study from completion requirements. Verify current registration and exam deadlines.
+**Access** (unknown) The course distinguishes open study from completion requirements\. Verify current registration and exam deadlines\.
 
 [Details and sources](../data/resources/helsinki/helsinki-full-stack-open.json) · L1 · 2026-12-24 · status unknown
 
-### [15-445/645 Intro to Database Systems Fall 2024](https://15445.courses.cs.cmu.edu/fall2024/schedule.html)
+### [15\-445/645 Intro to Database Systems Fall 2024](https://15445.courses.cs.cmu.edu/fall2024/schedule.html)
 
 Carnegie Mellon University · course · level unknown · databases, systems
 
-Connect storage layouts and compression to index concurrency and the cost of query plans.
+Connect storage layouts and compression to index concurrency and the cost of query plans\.
 
-**Access** (unknown) Official indexed schedule reviewed. Direct retrieval timed out during review, so file access and any individual lesson availability remain uncertain.
+**Access** (unknown) Official indexed schedule reviewed\. Direct retrieval timed out during review, so file access and any individual lesson availability remain uncertain\.
 
 [Details and sources](../data/resources/cmu/cmu-15-445-645-fall-2024.json) · L1 · 2026-12-24 · status archived
 
@@ -104,9 +104,9 @@ Connect storage layouts and compression to index concurrency and the cost of que
 
 Stanford University · course · level unknown · systems, parallel
 
-Follow filesystem calls into Unix processes, then reason about locks and coordination between workers.
+Follow filesystem calls into Unix processes, then reason about locks and coordination between workers\.
 
-**Access** (unknown) Lab solutions are indexed on the calendar. Some links leave the archive and may have changed.
+**Access** (unknown) Lab solutions are indexed on the calendar\. Some links leave the archive and may have changed\.
 
 [Details and sources](../data/resources/stanford/stanford-cs110-fall-2019.json) · L1 · 2026-12-24 · status archived
 
@@ -114,9 +114,9 @@ Follow filesystem calls into Unix processes, then reason about locks and coordin
 
 Stanford University · course · level unknown · programming, algorithms
 
-Practice recursive backtracking and analyze the cost of operations on abstract data types in C++.
+Practice recursive backtracking and analyze the cost of operations on abstract data types in C\+\+\.
 
-**Access** (unknown) Several links point to Summer 2025. Only the Spring overview and lecture logistics are attributed here. Recordings use Canvas.
+**Access** (unknown) Several links point to Summer 2025\. Only the Spring overview and lecture logistics are attributed here\. Recordings use Canvas\.
 
 [Details and sources](../data/resources/stanford/stanford-cs106b-spring-2025.json) · L1 · 2026-12-24 · status archived
 
@@ -124,9 +124,9 @@ Practice recursive backtracking and analyze the cost of operations on abstract d
 
 Stanford University · course · introductory · programming
 
-Use Python loops and functions to manipulate images, then process strings and grids.
+Use Python loops and functions to manipulate images, then process strings and grids\.
 
-**Access** (unknown) Some handout paths retain earlier year labels. Check the header before reusing a solution.
+**Access** (unknown) Some handout paths retain earlier year labels\. Check the header before reusing a solution\.
 
 [Details and sources](../data/resources/stanford/stanford-cs106a-autumn-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -134,9 +134,9 @@ Use Python loops and functions to manipulate images, then process strings and gr
 
 The Missing Semester of Your CS Education · lecture-series · level unknown · software, systems
 
-Work through shell pipelines, editor workflows, data wrangling and version control in a sequence of tool-focused lectures.
+Work through shell pipelines, editor workflows, data wrangling and version control in a sequence of tool\-focused lectures\.
 
-**Access** (free-preview) The first lesson includes shell examples and exercises. Later editions differ.
+**Access** (free-preview) The first lesson includes shell examples and exercises\. Later editions differ\.
 
 [Details and sources](../data/resources/missing/missing-the-missing-semester-of-your-cs-education-2020.json) · L1 · 2026-12-24 · status archived
 
@@ -146,9 +146,9 @@ Work through shell pipelines, editor workflows, data wrangling and version contr
 
 AMD developer · developer-education · level unknown · deep-learning, llms, infrastructure
 
-Work through notebook tutorials for model inference, fine-tuning, pretraining and GPU development on AMD GPUs.
+Work through notebook tutorials for model inference, fine\-tuning, pretraining and GPU development on AMD GPUs\.
 
-**Access** (free-public) The repository and notebooks are public. Running individual tutorials may require compatible AMD GPU and ROCm software; per-notebook requirements and credential needs were not checked.
+**Access** (free-public) The repository and notebooks are public\. Running individual tutorials may require compatible AMD GPU and ROCm software; per\-notebook requirements and credential needs were not checked\.
 
 [Details and sources](../data/resources/amd-developer/amd-developer-ai-developer-hub.json) · L1 · 2026-12-25 · status maintained
 
@@ -156,9 +156,9 @@ Work through notebook tutorials for model inference, fine-tuning, pretraining an
 
 Stanford University · course · level unknown · ml, algorithms
 
-Apply search, modeling, reasoning, learning and decision-making techniques to artificial-intelligence problems.
+Apply search, modeling, reasoning, learning and decision\-making techniques to artificial\-intelligence problems\.
 
-**Access** (mixed) Public course pages and sample projects are available. Recordings require a Canvas login. The sample repository may change independently of the 2019 edition.
+**Access** (mixed) Public course pages and sample projects are available\. Recordings require a Canvas login\. The sample repository may change independently of the 2019 edition\.
 
 [Details and sources](../data/resources/stanford/stanford-cs221-autumn-2019.json) · L1 · 2026-12-25 · status archived
 
@@ -166,19 +166,19 @@ Apply search, modeling, reasoning, learning and decision-making techniques to ar
 
 Stanford University · course · level unknown · ml, algorithms
 
-Use executable examples to trace artificial-intelligence methods for search, learning, reasoning and decisions.
+Use executable examples to trace artificial\-intelligence methods for search, learning, reasoning and decisions\.
 
-**Access** (mixed) The course links to public slides and code. Recordings require Canvas. The lecture README names Autumn 2026 while the repository description names 2025. Check the term before using individual files.
+**Access** (mixed) The course links to public slides and code\. Recordings require Canvas\. The lecture README names Autumn 2026 while the repository description names 2025\. Check the term before using individual files\.
 
 [Details and sources](../data/resources/stanford/stanford-cs221-autumn-2026.json) · L1 · 2026-12-25 · status maintained
 
-### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012-2013](https://web.stanford.edu/~cpiech/cs221/)
+### [CS221 Artificial Intelligence: Principles and Techniques Summer 2012\-2013](https://web.stanford.edu/~cpiech/cs221/)
 
 Stanford University · course · level unknown · ml, algorithms
 
-Model search decisions with Pacman and study learning through vision and driving exercises.
+Model search decisions with Pacman and study learning through vision and driving exercises\.
 
-**Access** (unknown) Year range follows the instructor page. The solutions link covers the midterm.
+**Access** (unknown) Year range follows the instructor page\. The solutions link covers the midterm\.
 
 [Details and sources](../data/resources/stanford/stanford-cs221-summer-2012-2013.json) · L1 · 2026-12-24 · status archived
 
@@ -186,9 +186,9 @@ Model search decisions with Pacman and study learning through vision and driving
 
 DeepLearning.AI · professional-training · introductory · llms, software
 
-Write prompts in Python to summarize, infer and transform text, then combine them in a chatbot.
+Write prompts in Python to summarize, infer and transform text, then combine them in a chatbot\.
 
-**Access** (unknown) Provider advertises temporary free access and a PRO accomplishment. Check sign-up terms before starting.
+**Access** (unknown) Provider advertises temporary free access and a PRO accomplishment\. Check sign\-up terms before starting\.
 
 [Details and sources](../data/resources/deeplearning-ai/deeplearning-ai-chatgpt-prompt-engineering-for-developers.json) · L1 · 2026-12-24 · status unknown
 
@@ -196,9 +196,9 @@ Write prompts in Python to summarize, infer and transform text, then combine the
 
 Stanford University · course · level unknown · generative-ai, deep-learning
 
-Compare likelihood-based models, variational inference and adversarial approaches to generating data.
+Compare likelihood\-based models, variational inference and adversarial approaches to generating data\.
 
-**Access** (unknown) The syllabus points to Panopto for recordings and separate notes.
+**Access** (unknown) The syllabus points to Panopto for recordings and separate notes\.
 
 [Details and sources](../data/resources/stanford/stanford-cs236-fall-2023.json) · L2 · 2026-12-24 · status unknown
 
@@ -206,9 +206,9 @@ Compare likelihood-based models, variational inference and adversarial approache
 
 Stanford University · course · level unknown · vision, deep-learning
 
-Build an image classifier and study how convolutional layers extract features.
+Build an image classifier and study how convolutional layers extract features\.
 
-**Access** (mixed) The schedule is public. This offering uses Canvas for enrolled students’ recordings.
+**Access** (mixed) The schedule is public\. This offering uses Canvas for enrolled students’ recordings\.
 
 [Details and sources](../data/resources/stanford/stanford-cs231n-spring-2023.json) · L2 · 2026-12-24 · status archived
 
@@ -216,9 +216,9 @@ Build an image classifier and study how convolutional layers extract features.
 
 Stanford University · course · level unknown · vision, deep-learning
 
-Trace gradients through visual networks and compare techniques for training image classifiers.
+Trace gradients through visual networks and compare techniques for training image classifiers\.
 
-**Access** (mixed) The schedule is public. This offering uses Canvas for enrolled students’ recordings.
+**Access** (mixed) The schedule is public\. This offering uses Canvas for enrolled students’ recordings\.
 
 [Details and sources](../data/resources/stanford/stanford-cs231n-spring-2024.json) · L2 · 2026-12-24 · status archived
 
@@ -226,9 +226,9 @@ Trace gradients through visual networks and compare techniques for training imag
 
 Stanford University · course · level unknown · vision, deep-learning
 
-Connect image recognition to localization and segmentation through neural network architectures.
+Connect image recognition to localization and segmentation through neural network architectures\.
 
-**Access** (mixed) The schedule is public. This offering uses Canvas for enrolled students’ recordings.
+**Access** (mixed) The schedule is public\. This offering uses Canvas for enrolled students’ recordings\.
 
 [Details and sources](../data/resources/stanford/stanford-cs231n-spring-2025.json) · L2 · 2026-12-24 · status archived
 
@@ -236,9 +236,9 @@ Connect image recognition to localization and segmentation through neural networ
 
 Stanford University · course · level unknown · vision, deep-learning
 
-Study how visual features support recognition, then design and evaluate a vision project.
+Study how visual features support recognition, then design and evaluate a vision project\.
 
-**Access** (mixed) The schedule is public. This offering uses Canvas for enrolled students’ recordings.
+**Access** (mixed) The schedule is public\. This offering uses Canvas for enrolled students’ recordings\.
 
 [Details and sources](../data/resources/stanford/stanford-cs231n-spring-2026.json) · L2 · 2026-12-24 · status unknown
 
@@ -246,9 +246,9 @@ Study how visual features support recognition, then design and evaluate a vision
 
 Stanford University · course · level unknown · agents, evaluation
 
-Choose tasks for an agent, build a harness around a language model and evaluate its behavior.
+Choose tasks for an agent, build a harness around a language model and evaluate its behavior\.
 
-**Access** (unknown) The linked video was unavailable to a reader. Other recordings are untested. Assignment 1 includes offline tests and live model tests that require an API key and cost money. Check terminal isolation on your platform before running code. Keep credentials out of shared files.
+**Access** (unknown) The linked video was unavailable to a reader\. Other recordings are untested\. Assignment 1 includes offline tests and live model tests that require an API key and cost money\. Check terminal isolation on your platform before running code\. Keep credentials out of shared files\.
 
 [Details and sources](../data/resources/stanford/stanford-cs329z-fall-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -256,19 +256,19 @@ Choose tasks for an agent, build a harness around a language model and evaluate 
 
 NVIDIA · workshop · level unknown · deep-learning, vision, nlp
 
-Train neural networks for vision and language tasks, then adapt a pretrained model using transfer learning.
+Train neural networks for vision and language tasks, then adapt a pretrained model using transfer learning\.
 
-**Access** (paid) NVIDIA DLI lists $500 for public workshops. Enterprise pricing is separate. Check local events for dates and fees.
+**Access** (paid) NVIDIA DLI lists $500 for public workshops\. Enterprise pricing is separate\. Check local events for dates and fees\.
 
 [Details and sources](../data/resources/nvidia/nvidia-fundamentals-of-deep-learning.json) · L1 · 2026-12-24 · status unknown
 
-### [106105152 Introduction to Machine Learning - IITKGP July-September 2026](https://www.nptel.ac.in/courses/106105152)
+### [106105152 Introduction to Machine Learning \- IITKGP July\-September 2026](https://www.nptel.ac.in/courses/106105152)
 
 IIT Kharagpur · mooc · level unknown · ml
 
-An eight-week introduction to machine learning taught by IIT Kharagpur faculty, listed with 45 lessons.
+An eight\-week introduction to machine learning taught by IIT Kharagpur faculty, listed with 45 lessons\.
 
-**Access** (mixed) The July-September 2026 enrollment is closed. The reviewed page described free auditing and a paid certification exam; access to individual lessons and assignments was not rechecked.
+**Access** (mixed) The July\-September 2026 enrollment is closed\. The reviewed page described free auditing and a paid certification exam; access to individual lessons and assignments was not rechecked\.
 
 [Details and sources](../data/resources/iit-kharagpur/iit-kharagpur-introduction-to-machine-learning-jul-sep-2026.json) · L1 · 2026-12-25 · status archived
 
@@ -276,9 +276,9 @@ An eight-week introduction to machine learning taught by IIT Kharagpur faculty, 
 
 Stanford University · course · level unknown · robotics, control
 
-Model the motion and forces of a robotic arm and use those models to design controllers.
+Model the motion and forces of a robotic arm and use those models to design controllers\.
 
-**Access** (unknown) Also ME320. Panopto videos use Canvas, homework uses Gradescope and the reader is listed at the bookstore.
+**Access** (unknown) Also ME320\. Panopto videos use Canvas, homework uses Gradescope and the reader is listed at the bookstore\.
 
 [Details and sources](../data/resources/stanford/stanford-cs223a-winter-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -286,9 +286,9 @@ Model the motion and forces of a robotic arm and use those models to design cont
 
 Hugging Face · pathway · level unknown · llms, nlp
 
-Use Transformers to run pretrained models, fine-tune them on datasets and share the resulting artifacts.
+Use Transformers to run pretrained models, fine\-tune them on datasets and share the resulting artifacts\.
 
-**Access** (free-preview) Free reading. The FAQ and certification exam navigation are inconsistent. Check before planning around a credential.
+**Access** (free-preview) Free reading\. The FAQ and certification exam navigation are inconsistent\. Check before planning around a credential\.
 
 [Details and sources](../data/resources/hugging-face/hugging-face-llm-course.json) · L1 · 2026-12-24 · status unknown
 
@@ -296,9 +296,9 @@ Use Transformers to run pretrained models, fine-tune them on datasets and share 
 
 Stanford University · course · level unknown · llms, efficiency
 
-Profile a transformer and implement a custom kernel for RMS normalization.
+Profile a transformer and implement a custom kernel for RMS normalization\.
 
-**Access** (unknown) The assignment link is the first repository listed. Mutable branches can change between terms.
+**Access** (unknown) The assignment link is the first repository listed\. Mutable branches can change between terms\.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2024.json) · L1 · 2026-12-24 · status archived
 
@@ -306,9 +306,9 @@ Profile a transformer and implement a custom kernel for RMS normalization.
 
 Stanford University · course · level unknown · llms, efficiency
 
-Build a transformer and optimize its attention computation against measured bottlenecks.
+Build a transformer and optimize its attention computation against measured bottlenecks\.
 
-**Access** (unknown) The assignment link is the repository listed by the Spring 2025 course. The same repository is also referenced for a later edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
+**Access** (unknown) The assignment link is the repository listed by the Spring 2025 course\. The same repository is also referenced for a later edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release\.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2025.json) · L1 · 2026-12-24 · status archived
 
@@ -316,9 +316,9 @@ Build a transformer and optimize its attention computation against measured bott
 
 Stanford University · course · level unknown · llms, efficiency
 
-Benchmark transformer layers and study the relationship between compute budgets and scaling.
+Benchmark transformer layers and study the relationship between compute budgets and scaling\.
 
-**Access** (unknown) The assignment link is the repository listed by the Spring 2026 course. The same repository is also referenced for the Spring 2025 edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release.
+**Access** (unknown) The assignment link is the repository listed by the Spring 2026 course\. The same repository is also referenced for the Spring 2025 edition; mutable branches can change between terms, and assignment identity should be checked by commit or dated release\.
 
 [Details and sources](../data/resources/stanford/stanford-cs336-spring-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -326,9 +326,9 @@ Benchmark transformer layers and study the relationship between compute budgets 
 
 Stanford University · course · level unknown · ml, statistics
 
-Follow the sequence from linear regression and classification to learning theory and unsupervised methods.
+Follow the sequence from linear regression and classification to learning theory and unsupervised methods\.
 
-**Access** (unknown) The schedule distinguishes SCPD and other recording links. Playback untested.
+**Access** (unknown) The schedule distinguishes SCPD and other recording links\. Playback untested\.
 
 [Details and sources](../data/resources/stanford/stanford-cs229-autumn-2018.json) · L1 · 2026-12-24 · status archived
 
@@ -336,9 +336,9 @@ Follow the sequence from linear regression and classification to learning theory
 
 Stanford University · course · level unknown · ml, statistics
 
-Compare supervised prediction with unsupervised pattern discovery and decision making under feedback.
+Compare supervised prediction with unsupervised pattern discovery and decision making under feedback\.
 
-**Access** (unknown) The syllabus is a separate spreadsheet. Earlier notes do not establish access to this offering.
+**Access** (unknown) The syllabus is a separate spreadsheet\. Earlier notes do not establish access to this offering\.
 
 [Details and sources](../data/resources/stanford/stanford-cs229-summer-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -346,9 +346,9 @@ Compare supervised prediction with unsupervised pattern discovery and decision m
 
 Google Developers · professional-training · level unknown · ml, statistics
 
-Move from regression to classification and compare approaches to representing numerical and categorical features.
+Move from regression to classification and compare approaches to representing numerical and categorical features\.
 
-**Access** (unknown) Exercises may depend on external runtimes. Account requirements were not tested.
+**Access** (unknown) Exercises may depend on external runtimes\. Account requirements were not tested\.
 
 [Details and sources](../data/resources/google/google-machine-learning-crash-course.json) · L1 · 2026-12-24 · status unknown
 
@@ -356,9 +356,9 @@ Move from regression to classification and compare approaches to representing nu
 
 Stanford University · course · level unknown · ml, graph-theory
 
-Use graph structure to represent nodes and study how message passing supports predictions.
+Use graph structure to represent nodes and study how message passing supports predictions\.
 
-**Access** (mixed) Recordings use Canvas for enrolled students. Public resources may cover earlier terms.
+**Access** (mixed) Recordings use Canvas for enrolled students\. Public resources may cover earlier terms\.
 
 [Details and sources](../data/resources/stanford/stanford-cs224w-fall-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -366,9 +366,9 @@ Use graph structure to represent nodes and study how message passing supports pr
 
 Stanford University · companion · level unknown · ml, graph-theory
 
-Use graph representations and network methods to analyze node, edge and graph-level prediction problems.
+Use graph representations and network methods to analyze node, edge and graph\-level prediction problems\.
 
-**Access** (free-public) The notes are marked as under construction. Their term and current maintenance status are unconfirmed.
+**Access** (free-public) The notes are marked as under construction\. Their term and current maintenance status are unconfirmed\.
 
 [Details and sources](../data/resources/stanford/stanford-cs224w-course-notes.json) · L1 · 2026-12-25 · status unknown
 
@@ -376,9 +376,9 @@ Use graph representations and network methods to analyze node, edge and graph-le
 
 Stanford University · course · level unknown · nlp, deep-learning
 
-Represent words as vectors and build neural models that process sequences and attend to context.
+Represent words as vectors and build neural models that process sequences and attend to context\.
 
-**Access** (mixed) Winter recordings require Canvas login. The linked public playlists cover earlier terms.
+**Access** (mixed) Winter recordings require Canvas login\. The linked public playlists cover earlier terms\.
 
 [Details and sources](../data/resources/stanford/stanford-cs224n-winter-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -386,9 +386,9 @@ Represent words as vectors and build neural models that process sequences and at
 
 Stanford University · companion · level unknown · nlp, deep-learning
 
-Study word representations and neural sequence models for natural-language processing.
+Study word representations and neural sequence models for natural\-language processing\.
 
-**Access** (free-public) The official stanfordnlp repository README and PDF/LaTeX index were inspected. The repository provides notes, not assignments or exams.
+**Access** (free-public) The official stanfordnlp repository README and PDF/LaTeX index were inspected\. The repository provides notes, not assignments or exams\.
 
 [Details and sources](../data/resources/stanford/stanford-cs224n-winter-2017.json) · L1 · 2026-12-25 · status archived
 
@@ -396,9 +396,9 @@ Study word representations and neural sequence models for natural-language proce
 
 fast.ai · project-curriculum · level unknown · deep-learning, vision, nlp
 
-Deploy a model early, then unpack neural networks and apply them to language, images and recommendations.
+Deploy a model early, then unpack neural networks and apply them to language, images and recommendations\.
 
-**Access** (unknown) Free lessons. Account requirements and charges for compute depend on the notebook host.
+**Access** (unknown) Free lessons\. Account requirements and charges for compute depend on the notebook host\.
 
 [Details and sources](../data/resources/fast-ai/fast-ai-practical-deep-learning-for-coders-2022-part-1.json) · L1 · 2026-12-24 · status unknown
 
@@ -406,9 +406,9 @@ Deploy a model early, then unpack neural networks and apply them to language, im
 
 Stanford University · course · level unknown · reinforcement-learning
 
-Compare how agents estimate long-term rewards and improve policies through interaction.
+Compare how agents estimate long\-term rewards and improve policies through interaction\.
 
-**Access** (unknown) The historical video link failed DNS resolution in both browser and automated checks. The course schedule is available separately. An official replacement matching the Winter 2018 lectures is unconfirmed.
+**Access** (unknown) The historical video link failed DNS resolution in both browser and automated checks\. The course schedule is available separately\. An official replacement matching the Winter 2018 lectures is unconfirmed\.
 
 [Details and sources](../data/resources/stanford/stanford-cs234-winter-2018.json) · L2 · 2026-12-24 · status archived
 
@@ -416,19 +416,19 @@ Compare how agents estimate long-term rewards and improve policies through inter
 
 Stanford University · course · introductory · agents, evaluation
 
-Practice prompting, managing sources and evaluating when to delegate actions to an AI tool.
+Practice prompting, managing sources and evaluating when to delegate actions to an AI tool\.
 
-**Access** (free-preview) Lecture one and assignment one opened without login. Submission, video playback and grading were not tested.
+**Access** (free-preview) Lecture one and assignment one opened without login\. Submission, video playback and grading were not tested\.
 
 [Details and sources](../data/resources/stanford/stanford-cs193t-autumn-2026.json) · L2 · 2026-12-24 · status unknown
 
-### [CME295 Transformers & Large Language Models Autumn 2026](https://cme295.stanford.edu/)
+### [CME295 Transformers &amp; Large Language Models Autumn 2026](https://cme295.stanford.edu/)
 
 Stanford University · course · level unknown · llms, nlp, agents, evaluation
 
-Study transformers and language models, then explore tool calling, context management and agent evaluation in lectures 6 and 7.
+Study transformers and language models, then explore tool calling, context management and agent evaluation in lectures 6 and 7\.
 
-**Access** (unknown) Select 2026 on the syllabus. No homework. Two exams are described. Check recording dates against the selected year.
+**Access** (unknown) Select 2026 on the syllabus\. No homework\. Two exams are described\. Check recording dates against the selected year\.
 
 [Details and sources](../data/resources/stanford/stanford-cme295-autumn-2026.json) · L2 · 2026-12-24 · status unknown
 
@@ -438,9 +438,9 @@ Study transformers and language models, then explore tool calling, context manag
 
 Stanford University · course · level unknown · optimization, electrical
 
-Recognize convex problem structure and formulate optimization models that can be solved numerically.
+Recognize convex problem structure and formulate optimization models that can be solved numerically\.
 
-**Access** (unknown) Preview only. The page announces January 2027 and is under construction. Also CME364A.
+**Access** (unknown) Preview only\. The page announces January 2027 and is under construction\. Also CME364A\.
 
 [Details and sources](../data/resources/stanford/stanford-ee364a-winter-2027.json) · L1 · 2026-12-24 · status announced
 
@@ -448,9 +448,9 @@ Recognize convex problem structure and formulate optimization models that can be
 
 Stanford University · course · level unknown · optimization, electrical
 
-Compare subgradient, cutting-plane and ellipsoid methods for problems beyond smooth optimization.
+Compare subgradient, cutting\-plane and ellipsoid methods for problems beyond smooth optimization\.
 
-**Access** (unknown) Also CME364B. Lecture index reviewed, homework submission untested.
+**Access** (unknown) Also CME364B\. Lecture index reviewed, homework submission untested\.
 
 [Details and sources](../data/resources/stanford/stanford-ee364b-spring-2026.json) · L2 · 2026-12-24 · status unknown
 
@@ -458,9 +458,9 @@ Compare subgradient, cutting-plane and ellipsoid methods for problems beyond smo
 
 University of California, Berkeley · course · level unknown · statistics, programming
 
-Use Python tables and visualizations to explore data, then reason about uncertainty using simulation.
+Use Python tables and visualizations to explore data, then reason about uncertainty using simulation\.
 
-**Access** (unknown) Archived reference. Check dependencies before running labs. Recordings and submission tools may require course accounts.
+**Access** (unknown) Archived reference\. Check dependencies before running labs\. Recordings and submission tools may require course accounts\.
 
 [Details and sources](../data/resources/berkeley/berkeley-data-8-fall-2024.json) · L1 · 2026-12-24 · status archived
 
@@ -468,9 +468,9 @@ Use Python tables and visualizations to explore data, then reason about uncertai
 
 Stanford University · outline · introductory · linear-algebra, calculus
 
-Compare expected topics across introductory math courses, including how Math 51 connects vectors, planes and subspaces.
+Compare expected topics across introductory math courses, including how Math 51 connects vectors, planes and subspaces\.
 
-**Access** (unknown) Placement and review outline without an assessed sequence.
+**Access** (unknown) Placement and review outline without an assessed sequence\.
 
 [Details and sources](../data/resources/stanford/stanford-introductory-course-topic-lists.json) · L1 · 2026-12-24 · status unknown
 
@@ -478,9 +478,9 @@ Compare expected topics across introductory math courses, including how Math 51 
 
 Stanford University · course · advanced · linear-algebra, electrical
 
-Apply singular value decomposition to engineering problems and find minimum-norm solutions.
+Apply singular value decomposition to engineering problems and find minimum\-norm solutions\.
 
-**Access** (unknown) Earlier versions covered dynamical systems. The material changed after the course split.
+**Access** (unknown) Earlier versions covered dynamical systems\. The material changed after the course split\.
 
 [Details and sources](../data/resources/stanford/stanford-ee263-summer-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -488,31 +488,31 @@ Apply singular value decomposition to engineering problems and find minimum-norm
 
 Stanford University · course · level unknown · probability, statistics
 
-Connect counting and conditional probability to Bayesian reasoning and data analysis.
+Connect counting and conditional probability to Bayesian reasoning and data analysis\.
 
-**Access** (mixed) The course schedule is public. Recordings use Canvas. Opening Problem Set 1 prompted the reader for single sign-on before they could read the questions.
+**Access** (mixed) The course schedule is public\. Recordings use Canvas\. Opening Problem Set 1 prompted the reader for single sign\-on before they could read the questions\.
 
 [Details and sources](../data/resources/stanford/stanford-cs109-autumn-2026.json) · L1 · 2026-12-24 · status unknown
 
-### [18.01 Single Variable Calculus Fall 2006](https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/)
+### [18\.01 Single Variable Calculus Fall 2006](https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/)
 
 Massachusetts Institute of Technology · course · undergraduate · calculus
 
-Use derivatives to investigate change, then integrate functions and study infinite series.
+Use derivatives to investigate change, then integrate functions and study infinite series\.
 
-**Access** (free-preview) The syllabus, notes index and problem instructions opened without login. Only some exercises have solutions. Some require an external text.
+**Access** (free-preview) The syllabus, notes index and problem instructions opened without login\. Only some exercises have solutions\. Some require an external text\.
 
 [Details and sources](../data/resources/mit/mit-18-01-fall-2006.json) · L2 · 2026-12-24 · status archived
 
 ## Engineering
 
-### [Engineering Mechanics Jul-Oct 2026](https://nptel.ac.in/courses/112106286)
+### [Engineering Mechanics Jul\-Oct 2026](https://nptel.ac.in/courses/112106286)
 
 IIT Madras · mooc · undergraduate · mechanical, physics
 
-Draw force systems and analyze the equilibrium of rigid bodies before working with trusses.
+Draw force systems and analyze the equilibrium of rigid bodies before working with trusses\.
 
-**Access** (mixed) NPTEL lists free auditing. Enrollment for this run is closed and assignment submission requires enrollment.
+**Access** (mixed) NPTEL lists free auditing\. Enrollment for this run is closed and assignment submission requires enrollment\.
 
 [Details and sources](../data/resources/iit-madras/iit-madras-engineering-mechanics-jul-oct-2026.json) · L1 · 2026-12-24 · status unknown
 
@@ -520,9 +520,9 @@ Draw force systems and analyze the equilibrium of rigid bodies before working wi
 
 Delft University of Technology · course · graduate · civil, environment
 
-Trace water through conventional treatment stages and distinguish the physical, chemical and biological processes.
+Trace water through conventional treatment stages and distinguish the physical, chemical and biological processes\.
 
-**Access** (unknown) The OCW site announces a platform transition. Recheck downloads after migration.
+**Access** (unknown) The OCW site announces a platform transition\. Recheck downloads after migration\.
 
 [Details and sources](../data/resources/delft/delft-introduction-to-drinking-water-treatment.json) · L1 · 2026-12-24 · status unknown
 
@@ -530,9 +530,9 @@ Trace water through conventional treatment stages and distinguish the physical, 
 
 Intel developer · workshop · level unknown · computer-engineering, programming
 
-Study SystemVerilog with Intel's workshop slide decks, lab manuals and downloadable lab archives.
+Study SystemVerilog with Intel's workshop slide decks, lab manuals and downloadable lab archives\.
 
-**Access** (free-public) The workshop files are publicly available. Intel marked the DevCloud repository discontinued and no longer maintained. Using external DevCloud resources or compatible FPGA tools may have separate requirements that were not checked.
+**Access** (free-public) The workshop files are publicly available\. Intel marked the DevCloud repository discontinued and no longer maintained\. Using external DevCloud resources or compatible FPGA tools may have separate requirements that were not checked\.
 
 [Details and sources](../data/resources/intel-developer/intel-developer-systemverilog-workshop.json) · L1 · 2026-12-25 · status discontinued
 
@@ -542,9 +542,9 @@ Study SystemVerilog with Intel's workshop slide decks, lab manuals and downloada
 
 Stanford University · lecture · level unknown · physics
 
-Start studying quantum mechanics with Leonard Susskind’s opening Continuing Studies lecture.
+Start studying quantum mechanics with Leonard Susskind’s opening Continuing Studies lecture\.
 
-**Access** (unknown) Single recording. Playback and availability of the rest of the sequence were not tested.
+**Access** (unknown) Single recording\. Playback and availability of the rest of the sequence were not tested\.
 
 [Details and sources](../data/resources/stanford/stanford-lecture-1-the-theoretical-minimum-january-2012.json) · L1 · 2026-12-24 · status unknown
 
@@ -552,9 +552,9 @@ Start studying quantum mechanics with Leonard Susskind’s opening Continuing St
 
 NASA · tutorial · level unknown · earth-science, environment
 
-Navigate a visualization of Earth observations and inspect satellite missions in three dimensions.
+Navigate a visualization of Earth observations and inspect satellite missions in three dimensions\.
 
-**Access** (unknown) NASA/JPL-Caltech demonstration. The interface may have changed since recording.
+**Access** (unknown) NASA/JPL\-Caltech demonstration\. The interface may have changed since recording\.
 
 [Details and sources](../data/resources/nasa/nasa-tutorial-nasa-s-eyes-on-the-earth-march-2023.json) · L1 · 2026-12-24 · status unknown
 
@@ -564,9 +564,9 @@ Navigate a visualization of Earth observations and inspect satellite missions in
 
 Stanford University · course · level unknown · economics, environment, public-policy
 
-Estimate the social cost of carbon using data and economic models, then consider how policy can reduce pollution.
+Estimate the social cost of carbon using data and economic models, then consider how policy can reduce pollution\.
 
-**Access** (unknown) The instructor links external documents. File permissions were not checked.
+**Access** (unknown) The instructor links external documents\. File permissions were not checked\.
 
 [Details and sources](../data/resources/stanford/stanford-environmental-economics-models-data-and-policy-design.json) · L1 · 2026-12-24 · status unknown
 
@@ -574,19 +574,19 @@ Estimate the social cost of carbon using data and economic models, then consider
 
 OpenStax, Rice University · open-textbook · level unknown · economics
 
-Study market decisions at the household and firm level before moving to growth, employment and macroeconomic policy.
+Study market decisions at the household and firm level before moving to growth, employment and macroeconomic policy\.
 
-**Access** (unknown) Start from the preface and table of contents. Check credits for exceptions.
+**Access** (unknown) Start from the preface and table of contents\. Check credits for exceptions\.
 
 [Details and sources](../data/resources/openstax/openstax-principles-of-economics-3e-third-edition.json) · L1 · 2026-12-24 · status unknown
 
-### [14.01SC Principles of Microeconomics Fall 2011](https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/)
+### [14\.01SC Principles of Microeconomics Fall 2011](https://www.ocw.mit.edu/courses/14-01sc-principles-of-microeconomics-fall-2011/)
 
 Massachusetts Institute of Technology · course · undergraduate · economics
 
-Use supply and demand to analyze pricing, market power and the effects of public interventions.
+Use supply and demand to analyze pricing, market power and the effects of public interventions\.
 
-**Access** (unknown) OCW edition. Consult unit pages for exercises and readings.
+**Access** (unknown) OCW edition\. Consult unit pages for exercises and readings\.
 
 [Details and sources](../data/resources/mit/mit-14-01sc-fall-2011.json) · L1 · 2026-12-24 · status archived
 
@@ -596,9 +596,9 @@ Use supply and demand to analyze pricing, market power and the effects of public
 
 University of British Columbia · tutorial · level unknown · education, design
 
-A guide collection for planning and creating instructional audio, video and screencasts.
+A guide collection for planning and creating instructional audio, video and screencasts\.
 
-**Access** (free-public) The Centre for Teaching, Learning and Technology presents this collection as a guide for media production. Individual toolkit pages have not been reviewed; UBC notes that CC BY-SA 4.0 applies except where otherwise stated.
+**Access** (free-public) The Centre for Teaching, Learning and Technology presents this collection as a guide for media production\. Individual toolkit pages have not been reviewed; UBC notes that CC BY\-SA 4\.0 applies except where otherwise stated\.
 
 [Details and sources](../data/resources/university-of-british-columbia/university-of-british-columbia-diy-media.json) · L1 · 2026-12-25 · status unknown
 
@@ -606,18 +606,18 @@ A guide collection for planning and creating instructional audio, video and scre
 
 The Open University · course · introductory · psychology
 
-Compare psychological explanations for how people think, feel and behave.
+Compare psychological explanations for how people think, feel and behave\.
 
-**Access** (free-public) The free course includes downloadable materials. Sign in to enrol, track progress and earn a free statement of participation. A reader confirmed access despite an automated 403 response.
+**Access** (free-public) The free course includes downloadable materials\. Sign in to enrol, track progress and earn a free statement of participation\. A reader confirmed access despite an automated 403 response\.
 
 [Details and sources](../data/resources/open-university/open-university-starting-with-psychology.json) · L1 · 2026-12-24 · status unknown
 
-### [HIST 119 The Civil War and Reconstruction Era, 1845-1877 Spring 2008](https://oyc.yale.edu/history/hist-119)
+### [HIST 119 The Civil War and Reconstruction Era, 1845\-1877 Spring 2008](https://oyc.yale.edu/history/hist-119)
 
 Yale University · lecture-series · level unknown · history, politics
 
-Examine slavery, secession and wartime emancipation, then trace debates over citizenship during Reconstruction.
+Examine slavery, secession and wartime emancipation, then trace debates over citizenship during Reconstruction\.
 
-**Access** (unknown) Recordings date from 2008. Check each lecture’s credits for exceptions.
+**Access** (unknown) Recordings date from 2008\. Check each lecture’s credits for exceptions\.
 
 [Details and sources](../data/resources/yale/yale-hist-119-spring-2008.json) · L1 · 2026-12-24 · status archived
