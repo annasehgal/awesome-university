@@ -36,3 +36,7 @@ bundle install
 Open [the local preview](http://127.0.0.1:8000/). Omit `--local` for the GitHub Pages path.
 
 To publish, select GitHub Actions under Settings → Pages and set the repository variable `PUBLISH_DIRECTORY` to `true`. Run the Directory site workflow on main. Future pushes to main rebuild and publish the site automatically.
+
+## Build a private study library
+
+Want a place to keep your own reading list and practice questions? [Build a private study page](examples/private-study/README.md) on a subdomain with Cloudflare Workers and Access. The walkthrough uses a sample reading and leaves the public directory alone.
