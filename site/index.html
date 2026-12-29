@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome University | Courses and books</title>
+<style>
+* {box-sizing:border-box}
+body {margin:auto; width:min(1080px,90%); color:#172743; font:16px/1.5 system-ui,sans-serif}
+a {color:#224ac4; text-underline-offset:4px}
+nav,header,form:not([hidden]) {display:flex; align-items:center; gap:20px}
+nav {padding:22px 0; border-bottom:1px solid #ccd6e4; font-size:15px}
+nav strong {margin-right:auto; font: bold 22px Georgia,serif}
+nav a,h2 a {text-decoration:none}
+a:hover {text-decoration:underline}
+header {justify-content:space-between; padding:44px 0}
+h1 {font:normal clamp(40px,5vw,68px)/1.05 Georgia,serif; letter-spacing:-.045em; margin:0 0 14px}
+p {margin:6px 0; max-width:70ch}
+header p {color:#455874; font-size:18px}
+svg {width:21%; flex:none}
+form {background:#eaf0ff; padding:14px; gap:10px; border-radius:12px}
+input,select,button {font:inherit; background:white; color:inherit; border:1px solid #b4c2da; padding:12px; border-radius:6px; min-width:0}
+input {flex:2}
+select {flex:1}
+button {cursor:pointer; background:#224ac4; color:white; border-color:transparent}
+output {display:block; margin:26px 0 10px; font-weight:600}
+article,footer {border-top:1px solid #ccd6e4; padding:24px 0}
+article {position:relative; padding-left:28%}
+article div {position:absolute; left:0; width:24%; font-weight:600; padding-top:4px}
+h2 {font: bold 26px/1.2 Georgia,serif; margin:0}
+h2 a:after {content:" ↗"; font:18px system-ui}
+small,.access {color:#455874; font-size:14px}
+small {display:block; margin-top:12px}
+footer {margin:30px 0}
+@media(max-width:760px){
+ nav {flex-wrap:wrap; gap:10px 18px}
+ nav strong {width:100%}
+ svg {display:none}
+ header {padding:30px 0}
+ form:not([hidden]) {display:grid; grid-template-columns:1fr 1fr}
+ input,button {grid-column:1/-1}
+ article {padding-left:0}
+ article div {position:static; width:auto; font-size:14px; margin-bottom:8px}
+}
+</style>
+<nav><strong>Awesome University</strong>
+<a href="#about">About</a>
+<a href="https://github.com/annasehgal/awesome-university/blob/main/CONTRIBUTING.md">Contribute</a>
+<a href="https://github.com/annasehgal/awesome-university">GitHub ↗</a></nav>
+<header>
+<div><h1>What will you study?</h1>
+<p>Explore courses, textbooks and tutorials for independent study.</p></div>
+<svg viewBox="0 0 240 145" aria-hidden="true" fill="#fff" stroke="#224ac4" stroke-width="3" stroke-linejoin="round">
+<g transform="rotate(-7 120 90)">
+<path id="book" d="M210 100H40a14 14 0 0 0 0 28h170q-8-14 0-28Z"/>
+<path d="M59 110h145M59 117h145M40 100h18v28H40a14 14 0 0 1 0-28" fill="#224ac4"/>
+</g>
+<g transform="translate(238 -42) scale(-1 1) rotate(-4 120 114)">
+<use href="#book"/><path d="M45 109h158M45 117h158"/>
+<path d="M139 113h17v32l-9-7-8 7Z" fill="#ffcf46"/>
+</g>
+<path d="M120 55Q80 25 16 34L29 9q48-9 91 35 36-41 90-35l14 25q-61-9-104 21Z" fill="#eaf0ff"/>
+<path d="M120 55V44M16 34q70-3 104 21 33-20 104-21" fill="none"/>
+</svg>
+</header>
+<main>
+<form hidden>
+<input type="search" aria-label="Search resources" placeholder="Search titles, topics or course codes">
+<select aria-label="Subject"><option value="">All subjects</option></select>
+<select aria-label="Provider"><option value="">All providers</option></select>
+<button type="reset">Reset</button>
+</form>
+<output aria-live="polite"></output>
+<!-- resources -->
+</main>
+<footer id="about">
+<h2>Why Awesome University?</h2>
+<p>Finding a syllabus is easy. Figuring out which lessons and exercises you can use on your own takes more digging. This open-source directory brings the original materials and their access requirements together.</p>
+<p>Entries marked “Human review pending” are leads. Check the provider’s page for current access. <a href="https://github.com/annasehgal/awesome-university/blob/main/docs/VERIFICATION.md">How reviews work</a></p>
+</footer>
+<script>
+const form = document.querySelector('form')
+const [search, subject, provider] = form.elements
+const entries = Array.from(document.querySelectorAll('article'), node => ({
+  node, topics: node.dataset.topics.split('|'), provider: node.dataset.provider,
+  text: [node.textContent, node.dataset.provider, node.dataset.topics].join(' ').toLowerCase()
+}))
+function options(select, values) {
+  for (const value of [...new Set(values)].sort()) select.add(new Option(value, value))
+}
+options(subject, entries.flatMap(entry => entry.topics))
+options(provider, entries.map(entry => entry.provider))
+function filter() {
+  const words = search.value.trim().toLowerCase().split(/\s+/)
+  let count = 0
+  for (const entry of entries) {
+    entry.node.hidden = (provider.value && provider.value !== entry.provider) ||
+      (subject.value && !entry.topics.includes(subject.value)) ||
+      !words.every(word => entry.text.includes(word))
+    if (!entry.node.hidden) count++
+  }
+  document.querySelector('output').value = count
+    ? count + (count === 1 ? ' resource' : ' resources')
+    : 'No matches. Try another term or reset the filters.'
+}
+form.hidden = false
+form.oninput = filter
+form.onreset = () => requestAnimationFrame(filter)
+filter()
+</script>
+</html>

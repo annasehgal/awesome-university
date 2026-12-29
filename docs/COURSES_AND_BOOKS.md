@@ -2,7 +2,7 @@
 
 [Catalog](CATALOG.md) · [International courses](OPEN_COURSES.md) · [Review policy](VERIFICATION.md)
 
-**Discovery guide · 25 December 2026.** An AI assistant checked these links against provider pages. Human review is pending. The exercises below are suggestions from this directory. Individual files, grading and certificates have not been tested.
+**Discovery guide · 28 December 2026.** An AI assistant checked these links against provider pages. Human review is pending. The exercises below are suggestions from this directory. Individual files, grading and certificates have not been tested.
 
 Choose **OpenStax** for a textbook with a table of contents, **MIT** for archived course materials, **Yale** for recorded lecture sequences or **Harvard** for CS50 coursework. Some readings require a book. Harvard may require an account to submit work. Check dates before using old software.
 
@@ -29,6 +29,7 @@ Choose **OpenStax** for a textbook with a table of contents, **MIT** for archive
 | [CS50’s Web Programming with Python and JavaScript](https://cs50.harvard.edu/web/) | Harvard | After introductory programming, follow a form submission from the browser to the database. |
 | [CS50’s Introduction to Programming with R](https://cs50.harvard.edu/r/) | Harvard | Summarize a dataset and show its distribution in a plot. |
 | [CS50’s Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/ai/) | Harvard | Compare search strategies on a small puzzle after learning Python. |
+| [AI Inference Infrastructure](https://web.stanford.edu/class/cs349d/) | Stanford CS349D · Spring 2026 | Sketch how two GPUs would serve a language model using data parallelism and tensor parallelism. Which approach can fit a model too large for one GPU? |
 | [Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/) | MIT 6.006 · Fall 2011 | Explain how changing a data structure alters the cost of a lookup. |
 | [CS50’s Introduction to Cybersecurity](https://cs50.harvard.edu/cybersecurity/) | Harvard | Identify the accounts and data you would prioritize in a personal security plan. |
 | [Computer Systems Security](https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/) | MIT 6.858 · Fall 2014 | Read the design discussions about isolation and least privilege. Lab environments are historical. |
