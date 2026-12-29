@@ -1,0 +1,4 @@
+<script>
+document.documentElement.dataset.mode = localStorage.getItem('au-mode') ||
+  (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+</script>

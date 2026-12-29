@@ -1,80 +1,4 @@
-<!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Awesome University | Courses and books</title>
-<style>
-:root {--pine:#0a3932; --paper:#f8f7ef; --gold:#f4cf79; --rule:#d7d9ce}
-* {box-sizing:border-box}
-body {margin:0; background:var(--paper); color:var(--pine); font:16px/1.55 "Avenir Next",system-ui,sans-serif}
-nav,header,main,footer {width:min(1180px,91%); margin:auto}
-.mast {background:var(--pine); color:var(--paper)}
-nav,nav strong,header,form:not([hidden]) {display:flex; align-items:center}
-nav {gap:32px; padding:19px 0; border-bottom:1px solid #ffffff38; font-size:15px}
-nav strong {margin-right:auto; font:bold 24px Georgia,serif; gap:12px; letter-spacing:-.7px}
-a {color:inherit; text-underline-offset:4px}
-nav a,h2 a {text-decoration:none}
-a:hover {text-decoration:underline}
-nav a:hover {color:var(--gold)}
-header {position:relative; min-height:330px; padding:52px 0 94px}
-header div {position:relative; z-index:1; width:57%}
-h1,h2 {font:normal 29px/1.12 Georgia,serif; letter-spacing:-.035em; margin:0}
-h1 {font-size:clamp(48px,5.25vw,75px)}
-p {margin:10px 0; max-width:70ch}
-header p {font-size:19px; max-width:440px; color:#dae6d9; margin:18px 0 0}
-.campus {position:absolute; width:49%; bottom:34px; right:0}
-form {position:relative; margin-top:-40px; padding:13px; gap:12px; background:white; box-shadow:0 6px 20px #0a393214; border:1px solid var(--rule); border-radius:10px}
-input,select,button {font:inherit; background:white; color:inherit; border:0; padding:13px; min-width:0}
-input {flex:2; padding-left:0}
-form svg {margin-left:10px}
-select {flex:1; border-left:1px solid var(--rule)}
-button {cursor:pointer; color:white; background:var(--pine); padding-inline:25px; border-radius:6px}
-button:hover {background:#216250}
-output {display:block; margin:36px 0 18px; font:26px Georgia,serif}
-.shelves {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px}
-article {--ink:#266453; background:#fffefa; border:1px solid var(--rule); border-left:5px solid var(--ink); padding:23px 24px; border-radius:3px 8px 8px 3px; overflow-wrap:anywhere}
-article[data-topics*="Artificial intelligence"] {--ink:#884727}
-article[data-topics*="Computing"] {--ink:#345882}
-article[data-topics*="Business"],article[data-topics*="Humanities"] {--ink:#754467}
-article div,article span {font-size:14px; font-weight:600; color:var(--ink)}
-article span {display:block; font-weight:400; margin-bottom:15px}
-article h2 {margin:6px 0 14px; font-size:27px}
-h2 a:after {content:" ↗"; font:17px system-ui; color:var(--ink)}
-article p {color:#344741}
-small,.access {color:#52635b; font-size:14px}
-small {display:block; margin-top:18px; padding-top:13px; border-top:1px solid var(--rule)}
-footer {margin:44px auto; border-top:2px solid var(--pine); padding:30px 0}
-@media(max-width:960px){
- .shelves {grid-template-columns:repeat(2,minmax(0,1fr))}
- nav {gap:18px}
- header p {font-size:17px; max-width:340px}
-}
-@media(max-width:720px){
- nav {flex-wrap:wrap; gap:12px 24px; justify-content:center; padding:15px 0}
- nav strong {width:100%; justify-content:center}
- header {display:block; padding:28px 0 0; text-align:center; min-height:0}
- header div {width:100%}
- h1 {font-size:clamp(34px,8.8vw,48px)}
- header p {margin:12px auto; font-size:16px}
- .campus {display:block; position:static; width:min(92%,360px); margin:-6px auto 0}
- form:not([hidden]) {display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:-10px; padding:9px}
- form svg {display:none}
- input {grid-column:1/-1; padding:10px; border-bottom:1px solid var(--rule)}
- select {padding:9px 3px; border:0; font-size:15px}
- button {grid-column:1/-1; padding:8px}
- .shelves {grid-template-columns:1fr}
- output {margin:24px 0 14px}
-}
-</style>
-<div class="mast">
-<nav><strong><svg width="36" height="41" viewBox="0 0 36 41" aria-hidden="true" fill="none" stroke="#f4cf79" stroke-width="1.6">
-<path d="M2 3Q18 0 34 3V19Q34 32 18 39Q2 32 2 19Z"/>
-<path d="M8 13Q13 12 18 15Q23 12 28 13V25Q23 24 18 27Q13 24 8 25ZM18 15V27M18 5V11M15 8H21"/>
-</svg>Awesome University</strong>
-<a href="#about">About</a>
-<a href="https://github.com/annasehgal/awesome-university/blob/main/CONTRIBUTING.md">Contribute</a>
-<a href="https://github.com/annasehgal/awesome-university">GitHub ↗</a></nav>
-<header>
+<header class="hero">
 <div><h1>What will you study?</h1>
 <p>Explore courses, textbooks and tutorials for independent study.</p></div>
 <svg class="campus" viewBox="0 0 600 290" aria-hidden="true" fill="#0a3932" stroke="#afc6ac" stroke-linejoin="round" stroke-width="1.5">
@@ -102,11 +26,8 @@ footer {margin:44px auto; border-top:2px solid var(--pine); padding:30px 0}
 <path d="M8 270H596M35 277H232M351 277H558"/>
 </svg>
 </header>
-</div>
-<main>
-<form hidden>
-<svg width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
-<input type="search" aria-label="Search resources" placeholder="Search titles, topics or course codes">
+<form id="filters" hidden>
+<input type="search" aria-label="Search resources" placeholder="Filter this list by title, topic or course code">
 <select aria-label="Subject"><option value="">All subjects</option></select>
 <select aria-label="Provider"><option value="">All providers</option></select>
 <button type="reset">Reset</button>
@@ -115,40 +36,4 @@ footer {margin:44px auto; border-top:2px solid var(--pine); padding:30px 0}
 <div class="shelves">
 <!-- resources -->
 </div>
-</main>
-<footer id="about">
-<h2>Why Awesome University?</h2>
-<p>Finding a syllabus is easy. Figuring out which lessons and exercises you can use on your own takes more digging. This open-source directory brings the original materials and their access requirements together.</p>
-<p>Entries marked “Human review pending” are leads. Check the provider’s page for current access. <a href="https://github.com/annasehgal/awesome-university/blob/main/docs/VERIFICATION.md">How reviews work</a></p>
-</footer>
-<script>
-const form = document.querySelector('form')
-const [search, subject, provider] = form.elements
-const entries = Array.from(document.querySelectorAll('article'), node => ({
-  node, topics: node.dataset.topics.split('|'), provider: node.dataset.provider,
-  text: [node.textContent, node.dataset.provider, node.dataset.topics].join(' ').toLowerCase()
-}))
-function options(select, values) {
-  for (const value of [...new Set(values)].sort()) select.add(new Option(value, value))
-}
-options(subject, entries.flatMap(entry => entry.topics))
-options(provider, entries.map(entry => entry.provider))
-function filter() {
-  const words = search.value.trim().toLowerCase().split(/\s+/)
-  let count = 0
-  for (const entry of entries) {
-    entry.node.hidden = (provider.value && provider.value !== entry.provider) ||
-      (subject.value && !entry.topics.includes(subject.value)) ||
-      !words.every(word => entry.text.includes(word))
-    if (!entry.node.hidden) count++
-  }
-  document.querySelector('output').value = count
-    ? count + (count === 1 ? ' resource' : ' resources')
-    : 'No matches. Try another term or reset the filters.'
-}
-form.hidden = false
-form.oninput = filter
-form.onreset = () => requestAnimationFrame(filter)
-filter()
-</script>
-</html>
+<script src="assets/filters.js"></script>

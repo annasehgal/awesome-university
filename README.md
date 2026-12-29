@@ -22,6 +22,17 @@ The [CC0 dedication](LICENSE) covers original descriptions and curated metadata 
 
 ## Preview the directory
 
-Run `.venv/bin/python scripts/build_site.py` and open `_site/index.html` locally. The page combines catalog records with both discovery guides. Edit those sources and rebuild to refresh the directory.
+The directory uses Jekyll and [Just the Docs](https://github.com/just-the-docs/just-the-docs). Each build generates resource pages, navigation and search from the catalog and both discovery guides. Edit the underlying sources and rebuild to refresh the site.
+
+With Ruby 4.0, Bundler and the project's Python environment installed, run these commands from the repository root.
+
+```sh
+bundle config set --local path vendor/bundle
+bundle install
+.venv/bin/python scripts/build_site.py --local
+.venv/bin/python -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+Open [the local preview](http://127.0.0.1:8000/). Omit `--local` for the GitHub Pages path.
 
 To publish, select GitHub Actions under Settings → Pages and set the repository variable `PUBLISH_DIRECTORY` to `true`. Run the Directory site workflow on main. Future pushes to main rebuild and publish the site automatically.
