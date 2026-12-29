@@ -4,117 +4,73 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome University | Courses and books</title>
 <style>
-:root {--pine:#0a3932; --paper:#f8f7ef; --gold:#f4cf79; --rule:#d7d9ce}
 * {box-sizing:border-box}
-body {margin:0; background:var(--paper); color:var(--pine); font:16px/1.55 "Avenir Next",system-ui,sans-serif}
-nav,header,main,footer {width:min(1180px,91%); margin:auto}
-.mast {background:var(--pine); color:var(--paper)}
-nav,nav strong,header,form:not([hidden]) {display:flex; align-items:center}
-nav {gap:32px; padding:19px 0; border-bottom:1px solid #ffffff38; font-size:15px}
-nav strong {margin-right:auto; font:bold 24px Georgia,serif; gap:12px; letter-spacing:-.7px}
-a {color:inherit; text-underline-offset:4px}
+body {margin:auto; width:min(1080px,90%); color:#172743; font:16px/1.5 system-ui,sans-serif}
+a {color:#224ac4; text-underline-offset:4px}
+nav,header,form:not([hidden]) {display:flex; align-items:center; gap:20px}
+nav {padding:22px 0; border-bottom:1px solid #ccd6e4; font-size:15px}
+nav strong {margin-right:auto; font: bold 22px Georgia,serif}
 nav a,h2 a {text-decoration:none}
 a:hover {text-decoration:underline}
-nav a:hover {color:var(--gold)}
-header {position:relative; min-height:330px; padding:52px 0 94px}
-header div {position:relative; z-index:1; width:57%}
-h1,h2 {font:normal 29px/1.12 Georgia,serif; letter-spacing:-.035em; margin:0}
-h1 {font-size:clamp(48px,5.25vw,75px)}
-p {margin:10px 0; max-width:70ch}
-header p {font-size:19px; max-width:440px; color:#dae6d9; margin:18px 0 0}
-.campus {position:absolute; width:49%; bottom:34px; right:0}
-form {position:relative; margin-top:-40px; padding:13px; gap:12px; background:white; box-shadow:0 6px 20px #0a393214; border:1px solid var(--rule); border-radius:10px}
-input,select,button {font:inherit; background:white; color:inherit; border:0; padding:13px; min-width:0}
-input {flex:2; padding-left:0}
-form svg {margin-left:10px}
-select {flex:1; border-left:1px solid var(--rule)}
-button {cursor:pointer; color:white; background:var(--pine); padding-inline:25px; border-radius:6px}
-button:hover {background:#216250}
-output {display:block; margin:36px 0 18px; font:26px Georgia,serif}
-.shelves {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px}
-article {--ink:#266453; background:#fffefa; border:1px solid var(--rule); border-left:5px solid var(--ink); padding:23px 24px; border-radius:3px 8px 8px 3px; overflow-wrap:anywhere}
-article[data-topics*="Artificial intelligence"] {--ink:#884727}
-article[data-topics*="Computing"] {--ink:#345882}
-article[data-topics*="Business"],article[data-topics*="Humanities"] {--ink:#754467}
-article div,article span {font-size:14px; font-weight:600; color:var(--ink)}
-article span {display:block; font-weight:400; margin-bottom:15px}
-article h2 {margin:6px 0 14px; font-size:27px}
-h2 a:after {content:" ↗"; font:17px system-ui; color:var(--ink)}
-article p {color:#344741}
-small,.access {color:#52635b; font-size:14px}
-small {display:block; margin-top:18px; padding-top:13px; border-top:1px solid var(--rule)}
-footer {margin:44px auto; border-top:2px solid var(--pine); padding:30px 0}
-@media(max-width:960px){
- .shelves {grid-template-columns:repeat(2,minmax(0,1fr))}
- nav {gap:18px}
- header p {font-size:17px; max-width:340px}
-}
-@media(max-width:720px){
- nav {flex-wrap:wrap; gap:12px 24px; justify-content:center; padding:15px 0}
- nav strong {width:100%; justify-content:center}
- header {display:block; padding:28px 0 0; text-align:center; min-height:0}
- header div {width:100%}
- h1 {font-size:clamp(34px,8.8vw,48px)}
- header p {margin:12px auto; font-size:16px}
- .campus {display:block; position:static; width:min(92%,360px); margin:-6px auto 0}
- form:not([hidden]) {display:grid; grid-template-columns:1fr 1fr; gap:6px; margin-top:-10px; padding:9px}
- form svg {display:none}
- input {grid-column:1/-1; padding:10px; border-bottom:1px solid var(--rule)}
- select {padding:9px 3px; border:0; font-size:15px}
- button {grid-column:1/-1; padding:8px}
- .shelves {grid-template-columns:1fr}
- output {margin:24px 0 14px}
+header {justify-content:space-between; padding:44px 0}
+h1 {font:normal clamp(40px,5vw,68px)/1.05 Georgia,serif; letter-spacing:-.045em; margin:0 0 14px}
+p {margin:6px 0; max-width:70ch}
+header p {color:#455874; font-size:18px}
+svg {width:21%; flex:none}
+form {background:#eaf0ff; padding:14px; gap:10px; border-radius:12px}
+input,select,button {font:inherit; background:white; color:inherit; border:1px solid #b4c2da; padding:12px; border-radius:6px; min-width:0}
+input {flex:2}
+select {flex:1}
+button {cursor:pointer; background:#224ac4; color:white; border-color:transparent}
+output {display:block; margin:26px 0 10px; font-weight:600}
+article,footer {border-top:1px solid #ccd6e4; padding:24px 0}
+article {position:relative; padding-left:28%}
+article div {position:absolute; left:0; width:24%; font-weight:600; padding-top:4px}
+h2 {font: bold 26px/1.2 Georgia,serif; margin:0}
+h2 a:after {content:" ↗"; font:18px system-ui}
+small,.access {color:#455874; font-size:14px}
+small {display:block; margin-top:12px}
+footer {margin:30px 0}
+@media(max-width:760px){
+ nav {flex-wrap:wrap; gap:10px 18px}
+ nav strong {width:100%}
+ svg {display:none}
+ header {padding:30px 0}
+ form:not([hidden]) {display:grid; grid-template-columns:1fr 1fr}
+ input,button {grid-column:1/-1}
+ article {padding-left:0}
+ article div {position:static; width:auto; font-size:14px; margin-bottom:8px}
 }
 </style>
-<div class="mast">
-<nav><strong><svg width="36" height="41" viewBox="0 0 36 41" aria-hidden="true" fill="none" stroke="#f4cf79" stroke-width="1.6">
-<path d="M2 3Q18 0 34 3V19Q34 32 18 39Q2 32 2 19Z"/>
-<path d="M8 13Q13 12 18 15Q23 12 28 13V25Q23 24 18 27Q13 24 8 25ZM18 15V27M18 5V11M15 8H21"/>
-</svg>Awesome University</strong>
+<nav><strong>Awesome University</strong>
 <a href="#about">About</a>
 <a href="https://github.com/annasehgal/awesome-university/blob/main/CONTRIBUTING.md">Contribute</a>
 <a href="https://github.com/annasehgal/awesome-university">GitHub ↗</a></nav>
 <header>
 <div><h1>What will you study?</h1>
 <p>Explore courses, textbooks and tutorials for independent study.</p></div>
-<svg class="campus" viewBox="0 0 600 290" aria-hidden="true" fill="#0a3932" stroke="#afc6ac" stroke-linejoin="round" stroke-width="1.5">
-<defs>
- <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" stroke="none"/><path d="M0 0L5 5" stroke="#779d84"/></pattern>
- <pattern id="windows" width="24" height="44" patternUnits="userSpaceOnUse"><rect width="24" height="44" stroke="none"/><path d="M5 33V13a6 6 0 0 1 12 0v20ZM11 7V33M5 18H17M3 36H19"/></pattern>
- <g id="tree"><path d="M0 0q-18 1-13-21-11-5 0-28-5-6 13-53 16 40 13 55 10 19 0 27Q20 0 0 0Z"/><path d="M0 10v-86m0 65-10-12m10-9 9-12m-9-1-6-10m6 37 10-9"/></g>
- <g id="wing"><path d="M0 259V175H160V259Z" fill="url(#windows)"/><path d="M-5 174 14 140H145L166 174Z" fill="url(#lines)"/><path d="M0 180H160M0 216H160M30 141v-16h11v16M119 141v-16h11v16"/></g>
- <g id="column"><path d="M0 206H14V211H11V254H14V259H0V254H3V211H0ZM7 214V251"/></g>
-</defs>
-<circle cx="400" cy="120" r="72" fill="#f4cf79" stroke="none"/>
-<path d="M14 217Q150 97 240 178T438 145Q512 99 594 180V270H14" fill="#275848" stroke="none"/>
-<path d="M84 104H212M106 97h17q12-20 28-12 21-35 45 5h34M465 79h42q13-21 29 0h31M496 85h53M216 41q9-2 15 6 3-10 14-10M181 57q7 0 11 5 4-8 11-8" fill="none"/>
-<use href="#wing" x="94"/><use href="#wing" x="364"/>
-<path d="M270 190V89H348V190Z"/><path d="M265 90H353L342 80H276ZM279 79V55H339V79M291 79V55M309 79V55M327 79V55M276 54L309 11 342 54ZM309 11V0" stroke="#efd28a"/>
-<path d="M278 97V173M340 97V173M265 145H353V151H265Z"/>
-<circle cx="309" cy="119" r="18" fill="#f4cf79"/><path d="M299 113 309 119 317 108" fill="none" stroke="#0a3932" stroke-width="3"/>
-<path d="M221 260V200H397V260Z"/><path d="M208 200 309 150 410 200V206H208ZM231 195 309 158 387 195Z" stroke="#efd28a"/>
-<circle cx="309" cy="180" r="10" fill="url(#lines)"/>
-<path d="M296 259V230a13 13 0 0 1 26 0v29M309 217V259M296 232H322"/>
-<use href="#column" x="223"/><use href="#column" x="247"/><use href="#column" x="271"/><use href="#column" x="333"/><use href="#column" x="357"/><use href="#column" x="381"/>
-<path d="M215 260H403V265H215ZM207 265H411V270H207Z"/>
-<use href="#tree" transform="translate(95 257) scale(1.55)"/><use href="#tree" x="59" y="259"/><use href="#tree" x="129" y="260"/>
-<use href="#tree" transform="translate(526 255) scale(1.45)"/><use href="#tree" x="563" y="259"/><use href="#tree" x="485" y="259"/>
-<path d="M8 270H596M35 277H232M351 277H558"/>
+<svg viewBox="0 0 240 145" aria-hidden="true" fill="#fff" stroke="#224ac4" stroke-width="3" stroke-linejoin="round">
+<g transform="rotate(-7 120 90)">
+<path id="book" d="M210 100H40a14 14 0 0 0 0 28h170q-8-14 0-28Z"/>
+<path d="M59 110h145M59 117h145M40 100h18v28H40a14 14 0 0 1 0-28" fill="#224ac4"/>
+</g>
+<g transform="translate(238 -42) scale(-1 1) rotate(-4 120 114)">
+<use href="#book"/><path d="M45 109h158M45 117h158"/>
+<path d="M139 113h17v32l-9-7-8 7Z" fill="#ffcf46"/>
+</g>
+<path d="M120 55Q80 25 16 34L29 9q48-9 91 35 36-41 90-35l14 25q-61-9-104 21Z" fill="#eaf0ff"/>
+<path d="M120 55V44M16 34q70-3 104 21 33-20 104-21" fill="none"/>
 </svg>
 </header>
-</div>
 <main>
 <form hidden>
-<svg width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg>
 <input type="search" aria-label="Search resources" placeholder="Search titles, topics or course codes">
 <select aria-label="Subject"><option value="">All subjects</option></select>
 <select aria-label="Provider"><option value="">All providers</option></select>
 <button type="reset">Reset</button>
 </form>
 <output aria-live="polite"></output>
-<div class="shelves">
 <!-- resources -->
-</div>
 </main>
 <footer id="about">
 <h2>Why Awesome University?</h2>

@@ -133,7 +133,13 @@ def load():
 
 
 def md(s):
-    return (s or "unknown").replace("|", "\\|").replace("\n", " ").replace("<", "&lt;")
+    text = (s or "unknown").replace("\\", "\\\\").replace("\n", " ")
+    text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    return re.sub(r"([`*_[\]{}()#+.!|~-])", r"\\\1", text)
+
+
+def markdown_destination(url):
+    return url.replace("\\", "\\\\").replace("(", "\\(").replace(")", "\\)")
 
 
 def record(r):
@@ -148,7 +154,7 @@ def render(providers, platforms, groups, records, warnings):
     stan = [banner, "# Stanford University\n", "## Discovery routes\n"]
     for p in platforms.values():
         if p["provider"] == "stanford":
-            stan.append(f"- [{p['name']}]({p['url']}) — {p['note']}")
+            stan.append(f"- [{md(p['name'])}]({markdown_destination(p['url'])}) — {md(p['note'])}")
     stan.append("\n## Courses and other resources\n\nLinks can point to indexes or individual samples. "
                 "A dash means unconfirmed. Check dates on rolling sites. [Review policy](VERIFICATION.md)\n")
     stats = [banner, "# Evidence inventory\n",
@@ -181,15 +187,18 @@ def render(providers, platforms, groups, records, warnings):
             label = md(" ".join(filter(None, (r["code"] if r["code"] != r["title"] else None,
                                              r["title"], r["edition"]))))
             v = r["verification"]
-            index.extend([f"### [{label}]({r['website']})\n",
+            index.extend([f"### [{label}]({markdown_destination(r['website'])})\n",
                           f"{providers[r['provider']]['name']} · {r['kind']} · {r['level'] or 'level unknown'} · "
                           f"{', '.join(r['subjects'])}\n", f"{md(r['description'])}\n",
                           f"**Access** ({r['access']}) {md(r['limitations'])}\n",
                           f"[Details and sources]({record(r)}) · L{v['level']} · {v['date']} · status {r['status']}\n"])
             if r["provider"] == "stanford":
                 labels = {"video": "video (" + r["video_warning"] + ")"} if r.get("video_warning") else {}
-                materials = " · ".join(f"[{labels.get(k, k)}]({u})" for k, u in r["materials"].items() if u)
-                stan.extend([f"### [{label}]({r['website']})\n", md(r["description"])+"\n",
+                materials = " · ".join(
+                    f"[{md(labels.get(k, k))}]({markdown_destination(u)})"
+                    for k, u in r["materials"].items() if u
+                )
+                stan.extend([f"### [{label}]({markdown_destination(r['website'])})\n", md(r["description"])+"\n",
                              f"- **Instructor** {md(r['instructors'])}",
                              f"- **Preparation** {md(r['prerequisites'])}",
                              f"- **Materials** {materials or '—'}",
@@ -208,7 +217,7 @@ def render(providers, platforms, groups, records, warnings):
                 continue
             name = md(provider["name"])
             if provider["lead"]:
-                name = f"[{name}]({provider['lead']})"
+                name = f"[{name}]({markdown_destination(provider['lead'])})"
             count = sum(r["provider"] == pid for r in records)
             resources = f"[{count}](../data/resources/{pid}/)" if count else "Discovery lead"
             if pid == "stanford":

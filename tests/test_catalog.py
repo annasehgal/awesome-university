@@ -8,11 +8,17 @@ from unittest.mock import patch
 from jsonschema import ValidationError
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from catalog import audit, load, render, validator
+from catalog import audit, load, md, render, validator
 from links import batch, check, classify
 
 
 class ReviewTests(unittest.TestCase):
+    def test_generated_markdown_text_escapes_link_delimiters(self):
+        self.assertEqual(
+            md("Course](https://evil.example) [x]"),
+            "Course\\]\\(https://evil\\.example\\) \\[x\\]",
+        )
+
     def test_duplicate_resource_ids_are_reported(self):
         providers, platforms, subjects, records, _ = load()
         duplicate = copy.deepcopy(records[0])
@@ -89,6 +95,14 @@ class ReviewTests(unittest.TestCase):
             result = check("https://example.com/course")
 
         self.assertEqual(result, ("network or TLS error", "gaierror"))
+
+    def test_private_dns_addresses_are_blocked(self):
+        with patch("links.socket.getaddrinfo", return_value=[
+            (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("127.0.0.1", 443)),
+        ]):
+            result = check("https://example.com/course")
+
+        self.assertEqual(result, ("blocked address", "-"))
 
     def test_batch_defers_remaining_urls_after_rate_limit(self):
         urls = ["https://example.com/1", "https://example.com/2", "https://example.com/3"]

@@ -60,7 +60,6 @@ def build():
     rows = []
     for title, url, provider, label, topics, description, review, access in sorted(resources()):
         rows.append(f'''<article data-provider="{escape(provider)}" data-topics="{escape('|'.join(topics))}">
-<span>{escape(topics[0])}</span>
 <div>{escape(label)}</div>
 <h2>{link(title, url)}</h2>
 <p>{prose(description)}</p>

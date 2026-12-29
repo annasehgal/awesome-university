@@ -6,12 +6,11 @@ import ipaddress
 import argparse
 import os
 import re
+import ssl
 from pathlib import Path
 import socket
 import time
 from urllib.parse import urldefrag, urlsplit
-
-import requests
 
 from catalog import load, normalize, overdue, urls
 
@@ -62,19 +61,85 @@ def classify(code, body):
     return "responded"
 
 
+def read_html(headers, body):
+    content_type = re.search(rb"(?im)^Content-Type:\s*([^;\r\n]+)", headers)
+    if not content_type or content_type.group(1).strip().lower() != b"text/html":
+        return b""
+    transfer = re.search(rb"(?im)^Transfer-Encoding:\s*([^\r\n]+)", headers)
+    if transfer and b"chunked" in transfer.group(1).lower():
+        decoded = bytearray()
+        remaining = body
+        while remaining:
+            size_line, separator, remainder = remaining.partition(b"\r\n")
+            if not separator:
+                break
+            try:
+                size = int(size_line.split(b";", 1)[0], 16)
+            except ValueError:
+                break
+            if size == 0:
+                break
+            decoded.extend(remainder[:size])
+            remaining = remainder[size:]
+            if remaining.startswith(b"\r\n"):
+                remaining = remaining[2:]
+        body = bytes(decoded)
+    return body[:32768]
+
+
 def check(url):
-    host = urlsplit(url).hostname
+    split = urlsplit(url)
+    host = split.hostname
     try:
         addresses = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
-        if not addresses or any(not ipaddress.ip_address(a[4][0]).is_global for a in addresses):
+        public = [
+            (a[0], a[4][0])
+            for a in addresses
+            if ipaddress.ip_address(a[4][0]).is_global
+        ]
+        if not public:
             return "blocked address", "-"
-        with requests.Session() as client:
-            client.trust_env = False
-            client.headers["User-Agent"] = "AwesomeUniversityLinkCheck/1.0 (+https://github.com/annasehgal/awesome-university)"
-            with client.get(url, allow_redirects=False, stream=True, timeout=(5, 10)) as r:
-                body = next(r.iter_content(32768), b"") if "html" in r.headers.get("Content-Type", "") else b""
-                return classify(r.status_code, body), str(r.status_code)
-    except (requests.RequestException, OSError, UnicodeError, ValueError) as exc:
+        path = split.path or "/"
+        if split.query:
+            path += "?" + split.query
+        request = (
+            f"GET {path} HTTP/1.1\r\n"
+            f"Host: {host}\r\n"
+            "User-Agent: AwesomeUniversityLinkCheck/1.0 (+https://github.com/annasehgal/awesome-university)\r\n"
+            "Accept: text/html\r\n"
+            "Connection: close\r\n\r\n"
+        ).encode("ascii", "strict")
+        context = ssl.create_default_context()
+        for family, address in public:
+            try:
+                with socket.socket(family, socket.SOCK_STREAM) as raw:
+                    raw.settimeout(5)
+                    raw.connect((address, 443))
+                    with context.wrap_socket(raw, server_hostname=host) as tls:
+                        tls.settimeout(10)
+                        tls.sendall(request)
+                        chunks = []
+                        received = 0
+                        while received < 32768:
+                            part = tls.recv(32768 - received)
+                            if not part:
+                                break
+                            chunks.append(part)
+                            received += len(part)
+                        response = b"".join(chunks)
+                break
+            except (OSError, ssl.SSLError):
+                continue
+        else:
+            raise OSError("TLS connection failed")
+        status_line = response.split(b"\r\n", 1)[0]
+        match = re.match(rb"HTTP/\d(?:\.\d)? (\d{3})(?: |$)", status_line)
+        if not match:
+            raise OSError("invalid HTTP response")
+        code = int(match.group(1))
+        headers, _, body = response.partition(b"\r\n\r\n")
+        return classify(code, read_html(headers, body)), str(code)
+    except (OSError, UnicodeError, ValueError) as exc:
         return "network or TLS error", type(exc).__name__
 
 
