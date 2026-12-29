@@ -1,0 +1,11 @@
+title: Awesome University
+url: https://annasehgal.com
+baseurl: /awesome-university
+theme: just-the-docs
+heading_anchors: false
+search_enabled: true
+search:
+  heading_level: 1
+aux_links:
+  Contribute: https://github.com/annasehgal/awesome-university/blob/main/CONTRIBUTING.md
+  GitHub: https://github.com/annasehgal/awesome-university

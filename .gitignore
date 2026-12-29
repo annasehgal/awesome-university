@@ -1,3 +1,7 @@
 __pycache__/
 .venv/
 _site/
+
+.bundle/
+vendor/bundle/
+.jekyll-cache/
