@@ -70,7 +70,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [University of Edinburgh](https://www.shortcourses.ed.ac.uk/) | GB | Discovery lead |
 | [University of Helsinki](https://fullstackopen.com/en/about/) | FI | [1](../data/resources/helsinki/) |
 | [University of Hong Kong](https://libguides.lib.hku.hk/infolit) | HK | Discovery lead |
-| [University of Illinois Urbana-Champaign](https://education.illinois.edu/academics/online-academics/open-content) | US | Discovery lead |
+| [University of Illinois Urbana\-Champaign](https://education.illinois.edu/academics/online-academics/open-content) | US | Discovery lead |
 | [University of Maryland](https://exstadmin.umd.edu/professional-continuing-education/umd-moocs/overview) | US | Discovery lead |
 | [University of Massachusetts Amherst](https://www.cics.umass.edu/deans-lecture-series) | US | Discovery lead |
 | [University of Michigan](https://open.umich.edu/find/find-open-educational-resources) | US | Discovery lead |
@@ -98,7 +98,7 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [Cloudflare Learning Center](https://learn.cloudflare.com/courses/explore-cloudflare-dns) | — | Discovery lead |
 | [CNCF training](https://www.cncf.io/training/) | — | Discovery lead |
 | [Databricks Academy](https://www.databricks.com/learn/training/training-faqs) | — | Discovery lead |
-| [DeepLearning.AI](https://www.deeplearning.ai/courses/chatgpt-prompt-eng) | — | [1](../data/resources/deeplearning-ai/) |
+| [DeepLearning\.AI](https://www.deeplearning.ai/courses/chatgpt-prompt-eng) | — | [1](../data/resources/deeplearning-ai/) |
 | [Docker docs](https://www.docker.com/101-tutorial/) | — | Discovery lead |
 | [Elastic training](https://www.elastic.co/training) | — | Discovery lead |
 | [GitHub Skills](https://skills.github.com/) | — | Discovery lead |
@@ -142,13 +142,13 @@ An entry without reviewed resources is a discovery lead. Locations use ISO count
 | [MIT CSAIL](https://css.csail.mit.edu/) | — | Discovery lead |
 | [NASA](https://science.nasa.gov/resource/tutorial-nasas-eyes-on-the-earth/) | US | [1](../data/resources/nasa/) |
 | [OpenMined](https://www.openmined.org/) | — | Discovery lead |
-| [Stanford Institute for Human-Centered AI](https://hai.stanford.edu/education) | US | Discovery lead |
+| [Stanford Institute for Human\-Centered AI](https://hai.stanford.edu/education) | US | Discovery lead |
 
 ## Independent and community projects
 
 | Provider | Location | Catalog records |
 | --- | --- | --- |
-| [fast.ai](https://course.fast.ai/index.html) | — | [1](../data/resources/fast-ai/) |
+| [fast\.ai](https://course.fast.ai/index.html) | — | [1](../data/resources/fast-ai/) |
 | [freeCodeCamp](https://www.freecodecamp.org/) | — | Discovery lead |
 | [Open Source Society University](https://github.com/ossu/computer-science) | — | Discovery lead |
 | [The Carpentries](https://carpentries.org/lessons/) | — | Discovery lead |
